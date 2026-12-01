@@ -98,6 +98,7 @@
     "fork_GIT_FORK": "git fork",
     "fork_TECHNICAL_FORK": "technische fork",
     "fork_VARIANT_FORK": "nieuwe variant (fork)",
+    "fork_MIRROR": "mirror (fork)",
     "is-fork": "Repository is een $t(components.fork)",
     "is-archived": "Repository is gearchiveerd",
     "goto-name-on-site": "Ga naar {{name}} op {{site}}",

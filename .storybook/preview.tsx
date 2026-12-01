@@ -11,9 +11,12 @@ import "../packages/layouts/src/styles/reset.css";
 import "../packages/layouts/src/styles/override.css";
 import "../packages/layouts/src/styles/helpers.css";
 import "./preview.css";
-import { IconsSprite } from "@developer-overheid-nl/don-register-components";
+import IconSprite, { type IconSet, iconSetLabels } from "./IconSprite";
 
-const DocumentClasses = ({ children }: PropsWithChildren) => {
+const DocumentClasses = ({
+  children,
+  iconSet,
+}: PropsWithChildren<{ iconSet?: IconSet }>) => {
   useEffect(() => {
     document.body.classList.add("utrecht-document", "don-document");
 
@@ -24,16 +27,31 @@ const DocumentClasses = ({ children }: PropsWithChildren) => {
 
   return (
     <>
-      <IconsSprite />
+      <IconSprite iconSet={iconSet} />
       {children}
     </>
   );
 };
 
 const preview: Preview = {
+  initialGlobals: { iconSet: "don" },
+  globalTypes: {
+    iconSet: {
+      description: "Iconenset",
+      toolbar: {
+        title: "Iconenset",
+        icon: "photo",
+        dynamicTitle: true,
+        items: (Object.keys(iconSetLabels) as IconSet[]).map((value) => ({
+          value,
+          title: iconSetLabels[value],
+        })),
+      },
+    },
+  },
   decorators: [
     (Story, context) => (
-      <DocumentClasses>
+      <DocumentClasses iconSet={context.globals.iconSet}>
         <div
           className={
             context.parameters.layout === "narrow"

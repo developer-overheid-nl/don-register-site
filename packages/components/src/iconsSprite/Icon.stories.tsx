@@ -18,6 +18,7 @@ const iconNames = [
   "trechter",
   "git-fork-inline",
   "variant-fork-inline",
+  "mirror-fork-inline",
   "lade-archiefkast",
 ];
 
@@ -34,12 +35,17 @@ const iconNames = [
  * ```
  *
  * In Storybook gebeurt dit al globaal, via een decorator in
- * `.storybook/preview.tsx`.
+ * `.storybook/preview.tsx`. Met de toolbar-keuze "Iconenset" wissel je tussen
+ * de DON-sprite en de Tabler-voorbeeldsprite. Een icoon dat in de gekozen set
+ * ontbreekt blijft leeg.
  */
 const meta = {
   title: "Components/Icon",
   component: Icon,
   tags: ["autodocs", "custom"],
+  argTypes: {
+    name: { control: "select", options: iconNames },
+  },
   args: {
     name: "info",
     "aria-label": "Info",
