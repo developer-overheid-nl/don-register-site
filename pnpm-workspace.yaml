@@ -4,46 +4,46 @@ packages:
   - proprietary*
 
 catalog:
-  "@astrojs/markdown-satteri": 0.4.6
-  "@astrojs/mdx": 8.1.2
-  "@astrojs/node": 11.1.9
-  "@astrojs/react": 7.1.2
-  "@csstools/postcss-global-data": 4.0.0
-  "@piwikpro/react-piwik-pro": 3.0.0
+  '@astrojs/markdown-satteri': 0.4.6
+  '@astrojs/mdx': 8.1.2
+  '@astrojs/node': 11.1.9
+  '@astrojs/react': 7.1.2
+  '@csstools/postcss-global-data': 4.0.0
+  '@piwikpro/react-piwik-pro': 3.0.0
   # RHC umbrella packages: components-css holds styles that have no separate package
   # (form-field, form-field-select, table, …); components-react holds FormField* and Table*.
-  "@rijkshuisstijl-community/components-css": 18.0.2
-  "@rijkshuisstijl-community/components-react": 17.0.1
-  "@rijkshuisstijl-community/design-tokens": 18.0.1
+  '@rijkshuisstijl-community/components-css': 18.0.2
+  '@rijkshuisstijl-community/components-react': 17.0.1
+  '@rijkshuisstijl-community/design-tokens': 18.0.1
   # RHC per-component packages: keep versions in sync with what components-react pins,
   # so pnpm installs a single copy of each.
-  "@rijkshuisstijl-community/accordion-react": 3.1.3
-  "@rijkshuisstijl-community/alert-react": 3.1.4
-  "@rijkshuisstijl-community/article-react": 2.1.3
-  "@rijkshuisstijl-community/button-react": 1.1.4
-  "@rijkshuisstijl-community/card-as-link-react": 1.1.3
-  "@rijkshuisstijl-community/data-badge-button-react": 1.0.3
-  "@rijkshuisstijl-community/data-summary-item-react": 1.0.3
-  "@rijkshuisstijl-community/data-summary-react": 1.0.2
-  "@rijkshuisstijl-community/fieldset-react": 1.0.2
+  '@rijkshuisstijl-community/accordion-react': 3.1.3
+  '@rijkshuisstijl-community/alert-react': 3.1.4
+  '@rijkshuisstijl-community/article-react': 2.1.3
+  '@rijkshuisstijl-community/button-react': 1.1.4
+  '@rijkshuisstijl-community/card-as-link-react': 1.1.3
+  '@rijkshuisstijl-community/data-badge-button-react': 1.0.3
+  '@rijkshuisstijl-community/data-summary-item-react': 1.0.3
+  '@rijkshuisstijl-community/data-summary-react': 1.0.2
+  '@rijkshuisstijl-community/fieldset-react': 1.0.2
   # Footer is pinned to the old design (1.x); npm "latest" (0.0.x) is the new slot-based footer.
-  "@rijkshuisstijl-community/footer-css": 1.0.1
-  "@rijkshuisstijl-community/footer-react": 1.0.3
-  "@rijkshuisstijl-community/heading-group-react": 1.0.2
-  "@rijkshuisstijl-community/heading-react": 1.0.3
-  "@rijkshuisstijl-community/icon-react": 3.1.3
-  "@rijkshuisstijl-community/link-button-react": 1.0.3
-  "@rijkshuisstijl-community/link-list-react": 1.1.1
-  "@rijkshuisstijl-community/link-react": 1.1.3
-  "@rijkshuisstijl-community/navigation-bar-react": 1.0.4
-  "@rijkshuisstijl-community/paragraph-react": 2.1.3
-  "@rijkshuisstijl-community/radio-react": 1.0.3
-  "@rijkshuisstijl-community/text-input-react": 1.0.3
-  "@types/react": 19.3.0
-  "@types/react-dom": 19.3.0
-  "@utrecht/component-library-css": 9.0.12
-  "@vitest/browser-playwright": 4.1.9
-  "@vitest/coverage-v8": 4.1.9
+  '@rijkshuisstijl-community/footer-css': 1.0.1
+  '@rijkshuisstijl-community/footer-react': 1.0.3
+  '@rijkshuisstijl-community/heading-group-react': 1.0.2
+  '@rijkshuisstijl-community/heading-react': 1.0.3
+  '@rijkshuisstijl-community/icon-react': 3.1.3
+  '@rijkshuisstijl-community/link-button-react': 1.0.3
+  '@rijkshuisstijl-community/link-list-react': 1.1.1
+  '@rijkshuisstijl-community/link-react': 1.1.3
+  '@rijkshuisstijl-community/navigation-bar-react': 1.0.4
+  '@rijkshuisstijl-community/paragraph-react': 2.1.3
+  '@rijkshuisstijl-community/radio-react': 1.0.3
+  '@rijkshuisstijl-community/text-input-react': 1.0.3
+  '@types/react': 19.3.0
+  '@types/react-dom': 19.3.0
+  '@utrecht/component-library-css': 9.0.12
+  '@vitest/browser-playwright': 4.1.9
+  '@vitest/coverage-v8': 4.1.9
   altcha: 3.3.0
   altcha-lib: 2.2.0
   astro: 7.4.4
@@ -63,24 +63,15 @@ catalog:
 
 catalogs:
   react18:
-    "@types/react": ">=18 <19"
-    "@types/react-dom": ">=18 <19"
+    '@types/react': '>=18 <19'
+    '@types/react-dom': '>=18 <19'
     react: 18.2.0 <19.0.0
     react-dom: 18.2.0 <19.0.0
   react19:
-    "@types/react": ">=19.2 <19.3"
-    "@types/react-dom": ">=19.2 <19.3"
+    '@types/react': '>=19.2 <19.3'
+    '@types/react-dom': '>=19.2 <19.3'
     react: 19.2.3
     react-dom: 19.2.3
-
-overrides:
-  # Keep the old footer design inside the RHC umbrella as well. Also works around footer-react@0.0.2,
-  # whose /no-side-effects entry imports separator-react's CSS, crashing Astro SSR ("Unknown file extension .css").
-  "@rijkshuisstijl-community/components-react>@rijkshuisstijl-community/footer-react": 1.0.3
-  "@ungap/structured-clone": 1.3.1 # Fixes a security vulnerability in versions <1.3.1
-  "@utrecht/button-group-css": 2.0.1
-  react: catalog:react19
-  react-dom: catalog:react19
 
 ignoredBuiltDependencies:
   - sharp
@@ -89,3 +80,36 @@ onlyBuiltDependencies:
   - cypress
   - esbuild
   - lefthook
+
+overrides:
+  '@babel/core@<=7.29.0': '>=7.29.6'
+  # Keep the old footer design inside the RHC umbrella as well. Also works around footer-react@0.0.2,
+  # whose /no-side-effects entry imports separator-react's CSS, crashing Astro SSR ("Unknown file extension .css").
+  '@rijkshuisstijl-community/components-react>@rijkshuisstijl-community/footer-react': 1.0.3
+  '@storybook/addon-vitest@>=10.0.0 <10.6.2': '>=10.6.2'
+  '@ungap/structured-clone': 1.3.1 # Fixes a security vulnerability in versions <1.3.1
+  '@utrecht/button-group-css': 2.0.1
+  '@vitest/browser@>=4.0.0 <4.1.10': '>=4.1.10'
+  '@vitest/mocker@>=2.1.0 <4.1.11': '>=4.1.11'
+  '@vitest/mocker@>=2.1.0-beta.7 <4.1.12': '>=4.1.12'
+  astro@<=7.4.4: '>=7.4.5'
+  astro@>=5.14.3 <=7.4.6: '>=7.4.7'
+  brace-expansion@>=2.0.0 <2.1.7: '>=2.1.7'
+  brace-expansion@>=3.0.0 <5.0.12: '>=5.0.12'
+  browserslist@<=4.28.6: '>=4.28.7'
+  cross-spawn@>=7.0.0 <7.1.0: '>=7.1.0'
+  esbuild@>=0.27.3 <0.28.1: '>=0.28.1'
+  glob@>=9.0.0 <=14.0.5: '>=14.0.6'
+  js-yaml@>=4.0.0 <4.3.2: '>=4.3.2'
+  launch-editor@<=2.14.1: '>=2.14.2'
+  minimatch@>=7.0.0 <11.0.1: '>=11.0.1'
+  qs@>=2.2.5 <6.16.0: '>=6.16.0'
+  react: catalog:react19
+  react-dom: catalog:react19
+  sharp@<0.35.5: '>=0.35.5'
+  source-map-js@>=1.0.0 <1.2.2: '>=1.2.2'
+  storybook@>=10.0.0 <10.6.2: '>=10.6.2'
+  systeminformation@<5.33.13: '>=5.33.16'
+  undici@>=8.0.0 <8.12.2: '>=8.12.2'
+  vite@>=8.3.0 <=8.3.2: '>=8.3.3'
+  vitest@>=2.1.0 <4.1.11: '>=4.1.11'
