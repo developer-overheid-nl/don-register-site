@@ -71,7 +71,7 @@
     "remark-gfm": "catalog:"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.13",
+    "@biomejs/biome": "2.6.9",
     "@changesets/cli": "3.0.3",
     "@chromatic-com/storybook": "5.6.1",
     "@csstools/postcss-global-data": "catalog:",
