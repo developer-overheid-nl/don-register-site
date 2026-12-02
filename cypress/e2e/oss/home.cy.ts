@@ -77,7 +77,7 @@ describe("oss register", () => {
     });
   });
 
-  it.only("can filter items", () => {
+  it("can filter items", () => {
     cy.visit("/");
 
     cy.get("#facetfilters input:visible").last().as("lastFilter");
