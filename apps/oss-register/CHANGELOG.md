@@ -1,5 +1,33 @@
 # @developer-overheid-nl/oss-register
 
+## 3.2.0
+
+### Minor Changes
+
+- b5568ca: Repositories met forktype `MIRROR` krijgen in het overzicht een eigen icoon (`mirror-fork-inline`) en een eigen tooltip ("mirror (fork)").
+  
+  - Nieuw icoon `mirror-fork-inline` in de DON- en Tabler-sprites.
+  - Nieuwe vertaling `components.fork_MIRROR`.
+- 1a2903f: Scandata van repositories getoond in het OSS-register. De detailpagina krijgt een scan-sectie met status, score, aantal checks (fouten, waarschuwingen en hints), pakketten en package managers, een lijst met bevindingen en een accordeon met de gevonden definitiebestanden. Het overzicht toont de score per repository.
+
+### Patch Changes
+
+- Updated dependencies [1a2903f]
+- Updated dependencies [1a2903f]
+- Updated dependencies [1a2903f]
+- Updated dependencies [1a2903f]
+- Updated dependencies [1a2903f]
+- Updated dependencies [b2156ed]
+- Updated dependencies [b2156ed]
+- Updated dependencies [b2156ed]
+- Updated dependencies [f298d5c]
+- Updated dependencies [9da217c]
+- Updated dependencies [252b932]
+- Updated dependencies [b5568ca]
+- Updated dependencies [1a2903f]
+  - @developer-overheid-nl/don-register-components@1.8.0
+  - @developer-overheid-nl/don-register-layouts@2.3.0
+
 ## 3.1.1
 
 ### Patch Changes
