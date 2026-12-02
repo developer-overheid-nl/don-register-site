@@ -1,5 +1,45 @@
 # @developer-overheid-nl/don-register-layouts
 
+## 2.3.0
+
+### Minor Changes
+
+- 252b932: Rijkshuisstijl Community (RHC) bijgewerkt: design-tokens 11 → 18, components-css 12 → 18, components-react 11 → 17.
+  
+  - Componenten komen nu uit de losse RHC-packages
+    (bijv. `@rijkshuisstijl-community/button-react/no-side-effects`).
+    `components-react` blijft alleen nodig voor `FormField*` en `Table*`.
+  - Het thema heet nu `groen`: `design-tokens/dist/groen/root.css` in plaats van `dist/uitvoerend-groen/root.css`.
+  - De footer houdt het oude ontwerp: `footer-react` en `footer-css` staan vast op 1.x.
+  - `--rhc-space-200` is hernoemd naar `--rhc-space-xl`.
+  - `Paragraph` met `purpose="short"` geeft de prop niet meer door aan RHC.
+  - Het uiterlijk blijft gelijk aan RHC 11: `override.css` zet de gewijzigde tokens terug
+    (blauwe koppen, groene kaarten/badges, 24px iconen, footer-tokens, max-breedte 1280px).
+    Alert, Header, Footer en FormFieldCheckboxOption krijgen kleine CSS-correcties.
+
+### Patch Changes
+
+- 1a2903f: `--utrecht-data-list-*` variabelen toegevoegd aan `override.css`, zodat `DataList` in het thema een eigen stijl krijgt.
+- f298d5c: Fix TypeScript errors: CSS-module class helpers in AlignBox, Grid and DataSummary accept `string | undefined`, `ReadOnlyTextInputProps` is exported, and the layouts package declares `astro/client` and `*.astro` types so plain `tsc` can check it.
+- 9da217c: Override voor `--nl-link-hover-text-decoration-thickness` (1px) toegevoegd, zodat links bij hover weer de dunne onderstreping krijgen na de RHC design-tokens 18-update.
+- Updated dependencies [1a2903f]
+- Updated dependencies [1a2903f]
+- Updated dependencies [1a2903f]
+- Updated dependencies [1a2903f]
+- Updated dependencies [b2156ed]
+- Updated dependencies [b2156ed]
+- Updated dependencies [b2156ed]
+- Updated dependencies [f298d5c]
+- Updated dependencies [f298d5c]
+- Updated dependencies [387c4d9]
+- Updated dependencies [1a2903f]
+- Updated dependencies [b5568ca]
+- Updated dependencies [252b932]
+- Updated dependencies [b5568ca]
+- Updated dependencies [1a2903f]
+  - @developer-overheid-nl/don-register-components@1.8.0
+  - @developer-overheid-nl/don-register-locales@1.4.0
+
 ## 2.2.0
 
 ### Minor Changes

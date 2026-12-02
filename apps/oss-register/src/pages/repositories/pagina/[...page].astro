@@ -392,10 +392,10 @@ const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
                   </Paragraph>
                   <div class="header-meta">
                     <RepoIcon url={item.url || ''} name={item.name} className="moveAbove"></RepoIcon>
-                    { ["TECHNICAL_FORK", "GIT_FORK", "VARIANT_FORK"].includes(item.forkType ?? '') && (
+                    { ["TECHNICAL_FORK", "GIT_FORK", "VARIANT_FORK", "MIRROR"].includes(item.forkType ?? '') && (
                       <ToolTip id={`fork-${item.id}`} text={t("components.is-fork", {context: item.forkType})}>
                         <button type="button" class="forked-button" command="toggle-popover" commandfor={`fork-${item.id}`} aria-label={t("components.is-fork")}>
-                          <Icon name={item.forkType === "VARIANT_FORK" ? 'variant-fork-inline' : 'git-fork-inline'} className="forked moveAbove" />
+                          <Icon name={item.forkType === "VARIANT_FORK" ? 'variant-fork-inline' : item.forkType === "MIRROR" ? 'mirror-fork-inline' : 'git-fork-inline'} className="forked moveAbove" />
                         </button>
                       </ToolTip>
                     )}
@@ -412,6 +412,7 @@ const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
               <div slot="description" class="description utrecht-html"><Markdown text={item.shortDescription} openLinksInNewTab allowedElements={['p', 'a', 'ul', 'ol', 'li']} /></div>
               <AlignBox align="space-between" slot="metadata" className="meta">
                 <PillBadge startValue={`publiccode.yml`} endValue={item.publicCodeUrl ? "✔" : "NA"} type="color" color={item.publicCodeUrl ? "mintgroen" : "grijs"} />
+                {item.scanSummary?.status !== "failed" ? <PillBadge startValue={t(`components.score`)} endValue={item.scanSummary?.repoScorePercentage} type="percentage"/> : null }
                 <span class="last-updated">{t(`components.last-activity-at`)}: {new Date(item.lastActivityAt || '').toLocaleDateString('nl-NL')}</span>
               </AlignBox>
             </CardAsLink>
