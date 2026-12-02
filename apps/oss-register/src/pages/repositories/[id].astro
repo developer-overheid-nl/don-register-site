@@ -283,12 +283,13 @@ const getLang = (langKeys: Array<string>) =>
                             <DataBadge appearance={finding.severity.toLowerCase() as DataBadgeAppearance}>{t(`scans.severity.${finding.severity}`)}</DataBadge>
                           }
                         </DataListKey>
-                        <DataListValue>
-                          <AlignBox align="top-left" direction="column" gap="small">
-                            <div class="message">{finding.message}</div>
-                            <div class="rule">{finding.rule}</div>
-                          </AlignBox>
-                        </DataListValue>
+                        {finding.message ? 
+                          <DataListValue>
+                            <AlignBox align="top-left" direction="column" gap="small">
+                              <div class="message">{finding.message}</div>
+                            </AlignBox>
+                          </DataListValue> : null
+                        }
                         <DataListActions>
                           {
                             finding.passed ? 
@@ -409,10 +410,6 @@ const getLang = (langKeys: Array<string>) =>
       color: var(--rhc-color-positive-500);
       block-size: 1.25rem;
       inline-size: 1.25rem;
-    }
-
-    .rule {
-      color: var(--rhc-color-cool-grey-700);
     }
 
     .fixurl {
