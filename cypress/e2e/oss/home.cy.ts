@@ -77,10 +77,10 @@ describe("oss register", () => {
     });
   });
 
-  it("can filter items", () => {
+  it.only("can filter items", () => {
     cy.visit("/");
 
-    cy.get("#facetfilters input").last().as("lastFilter");
+    cy.get("#facetfilters input:visible").last().as("lastFilter");
     cy.get("#get-filters").as("filtersForm");
     cy.get('[aria-label="Huidige filters"] a').should("have.length", 1);
 

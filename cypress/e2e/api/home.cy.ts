@@ -56,7 +56,7 @@ describe("API-register", () => {
     cy.visit("/");
 
     cy.get("#facetfilters input").first().as("firstFilter");
-    cy.get("#facetfilters input").last().as("lastFilter");
+    cy.get("#facetfilters input:visible").last().as("lastFilter");
     cy.get("#get-filters").as("filtersForm");
     cy.get('[aria-label="Huidige filters"] a').should("not.exist");
 
