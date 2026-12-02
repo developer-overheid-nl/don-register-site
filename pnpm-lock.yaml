@@ -294,8 +294,8 @@ importers:
         specifier: 'catalog:'
         version: 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
       chromatic:
-        specifier: 18.0.1
-        version: 18.0.1
+        specifier: 18.15.6
+        version: 18.15.6
       cypress:
         specifier: 15.18.1
         version: 15.18.1
@@ -4354,24 +4354,8 @@ packages:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
 
-  chromatic@18.0.1:
-    resolution: {integrity: sha512-GlTYrZ4ui5ZW8Jzut6SAo5bMH3sIugYZ37Nq2DyVHBfPINeEzGA8eG5xNo4N/I2aRdM9Xnqw0SCls7wgf2llvA==}
-    engines: {node: '>=22.0.0'}
-    hasBin: true
-    peerDependencies:
-      '@chromatic-com/cypress': ^0.*.* || ^1.0.0
-      '@chromatic-com/playwright': ^0.*.* || ^1.0.0
-      '@chromatic-com/vitest': ^0.*.* || ^1.0.0
-    peerDependenciesMeta:
-      '@chromatic-com/cypress':
-        optional: true
-      '@chromatic-com/playwright':
-        optional: true
-      '@chromatic-com/vitest':
-        optional: true
-
-  chromatic@18.15.5:
-    resolution: {integrity: sha512-8BypdLI3svW1nVwtp8Q3JSZiZniwzJ45ste4UWdFdjCfnsFwSdPv7yn+zRSMiZyvuZzRlc3uhknilaO7ZqvmtQ==}
+  chromatic@18.15.6:
+    resolution: {integrity: sha512-NK4AmtaT9G/LTtE3AKOZkYKQ2et655SruNStz+ZwMTbEhXm9D80G82Q5kbVFH+K9hicpYgkX0YK+ebjos40jhw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
     peerDependencies:
@@ -5852,11 +5836,6 @@ packages:
   scheduler@0.27.0:
     resolution: {integrity: sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==}
 
-  semver@7.8.1:
-    resolution: {integrity: sha512-rkVq3IXh+4FDGch+KwzX3aV9W3kO54GyEgpvBzSyctDA6Xtd7RJQV1xmXbeQp5v7+VzLOfVqiutSE6GICgPFvg==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
@@ -6989,7 +6968,7 @@ snapshots:
   '@chromatic-com/storybook@5.6.1(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))':
     dependencies:
       '@neoconfetti/react': 1.0.0
-      chromatic: 18.15.5
+      chromatic: 18.15.6
       jsonfile: 6.2.1
       storybook: 10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3)
       strip-ansi: 7.2.0
@@ -10678,11 +10657,7 @@ snapshots:
     dependencies:
       readdirp: 5.0.0
 
-  chromatic@18.0.1:
-    dependencies:
-      semver: 7.8.1
-
-  chromatic@18.15.5:
+  chromatic@18.15.6:
     dependencies:
       semver: 7.8.6
 
@@ -12416,8 +12391,6 @@ snapshots:
   sax@1.6.1: {}
 
   scheduler@0.27.0: {}
-
-  semver@7.8.1: {}
 
   semver@7.8.6: {}
 

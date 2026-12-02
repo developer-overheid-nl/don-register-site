@@ -29,6 +29,6 @@ jobs:
         run: pnpm install
 
       - name: Run Chromatic
-        uses: chromaui/action@94713c544284a14195de3b50ef24301579f1877e # v18.0.1
+        uses: chromaui/action@7a465b13039e8ea0d067a1808b0e364edcfab201 # v18.15.6
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
