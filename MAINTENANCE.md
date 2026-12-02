@@ -144,6 +144,8 @@ Versioning uses [Changesets](https://github.com/changesets/changesets) and [SemV
 
 Canary releases: `pnpm changesets:version:canary` and `pnpm changesets:publish:canary`.
 
+`.changeset/config.json` sets `"format": false`. Since Changesets 3.1 the CLI auto-detects Biome and runs `pnpm exec @biomejs/biome format`, which fails under pnpm (the binary is `biome`) and breaks `changeset version`. Biome excludes the generated `CHANGELOG.md` files anyway. Re-test `pnpm changesets:version` in a throwaway worktree before removing this setting.
+
 ## 6. Deploying
 
 Deploys go through GitHub Actions and a separate infra repository. This repo never deploys directly.
