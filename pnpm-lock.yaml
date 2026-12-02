@@ -118,11 +118,11 @@ catalogs:
       specifier: 5.1.2
       version: 5.1.2
     altcha:
-      specifier: 3.3.0
-      version: 3.3.0
+      specifier: 3.8.0
+      version: 3.8.0
     altcha-lib:
-      specifier: 2.2.0
-      version: 2.2.0
+      specifier: 2.10.0
+      version: 2.10.0
     astro:
       specifier: 7.4.14
       version: 7.4.14
@@ -355,10 +355,10 @@ importers:
         version: 3.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       altcha:
         specifier: 'catalog:'
-        version: 3.3.0
+        version: 3.8.0
       altcha-lib:
         specifier: 'catalog:'
-        version: 2.2.0
+        version: 2.10.0(h3@1.15.11)
       astro:
         specifier: 'catalog:'
         version: 7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1)
@@ -4105,22 +4105,23 @@ packages:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
     engines: {node: '>= 14'}
 
-  altcha-lib@2.2.0:
-    resolution: {integrity: sha512-O4+q6+JECTRgse9NVDsAJ8PwWhYpb+iAlT3wVcZ/BMGv2wkumAGWK3GE5FGbgzI7K5CJLDoNBKuQBUQui+62Ig==}
+  altcha-lib@2.10.0:
+    resolution: {integrity: sha512-g0XjY95BVYGbXlgbX32jH7uraoKr/ZA5ePf5mWdX8KJXX+8p5mZiEmvzaSUSE3DBv1AZxNqhE9hCz8xEAyc/oQ==}
     hasBin: true
     peerDependencies:
       '@fastify/cookie': ^11.0.0
       '@fastify/cors': ^11.0.0
-      '@fastify/formbody': ^8.0.0
-      '@nestjs/common': ^10.0.0 || ^11.0.0
-      '@nestjs/core': ^10.0.0 || ^11.0.0
-      '@nestjs/platform-express': ^10.0.0 || ^11.0.0
-      '@sveltejs/kit': ^2.0.0
+      '@fastify/formbody': ^8.0.0 || ^9.0.0
+      '@nestjs/common': ^10.0.0 || ^11.0.0 || ^12.0.0
+      '@nestjs/core': ^10.0.0 || ^11.0.0 || ^12.0.0
+      '@nestjs/platform-express': ^10.0.0 || ^11.0.0 || ^12.0.0
+      '@nestjs/platform-fastify': ^10.0.0 || ^11.0.0 || ^12.0.0
+      '@sveltejs/kit': ^2.0.0 || ^3.0.0
       cookie-parser: ^1.0.0
       cors: ^2.0.0
       express: ^4.0.0 || ^5.0.0
       fastify: ^5.0.0
-      h3: ^2.0.0
+      h3: ^1.15.0 || ^2.0.0
       hono: ^4.0.0
     peerDependenciesMeta:
       '@fastify/cookie':
@@ -4134,6 +4135,8 @@ packages:
       '@nestjs/core':
         optional: true
       '@nestjs/platform-express':
+        optional: true
+      '@nestjs/platform-fastify':
         optional: true
       '@sveltejs/kit':
         optional: true
@@ -4150,8 +4153,8 @@ packages:
       hono:
         optional: true
 
-  altcha@3.3.0:
-    resolution: {integrity: sha512-olIeb1A5K2wzbFSxV3qgeknygbdJt7qmzCfAZn704PWsE9iGrfc/oTw1FfiESjsvaJf8Uk6elJX8opKq5u7dTw==}
+  altcha@3.8.0:
+    resolution: {integrity: sha512-Q+Nbxk775eoqf/qrO0mFP3WJpwdMYmvUgwjtH7/3HH6N3u8bOTodN0Ecp70vgLUMgfW+C+QCXcP8C4J/VMjTNw==}
 
   am-i-vibing@0.5.0:
     resolution: {integrity: sha512-KLcsDhqf1XRrJmJr+9I/C0EX2K+sGrAGZFgkmd84c8TJO9zJBu+/kFInjazu1KfJWFhWDKdRWkpBzEs7s35DVA==}
@@ -10405,9 +10408,11 @@ snapshots:
 
   agent-base@7.1.4: {}
 
-  altcha-lib@2.2.0: {}
+  altcha-lib@2.10.0(h3@1.15.11):
+    optionalDependencies:
+      h3: 1.15.11
 
-  altcha@3.3.0:
+  altcha@3.8.0:
     dependencies:
       hash-wasm: 4.12.0
 

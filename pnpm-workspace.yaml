@@ -46,8 +46,8 @@ catalog:
   "@utrecht/data-badge-react": 1.0.9
   "@vitest/browser-playwright": 5.1.2
   "@vitest/coverage-v8": 5.1.2
-  altcha: 3.3.0
-  altcha-lib: 2.2.0
+  altcha: 3.8.0
+  altcha-lib: 2.10.0
   astro: 7.4.14
   clsx: 2.1.1
   dotenv-cli: 11.0.0
