@@ -8,6 +8,9 @@ import {
   TableHeaderCell,
   TableRow,
 } from "@developer-overheid-nl/don-register-components";
+import i18n from "@developer-overheid-nl/don-register-components/i18n";
+
+const { t } = i18n;
 
 type Project = {
   packageManager: string;
@@ -47,20 +50,30 @@ export const ProjectsAccordion = ({ projects }: { projects?: Project[] }) => (
         <>
           <span>{bundle.packageManager}</span>
           &nbsp;&middot;&nbsp;
-          <small>{/*TODO:*/ `${bundle.projects.length} bestanden`}</small>
+          <small>
+            {t("components.definition-files", {
+              count: bundle.projects.length,
+            })}
+          </small>
         </>
       ),
       body: (
         <Table className="project-bundle-table">
-          <TableCaption className="sr-only">{`Packagemanager ${bundle.packageManager}, gesorteerd op Direct`}</TableCaption>
+          <TableCaption className="sr-only">
+            {t("components.package-manager-table-caption", {
+              packageManager: bundle.packageManager,
+            })}
+          </TableCaption>
           <TableHeader>
             <TableRow>
-              <TableHeaderCell scope="col">Definitiebestand</TableHeaderCell>
-              <TableHeaderCell scope="col" alignCell="end">
-                Direct
+              <TableHeaderCell scope="col">
+                {t("components.definition-file")}
               </TableHeaderCell>
               <TableHeaderCell scope="col" alignCell="end">
-                Transitive
+                {t("components.direct-dependencies")}
+              </TableHeaderCell>
+              <TableHeaderCell scope="col" alignCell="end">
+                {t("components.transitive-dependencies")}
               </TableHeaderCell>
             </TableRow>
           </TableHeader>
