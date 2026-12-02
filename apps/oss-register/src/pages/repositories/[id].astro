@@ -169,7 +169,7 @@ const getLang = (langKeys: Array<string>) =>
       <Block appearance="outlined">
         <Heading level={5}>{t(`pages.links`)}</Heading>
         <DataSummary appearance="column" contained>
-          <DataSummaryItem itemKey={t(`pages.repository-url`)} itemValue={["TECHNICAL_FORK" , "VARIANT_FORK" , "GIT_FORK"].includes(details.forkType) ? t(`pages.fork-warning`, {context: details.forkType}) : ""} href={details.url}>{details.url}</DataSummaryItem>
+          <DataSummaryItem itemKey={t(`pages.repository-url`)} itemValue={["TECHNICAL_FORK" , "VARIANT_FORK" , "GIT_FORK", "MIRROR"].includes(details.forkType) ? t(`pages.fork-warning`, {context: details.forkType}) : ""} href={details.url}>{details.url}</DataSummaryItem>
           { 
             details.publicCode ? (
               <DataSummaryItem itemKey={t(`pages.public-code-url`)} itemValue={["URL_MISTAKE"].includes(details.forkType) ? t(`pages.possible-fork-warning`) : ""} href={details.publicCode?.url}>{details.publicCode?.url}</DataSummaryItem>
