@@ -87,7 +87,7 @@
     "@vitest/coverage-v8": "catalog:",
     "chromatic": "18.15.6",
     "cypress": "15.18.1",
-    "lefthook": "2.1.17",
+    "lefthook": "2.2.4",
     "openapi-typescript": "catalog:",
     "playwright": "1.61.1",
     "postcss-custom-media": "catalog:",

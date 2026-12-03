@@ -78,7 +78,7 @@ Hand-written files next to the generated types:
 4. Bump the pinned devDependencies in the root `package.json` (Biome, Changesets, Storybook, Cypress, Playwright, lefthook, …).
 5. Check each entry under `overrides:` in `pnpm-workspace.yaml`. Remove it if the upstream fix has landed.
 6. Run `pnpm install`, then the [verify set](#8-before-you-open-a-pull-request).
-7. Add a changeset for every package whose dependencies changed.
+7. Add a changeset for every package whose dependencies changed. Exception: devDependencies used only in `package.json` scripts (for example `rimraf`).
 
 ### Major upgrades (Astro, RHC, Storybook, Biome, React)
 
@@ -126,6 +126,7 @@ Versioning uses [Changesets](https://github.com/changesets/changesets) and [SemV
 - Always for changes in `packages/*` or `proprietary-*`.
 - For app changes you want in the app's changelog.
 - Not for root-only changes (docs, CI, root config).
+- Not for updates of devDependencies that are only used in `package.json` scripts (for example `rimraf` in `packages/components`), because they end up in nothing that is released.
 
 **Published to npm (public):**
 
@@ -213,5 +214,5 @@ Update the owning doc in the same pull request as the change.
 3. `pnpm test -- run`
 4. `pnpm test:storybook` (if `packages/components` changed)
 5. `pnpm build`
-6. A changeset is added if `packages/*` or `proprietary-*` changed
+6. A changeset is added if `packages/*` or `proprietary-*` changed (not needed for script-only devDependency updates, see [§5](#5-versioning-and-releasing))
 7. Every schema switcher (`api-schema.ts`, `tools-schema.ts`) exports from `.prod`

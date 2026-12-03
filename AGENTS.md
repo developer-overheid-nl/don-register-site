@@ -114,7 +114,7 @@ After you push, check the latest Chromatic build for this branch.
 Details for each rule are in [MAINTENANCE.md](MAINTENANCE.md).
 
 1. On `main`, every schema switcher (`api-schema.ts`, `tools-schema.ts`) exports from `.prod`. Point it at `.test` only on a branch while developing or deploying to test (§3, §6).
-2. Add a changeset (`pnpm changeset`) for every change in `packages/*` or `proprietary-*` (§5).
+2. Add a changeset (`pnpm changeset`) for every change in `packages/*` or `proprietary-*` (§5). Exception: updating a devDependency that is only used in `package.json` scripts (for example `rimraf`).
 3. Never hand-edit generated files: `*-schema.prod.ts`, `*-schema.test.ts`, `*/CHANGELOG.md` (§3).
 4. Keep `packages/*` free of app-specific assumptions; the external register-site-template consumes them (§2).
 5. When a change makes a doc wrong, fix the owning doc in the same change (§7).
