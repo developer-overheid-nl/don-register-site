@@ -1,5 +1,13 @@
 # @developer-overheid-nl/api-register
 
+## 2.1.3
+
+### Patch Changes
+
+- Updated dependencies [de35450]
+  - @developer-overheid-nl/don-register-components@1.8.1
+  - @developer-overheid-nl/don-register-layouts@2.3.1
+
 ## 2.1.2
 
 ### Patch Changes
