@@ -62,7 +62,7 @@
     "@utrecht/data-badge-react": "catalog:",
     "clsx": "catalog:",
     "i18next": "catalog:",
-    "react-i18next": "17.1.9",
+    "react-i18next": "18.0.3",
     "react-markdown": "catalog:",
     "remark-behead": "^3.1.0"
   },
