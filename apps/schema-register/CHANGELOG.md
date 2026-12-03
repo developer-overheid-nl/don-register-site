@@ -1,5 +1,13 @@
 # @developer-overheid-nl/schema-register
 
+## 3.2.2
+
+### Patch Changes
+
+- Updated dependencies [de35450]
+  - @developer-overheid-nl/don-register-components@1.8.1
+  - @developer-overheid-nl/don-register-layouts@2.3.1
+
 ## 3.2.1
 
 ### Patch Changes
