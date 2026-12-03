@@ -7,7 +7,7 @@ description: Vraag schrijfrechten aan om API's toe te voegen of bij te werken in
 ## API's toevoegen aan het API-register
 
 Het API-register maakt API's van overheidsorganisaties vindbaar, bruikbaar en duurzaam toegankelijk. Het toevoegen en bijwerken van API's verloopt uitsluitend via de **API van het register**.
-Hiervoor zijn schrijfrechten nodig, die alleen verstrekt worden aan zogenaamde *trusted clients*. Dit zijn clients die bekend zijn bij ons en alleen (semi-)overheidsorganisaties komen hiervoor in aanmerking.
+Hiervoor zijn schrijfrechten nodig, die alleen verstrekt worden aan zogenaamde _trusted clients_. Dit zijn clients die bekend zijn bij ons en alleen (semi-)overheidsorganisaties komen hiervoor in aanmerking.
 Met deze credentials heb je ook toegang tot de API van het [OSS-register](https://oss.developer.overheid.nl/repositories/toevoegen).
 
 ### Schrijfrechten aanvragen
@@ -26,7 +26,7 @@ Bekijk voor de technische werking van de API onze API-documentatie: <https://api
 
 ### API verwijderen
 
-Een API kan niet zomaar uit het register verwijderd worden, omdat de reden voor verwijdering vaak een uitfasering betreft. Voor het API-register betekent dit echter dat de status van de API in *retired* (zie hieronder) is veranderd, wat aangegeven kan worden in de OpenAPI-specificatie.
+Een API kan niet zomaar uit het register verwijderd worden, omdat de reden voor verwijdering vaak een uitfasering betreft. Voor het API-register betekent dit echter dat de status van de API in _retired_ (zie hieronder) is veranderd, wat aangegeven kan worden in de OpenAPI-specificatie.
 Mocht een API onverhoopt tóch verwijderd moeten worden (bijvoorbeeld door een foutieve registratie), neem dan contact met ons op.
 
 ### Versionering & lifecycle

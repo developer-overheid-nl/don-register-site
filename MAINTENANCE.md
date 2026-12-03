@@ -7,13 +7,13 @@ Written for developers and AI agents. For commands and architecture, see [AGENTS
 
 Each topic has one home. Update that home; link to it from elsewhere instead of copying.
 
-| Topic | Home | Language |
-| :-- | :-- | :-- |
-| What the project is, packages/apps overview, proprietary alias, structure diagram, contact | [README.md](README.md) | Dutch |
-| Commands, architecture, data flow, page structure, Storybook conventions | [AGENTS.md](AGENTS.md) (loaded automatically by agents via `CLAUDE.md`) | English |
-| Where things go, update procedures, releasing, deploying, keeping docs current | `MAINTENANCE.md` (this file) | English |
-| How to write a changeset | [.changeset/README.md](.changeset/README.md) | English |
-| Front-matter for `.md` content pages, app folder layout | [apps/api-register/README.md](apps/api-register/README.md) | Dutch |
+| Topic                                                                                      | Home                                                                    | Language |
+| :----------------------------------------------------------------------------------------- | :---------------------------------------------------------------------- | :------- |
+| What the project is, packages/apps overview, proprietary alias, structure diagram, contact | [README.md](README.md)                                                  | Dutch    |
+| Commands, architecture, data flow, page structure, Storybook conventions                   | [AGENTS.md](AGENTS.md) (loaded automatically by agents via `CLAUDE.md`) | English  |
+| Where things go, update procedures, releasing, deploying, keeping docs current             | `MAINTENANCE.md` (this file)                                            | English  |
+| How to write a changeset                                                                   | [.changeset/README.md](.changeset/README.md)                            | English  |
+| Front-matter for `.md` content pages, app folder layout                                    | [apps/api-register/README.md](apps/api-register/README.md)              | Dutch    |
 
 Other developer docs:
 
@@ -30,24 +30,24 @@ Other developer docs:
 
 ## 2. Where things go
 
-| I want to add… | Put it in… | Also… |
-| :-- | :-- | :-- |
-| A generic React component | `packages/components/src/<name>/<Name>.tsx` | Add `<Name>.stories.tsx` (see Storybook conventions in AGENTS.md), export it from `src/index.ts`, add a changeset |
-| A component used by one app only | `apps/<app>/src/components/` (+ `*.module.css`) | Promote it to `packages/components` once a second app needs it |
-| A page shell / layout | `packages/layouts/src/don/` | Export it from `packages/layouts/src/index.ts`, add a changeset |
-| A pure helper shared by apps | `packages/layouts/src/helpers/` | Colocated `*.test.ts`, export from `helpers/index.ts`, add a changeset |
-| A helper for one app | `apps/<app>/src/helpers/` or next to the component that uses it | Colocated `*.test.ts` |
-| A UI string | `packages/locales/nl/translation.json` | Add a changeset |
-| An app-specific string override | `i18n` in `apps/<app>/app.config.ts` | — |
-| Title, meta, navigation, footer, item labels | `apps/<app>/app.config.ts` | — |
-| A route | `apps/<app>/src/pages/` | Follow the routing pattern in AGENTS.md (`pagina/[...page]`, `[id]`) |
-| A static content page | `apps/<app>/src/pages/*.md` | Front-matter per [apps/api-register/README.md](apps/api-register/README.md) |
-| A form submission / mutation | `apps/<app>/src/actions/index.ts` (Astro Actions) | Not an API route |
-| A server env var or secret | `env.schema` in `apps/<app>/astro.config.mjs` | Add it to `.env.mode.example`; if CI needs it, add the secret to `build.yml` and list it in [§6](#6-deploying) |
-| Logos, fonts, icons with copyright | `proprietary-don/` | Add a royalty-free equivalent to `proprietary-example/` with the same export names |
-| Static files for one app | `apps/<app>/public/` | — |
-| An end-to-end test | `cypress/e2e/<app>/*.cy.ts` | — |
-| An OpenAPI backend | `redocly.yaml` | Run `pnpm generate:oas:types` |
+| I want to add…                               | Put it in…                                                      | Also…                                                                                                             |
+| :------------------------------------------- | :-------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------- |
+| A generic React component                    | `packages/components/src/<name>/<Name>.tsx`                     | Add `<Name>.stories.tsx` (see Storybook conventions in AGENTS.md), export it from `src/index.ts`, add a changeset |
+| A component used by one app only             | `apps/<app>/src/components/` (+ `*.module.css`)                 | Promote it to `packages/components` once a second app needs it                                                    |
+| A page shell / layout                        | `packages/layouts/src/don/`                                     | Export it from `packages/layouts/src/index.ts`, add a changeset                                                   |
+| A pure helper shared by apps                 | `packages/layouts/src/helpers/`                                 | Colocated `*.test.ts`, export from `helpers/index.ts`, add a changeset                                            |
+| A helper for one app                         | `apps/<app>/src/helpers/` or next to the component that uses it | Colocated `*.test.ts`                                                                                             |
+| A UI string                                  | `packages/locales/nl/translation.json`                          | Add a changeset                                                                                                   |
+| An app-specific string override              | `i18n` in `apps/<app>/app.config.ts`                            | —                                                                                                                 |
+| Title, meta, navigation, footer, item labels | `apps/<app>/app.config.ts`                                      | —                                                                                                                 |
+| A route                                      | `apps/<app>/src/pages/`                                         | Follow the routing pattern in AGENTS.md (`pagina/[...page]`, `[id]`)                                              |
+| A static content page                        | `apps/<app>/src/pages/*.md`                                     | Front-matter per [apps/api-register/README.md](apps/api-register/README.md)                                       |
+| A form submission / mutation                 | `apps/<app>/src/actions/index.ts` (Astro Actions)               | Not an API route                                                                                                  |
+| A server env var or secret                   | `env.schema` in `apps/<app>/astro.config.mjs`                   | Add it to `.env.mode.example`; if CI needs it, add the secret to `build.yml` and list it in [§6](#6-deploying)    |
+| Logos, fonts, icons with copyright           | `proprietary-don/`                                              | Add a royalty-free equivalent to `proprietary-example/` with the same export names                                |
+| Static files for one app                     | `apps/<app>/public/`                                            | —                                                                                                                 |
+| An end-to-end test                           | `cypress/e2e/<app>/*.cy.ts`                                     | —                                                                                                                 |
+| An OpenAPI backend                           | `redocly.yaml`                                                  | Run `pnpm generate:oas:types`                                                                                     |
 
 **Rule:** code in `packages/*` must not assume a specific app. The [register-site-template](https://github.com/developer-overheid-nl/register-site-template) consumes these packages as-is.
 
@@ -55,11 +55,11 @@ Other developer docs:
 
 ## 3. Generated files: never edit by hand
 
-| File(s) | Regenerate with |
-| :-- | :-- |
-| `apps/*/src/types/*-schema.prod.ts`, `*-schema.test.ts` | `pnpm generate:oas:types` |
-| `*/CHANGELOG.md` (not the root index) | Changesets (`publish.yml` / `pnpm changesets:version`) |
-| `.astro/`, `dist/`, `storybook-static/` | Build output, git-ignored |
+| File(s)                                                 | Regenerate with                                        |
+| :------------------------------------------------------ | :----------------------------------------------------- |
+| `apps/*/src/types/*-schema.prod.ts`, `*-schema.test.ts` | `pnpm generate:oas:types`                              |
+| `*/CHANGELOG.md` (not the root index)                   | Changesets (`publish.yml` / `pnpm changesets:version`) |
+| `.astro/`, `dist/`, `storybook-static/`                 | Build output, git-ignored                              |
 
 Hand-written files next to the generated types:
 
@@ -78,7 +78,7 @@ Hand-written files next to the generated types:
 4. Bump the pinned devDependencies in the root `package.json` (Biome, Changesets, Storybook, Cypress, Playwright, lefthook, …).
 5. Check each entry under `overrides:` in `pnpm-workspace.yaml`. Remove it if the upstream fix has landed.
 6. Run `pnpm install`, then the [verify set](#8-before-you-open-a-pull-request).
-7. Add a changeset for every package whose dependencies changed.
+7. Add a changeset for every package whose dependencies changed. Exception: devDependencies used only in `package.json` scripts (for example `rimraf`).
 
 ### Major upgrades (Astro, RHC, Storybook, Biome, React)
 
@@ -126,6 +126,7 @@ Versioning uses [Changesets](https://github.com/changesets/changesets) and [SemV
 - Always for changes in `packages/*` or `proprietary-*`.
 - For app changes you want in the app's changelog.
 - Not for root-only changes (docs, CI, root config).
+- Not for updates of devDependencies that are only used in `package.json` scripts (for example `rimraf` in `packages/components`), because they end up in nothing that is released.
 
 **Published to npm (public):**
 
@@ -144,6 +145,8 @@ Versioning uses [Changesets](https://github.com/changesets/changesets) and [SemV
 
 Canary releases: `pnpm changesets:version:canary` and `pnpm changesets:publish:canary`.
 
+`.changeset/config.json` sets `"format": false`. Since Changesets 3.1 the CLI auto-detects Biome and runs `pnpm exec @biomejs/biome format`, which fails under pnpm (the binary is `biome`) and breaks `changeset version`. Biome excludes the generated `CHANGELOG.md` files anyway. Re-test `pnpm changesets:version` in a throwaway worktree before removing this setting.
+
 ## 6. Deploying
 
 Deploys go through GitHub Actions and a separate infra repository. This repo never deploys directly.
@@ -151,14 +154,14 @@ Three images are built: `ghcr.io/developer-overheid-nl/don-register-site` (api),
 
 ### Variables and secrets
 
-| Name | Type | Used by |
-| :-- | :-- | :-- |
-| `INFRA_REPO` | Organization variable, e.g. `developer-overheid-nl/don-infra` | deploy-test, deploy-prod |
-| `KUSTOMIZE_PATH_API`, `KUSTOMIZE_PATH_OSS`, `KUSTOMIZE_PATH_SCHEMA` | Repository variables, base path e.g. `apps/oss/overlays/` | deploy-test, deploy-prod |
-| `RELEASE_PROCES_APP_ID`, `RELEASE_PROCES_APP_PRIVATE_KEY` | Secrets: GitHub App that writes to the infra repo | deploy-test, deploy-prod |
-| `CHANGELOG_APP_CLIENT_ID` (variable), `CHANGELOG_APP_PRIVATE_KEY` (secret) | GitHub App that opens the "Version Packages" PR | publish |
-| `API_X_API_KEY`, `PIWIK_PRO_SITE_ID` | Secrets written to `.env.production.local` for the CI build | build |
-| `CHROMATIC_PROJECT_TOKEN` | Secret | chromatic |
+| Name                                                                       | Type                                                          | Used by                  |
+| :------------------------------------------------------------------------- | :------------------------------------------------------------ | :----------------------- |
+| `INFRA_REPO`                                                               | Organization variable, e.g. `developer-overheid-nl/don-infra` | deploy-test, deploy-prod |
+| `KUSTOMIZE_PATH_API`, `KUSTOMIZE_PATH_OSS`, `KUSTOMIZE_PATH_SCHEMA`        | Repository variables, base path e.g. `apps/oss/overlays/`     | deploy-test, deploy-prod |
+| `RELEASE_PROCES_APP_ID`, `RELEASE_PROCES_APP_PRIVATE_KEY`                  | Secrets: GitHub App that writes to the infra repo             | deploy-test, deploy-prod |
+| `CHANGELOG_APP_CLIENT_ID` (variable), `CHANGELOG_APP_PRIVATE_KEY` (secret) | GitHub App that opens the "Version Packages" PR               | publish                  |
+| `API_X_API_KEY`, `PIWIK_PRO_SITE_ID`                                       | Secrets written to `.env.production.local` for the CI build   | build                    |
+| `CHROMATIC_PROJECT_TOKEN`                                                  | Secret                                                        | chromatic                |
 
 ### Deploy to test
 
@@ -179,28 +182,28 @@ Three images are built: `ghcr.io/developer-overheid-nl/don-register-site` (api),
 
 ### Other automated workflows
 
-| Workflow | Trigger | Does |
-| :-- | :-- | :-- |
-| `build.yml` | every push | Unit tests, build, Cypress (api + oss), Docker images |
-| `pull_request.yml` | push, PR | `biome ci` (`--error-on-warnings` on PRs) |
-| `json-ci.yml` | PR | JSON and OpenAPI validation (Super-Linter) |
-| `chromatic.yml` | push | Visual tests of Storybook |
-| `deploy-github-pages.yml` | push to `main` | Publishes Storybook to GitHub Pages |
-| `publish.yml` | push to `main` | Changesets release (see [§5](#5-versioning-and-releasing)) |
+| Workflow                  | Trigger        | Does                                                       |
+| :------------------------ | :------------- | :--------------------------------------------------------- |
+| `build.yml`               | every push     | Unit tests, build, Cypress (api + oss), Docker images      |
+| `pull_request.yml`        | push, PR       | `biome ci` (`--error-on-warnings` on PRs)                  |
+| `json-ci.yml`             | PR             | JSON and OpenAPI validation (Super-Linter)                 |
+| `chromatic.yml`           | push           | Visual tests of Storybook                                  |
+| `deploy-github-pages.yml` | push to `main` | Publishes Storybook to GitHub Pages                        |
+| `publish.yml`             | push to `main` | Changesets release (see [§5](#5-versioning-and-releasing)) |
 
 ## 7. Keeping docs current
 
 Update the owning doc in the same pull request as the change.
 
-| When you change… | Update… |
-| :-- | :-- |
-| A root `package.json` script | Commands in [AGENTS.md](AGENTS.md) |
-| Architecture, routing, or a shared component boundary | [AGENTS.md](AGENTS.md) |
-| A Storybook convention or tag | Storybook conventions in [AGENTS.md](AGENTS.md) |
-| A workflow, CI variable or secret | [§6](#6-deploying) of this file |
-| Where a kind of file lives | [§2](#2-where-things-go) of this file |
-| Package or app list | [README.md](README.md), the root [CHANGELOG.md](CHANGELOG.md), [publiccode.yml](publiccode.yml), [§4 Adding a new app](#adding-a-new-app) |
-| Public API of a published package | That package's `README.md` + a changeset |
+| When you change…                                      | Update…                                                                                                                                   |
+| :---------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------- |
+| A root `package.json` script                          | Commands in [AGENTS.md](AGENTS.md)                                                                                                        |
+| Architecture, routing, or a shared component boundary | [AGENTS.md](AGENTS.md)                                                                                                                    |
+| A Storybook convention or tag                         | Storybook conventions in [AGENTS.md](AGENTS.md)                                                                                           |
+| A workflow, CI variable or secret                     | [§6](#6-deploying) of this file                                                                                                           |
+| Where a kind of file lives                            | [§2](#2-where-things-go) of this file                                                                                                     |
+| Package or app list                                   | [README.md](README.md), the root [CHANGELOG.md](CHANGELOG.md), [publiccode.yml](publiccode.yml), [§4 Adding a new app](#adding-a-new-app) |
+| Public API of a published package                     | That package's `README.md` + a changeset                                                                                                  |
 
 **For agents:** treat a doc that disagrees with the code as a bug. Fix the doc in the same change, or report it if fixing is out of scope.
 
@@ -211,5 +214,5 @@ Update the owning doc in the same pull request as the change.
 3. `pnpm test -- run`
 4. `pnpm test:storybook` (if `packages/components` changed)
 5. `pnpm build`
-6. A changeset is added if `packages/*` or `proprietary-*` changed
+6. A changeset is added if `packages/*` or `proprietary-*` changed (not needed for script-only devDependency updates, see [§5](#5-versioning-and-releasing))
 7. Every schema switcher (`api-schema.ts`, `tools-schema.ts`) exports from `.prod`

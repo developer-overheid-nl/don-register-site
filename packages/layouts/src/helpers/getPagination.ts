@@ -197,10 +197,7 @@ export const getPagination = (
         ).toString(),
         label: pagination.currentPage || 0,
         current: true,
-        range: [
-          rangeBegin,
-          rangeEnd > pagination.totalCount ? pagination.totalCount : rangeEnd,
-        ],
+        range: [rangeBegin, Math.min(rangeEnd, pagination.totalCount)],
       });
     }
   }
