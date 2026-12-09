@@ -32,13 +32,16 @@ const SearchSelectFilter = ({
   onChange,
 }: SearchSelectFilterProps) => {
   const { t } = useTranslation();
+  // The API leaves `options` out when a filter has no options, for example when
+  // a search or another filter leaves no results.
+  const options = facet.options ?? [];
   const [query, setQuery] = useState("");
   const [showMore, setShowMore] = useState(false);
   // Selected values, tracked client-side so selected options can be kept visible
   const [selectedValues, setSelectedValues] = useState(
     () =>
       new Set(
-        facet.options
+        options
           .filter((option) => option.selected)
           .map((option) => option.value),
       ),
@@ -52,14 +55,13 @@ const SearchSelectFilter = ({
   const searchResults =
     query === ""
       ? undefined
-      : facet.options.filter((option) =>
+      : options.filter((option) =>
           option.label.toLowerCase().includes(normalizedQuery),
         );
 
   // Show search results while searching, otherwise fall back to all or the top options
   const visibleOptions =
-    searchResults ??
-    (showMore ? facet.options : facet.options.slice(0, showTop));
+    searchResults ?? (showMore ? options : options.slice(0, showTop));
 
   // Visible options plus the selected options, so a selection never disappears
   const visibleValues = new Set([
@@ -110,7 +112,7 @@ const SearchSelectFilter = ({
       <Group
         className={clsx(styles.scrollArea, styles[showMore ? "more" : "less"])}
       >
-        {facet.options.map((option) => (
+        {options.map((option) => (
           <Option
             key={option.value}
             label={option.label}
@@ -130,7 +132,7 @@ const SearchSelectFilter = ({
           {t("components.no-options-found")}
         </Alert>
       ) : null}
-      {!searchResults && facet.options.length > showTop ? (
+      {!searchResults && options.length > showTop ? (
         <div className={styles.moreButton}>
           <LinkButton
             appearance="small"
