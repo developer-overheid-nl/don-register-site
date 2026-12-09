@@ -43,18 +43,21 @@ export interface DateFilterData extends BaseFilterItems {
 
 export interface MultiSelectFilterData extends BaseFilterItems {
   type: FilterType.Multi;
-  options: SelectOption[];
+  /** Left out by the API when there are no options. */
+  options?: SelectOption[];
 }
 
 export interface SingleSelectFilterData extends BaseFilterItems {
   type: FilterType.Single;
-  options: SelectOption[];
+  /** Left out by the API when there are no options. */
+  options?: SelectOption[];
 }
 
 export interface SearchSelectFilterData extends BaseFilterItems {
   /** `search-select` is deprecated and handled as `search-single-select`. */
   type: FilterType.SearchSingle | FilterType.SearchMulti | FilterType.Search;
-  options: SelectOption[];
+  /** Left out by the API when there are no options. */
+  options?: SelectOption[];
   /** Number of options shown before "show more" is used. */
   showTop?: number;
 }
