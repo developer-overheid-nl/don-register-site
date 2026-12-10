@@ -21,12 +21,13 @@ export const getSelectedFilters = (
         filter.type === FilterType.Multi ||
         filter.type === FilterType.SearchMulti
       ) {
-        const keys: (string | [string, string])[] = filter.options
-          ?.filter((option) => option.selected)
-          .map((option) =>
-            withLabels ? [option.value, option.label] : option.value,
-          );
-        if (keys?.length > 0) {
+        const keys: (string | [string, string])[] =
+          filter.options
+            ?.filter((option) => option.selected)
+            .map((option) =>
+              withLabels ? [option.value, option.label] : option.value,
+            ) ?? [];
+        if (keys.length > 0) {
           acc[filter.key] = keys;
         }
       } else if (filter.type === FilterType.Toggle && filter.value) {
@@ -71,12 +72,13 @@ export const getSelectedFiltersMap = (
         filter.type === FilterType.Multi ||
         filter.type === FilterType.SearchMulti
       ) {
-        const keys: (string | [string, string])[] = filter.options
-          ?.filter((option) => option.selected)
-          .map((option) =>
-            withLabels ? [option.value, option.label] : option.value,
-          );
-        if (keys?.length > 0) {
+        const keys: (string | [string, string])[] =
+          filter.options
+            ?.filter((option) => option.selected)
+            .map((option) =>
+              withLabels ? [option.value, option.label] : option.value,
+            ) ?? [];
+        if (keys.length > 0) {
           withLabels
             ? acc.set([filter.key, filter.label], keys)
             : acc.set(filter.key, keys);

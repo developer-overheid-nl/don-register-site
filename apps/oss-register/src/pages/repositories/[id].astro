@@ -44,6 +44,7 @@ import createClient from "openapi-fetch";
 import appConfig from "../../../app.config";
 import { ProjectsAccordion } from "../../components/ProjectsAccordion";
 import RepoIcon from "../../components/RepoIcon.astro";
+import { getErrorMessage } from "../../helpers/getErrorMessage";
 import { ApiPaths, type paths } from "../../types/api-schema";
 
 const { id = "" } = Astro.params;
@@ -101,8 +102,7 @@ const getLang = (langKeys: Array<string>) =>
 
 { error && (
   <DonBasic appConfig={appConfig} titlePage="API niet gevonden">
-    {/* biome-ignore lint/suspicious/noExplicitAny: error handling needs any at this moment */}
-    <Alert type="error">{(error as unknown as any).message || (error as unknown as any).detail || `${status}: ${statusText}` || t('components.fuzz-error')}</Alert>
+    <Alert type="error">{getErrorMessage(error) || `${status}: ${statusText}` || t('components.fuzz-error')}</Alert>
     <Paragraph>{t('components.item-not-found-error')}</Paragraph>
   </DonBasic>
 )}

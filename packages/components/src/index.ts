@@ -65,6 +65,7 @@ export {
   type FilterData,
   getSelectedFilters,
   getSelectedFiltersMap,
+  type SelectedFiltersMap,
 } from "./facetFilters/FacetFilters";
 export { default as Fieldset } from "./fieldset/FieldSet";
 export { default as Filters } from "./filters/Filters";

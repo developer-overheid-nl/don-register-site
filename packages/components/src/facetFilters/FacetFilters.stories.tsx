@@ -144,7 +144,10 @@ const organisationMultiSearchFilter = {
   type: "search-multi-select",
   options: (
     organisationSearchFilter as Extract<FilterData, { showTop?: number }>
-  ).options.map((option) => ({ ...option, selected: option.value === "rvig" })),
+  ).options?.map((option) => ({
+    ...option,
+    selected: option.value === "rvig",
+  })),
 } as unknown as FilterData;
 
 /**

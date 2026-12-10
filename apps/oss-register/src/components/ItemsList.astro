@@ -1,0 +1,56 @@
+---
+import {
+  API_ENDPOINT,
+  API_URL,
+  API_VERSION,
+  API_X_API_KEY,
+  PIWIK_PRO_ACCOUNT_ADDRESS,
+  PIWIK_PRO_SITE_ID,
+} from "astro:env/server";
+import createClient from "openapi-fetch";
+import appConfig from "../../app.config";
+import { ApiPaths, type paths } from "../types/api-schema";
+
+const APIS_RESOURCE = ApiPaths.listRepositories;
+
+const referer = Astro.request.headers.get("Referer");
+
+if (!referer) {
+  throw new Error("Referer header is missing");
+}
+
+const url = new URL(referer);
+
+const { routingObj } = Astro.props;
+
+const client = createClient<paths>({
+  baseUrl: `${API_URL}/${API_ENDPOINT}/${API_VERSION}`,
+});
+
+const {
+  data,
+  error,
+  response: { status, statusText, headers },
+} = await client
+  .GET(APIS_RESOURCE, {
+    params: {
+      query: {
+        page: Number(routingObj.pattern.params.page),
+        ...routingObj.queryObject,
+      },
+    },
+    headers: {
+      "x-api-key": API_X_API_KEY,
+    },
+  })
+  .catch((error) => {
+    console.error(error);
+    return { data: null, error, response: new Response() };
+  });
+
+console.log(url.searchParams, routingObj, routingObj.pattern.page, error, data);
+---
+
+<pre>
+  {JSON.stringify(data, null, 2)}
+</pre>
