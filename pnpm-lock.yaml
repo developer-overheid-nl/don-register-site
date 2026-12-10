@@ -100,8 +100,8 @@ catalogs:
       specifier: 19.2.9
       version: 19.2.9
     '@types/react-dom':
-      specifier: 19.2.3
-      version: 19.2.3
+      specifier: 19.3.0
+      version: 19.3.0
     '@utrecht/component-library-css':
       specifier: 9.0.12
       version: 9.0.12
@@ -159,13 +159,6 @@ catalogs:
     vitest:
       specifier: 5.1.2
       version: 5.1.2
-  react19:
-    '@types/react':
-      specifier: '>=19.2 <19.3'
-      version: 19.2.9
-    '@types/react-dom':
-      specifier: '>=19.2 <19.3'
-      version: 19.2.3
 
 overrides:
   '@babel/core@<=7.29.0': '>=7.29.6'
@@ -207,7 +200,7 @@ importers:
         version: 11.1.15(astro@7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@astrojs/react':
         specifier: 'catalog:'
-        version: 7.1.9(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.1.9(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@developer-overheid-nl/don-register-components':
         specifier: workspace:*
         version: link:packages/components
@@ -219,13 +212,13 @@ importers:
         version: link:proprietary-don
       '@piwikpro/react-piwik-pro':
         specifier: 'catalog:'
-        version: 3.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 3.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@types/react':
         specifier: 'catalog:'
         version: 19.2.9
       '@types/react-dom':
         specifier: 'catalog:'
-        version: 19.2.3(@types/react@19.2.9)
+        version: 19.3.0(@types/react@19.2.9)
       astro:
         specifier: 'catalog:'
         version: 7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1)
@@ -243,7 +236,7 @@ importers:
         version: 19.2.3
       react-dom:
         specifier: 19.2.3
-        version: 19.2.3(react@19.2.3)
+        version: 19.3.1(react@19.2.3)
       react-markdown:
         specifier: 'catalog:'
         version: 10.1.0(@types/react@19.2.9)(react@19.2.3)
@@ -277,13 +270,13 @@ importers:
         version: 10.6.10(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))
       '@storybook/addon-docs':
         specifier: 10.6.10
-        version: 10.6.10(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))
+        version: 10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))
       '@storybook/addon-vitest':
         specifier: 10.6.10
         version: 10.6.10(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(vitest@5.1.2)
       '@storybook/react-vite':
         specifier: 10.6.10
-        version: 10.6.10(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(rollup@4.61.0)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(typescript@5.9.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(rollup@4.61.0)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(typescript@5.9.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@utrecht/component-library-css':
         specifier: 'catalog:'
         version: 9.0.12
@@ -343,7 +336,7 @@ importers:
         version: 8.1.6(@astrojs/markdown-satteri@0.4.10)(astro@7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@astrojs/react':
         specifier: 'catalog:'
-        version: 7.1.9(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.1.9(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@developer-overheid-nl/don-register-components':
         specifier: workspace:*
         version: link:../../packages/components
@@ -352,7 +345,7 @@ importers:
         version: link:../../packages/layouts
       '@piwikpro/react-piwik-pro':
         specifier: 'catalog:'
-        version: 3.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 3.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       altcha:
         specifier: 'catalog:'
         version: 3.8.0
@@ -373,7 +366,7 @@ importers:
         version: 19.2.3
       react-dom:
         specifier: 19.2.3
-        version: 19.2.3(react@19.2.3)
+        version: 19.3.1(react@19.2.3)
     devDependencies:
       '@csstools/postcss-global-data':
         specifier: 'catalog:'
@@ -398,7 +391,7 @@ importers:
         version: 8.1.6(@astrojs/markdown-satteri@0.4.10)(astro@7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@astrojs/react':
         specifier: 'catalog:'
-        version: 7.1.9(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.1.9(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@developer-overheid-nl/don-register-components':
         specifier: workspace:*
         version: link:../../packages/components
@@ -407,7 +400,7 @@ importers:
         version: link:../../packages/layouts
       '@piwikpro/react-piwik-pro':
         specifier: 'catalog:'
-        version: 3.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 3.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       astro:
         specifier: 'catalog:'
         version: 7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1)
@@ -422,7 +415,7 @@ importers:
         version: 19.2.3
       react-dom:
         specifier: 19.2.3
-        version: 19.2.3(react@19.2.3)
+        version: 19.3.1(react@19.2.3)
     devDependencies:
       '@csstools/postcss-global-data':
         specifier: 'catalog:'
@@ -447,7 +440,7 @@ importers:
         version: 8.1.6(@astrojs/markdown-satteri@0.4.10)(astro@7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@astrojs/react':
         specifier: 'catalog:'
-        version: 7.1.9(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 7.1.9(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@developer-overheid-nl/don-register-components':
         specifier: workspace:*
         version: link:../../packages/components
@@ -456,7 +449,7 @@ importers:
         version: link:../../packages/layouts
       '@piwikpro/react-piwik-pro':
         specifier: 'catalog:'
-        version: 3.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 3.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       astro:
         specifier: 'catalog:'
         version: 7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1)
@@ -471,7 +464,7 @@ importers:
         version: 19.2.3
       react-dom:
         specifier: 19.2.3
-        version: 19.2.3(react@19.2.3)
+        version: 19.3.1(react@19.2.3)
     devDependencies:
       '@csstools/postcss-global-data':
         specifier: 'catalog:'
@@ -493,79 +486,79 @@ importers:
         version: link:../locales
       '@piwikpro/react-piwik-pro':
         specifier: 'catalog:'
-        version: 3.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 3.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/accordion-react':
         specifier: 'catalog:'
-        version: 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/alert-react':
         specifier: 'catalog:'
-        version: 3.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 3.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/article-react':
         specifier: 'catalog:'
-        version: 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/button-react':
         specifier: 'catalog:'
-        version: 1.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/card-as-link-react':
         specifier: 'catalog:'
-        version: 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/components-css':
         specifier: 'catalog:'
         version: 18.0.2(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1)
       '@rijkshuisstijl-community/components-react':
         specifier: 'catalog:'
-        version: 17.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(@amsterdam/design-system-tokens@1.0.1)(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 17.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(@amsterdam/design-system-tokens@1.0.1)(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/data-badge-button-react':
         specifier: 'catalog:'
-        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/data-summary-item-react':
         specifier: 'catalog:'
-        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/data-summary-react':
         specifier: 'catalog:'
-        version: 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/design-tokens':
         specifier: 'catalog:'
         version: 18.0.1
       '@rijkshuisstijl-community/fieldset-react':
         specifier: 'catalog:'
-        version: 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/footer-css':
         specifier: 'catalog:'
         version: 1.0.1
       '@rijkshuisstijl-community/footer-react':
         specifier: 'catalog:'
-        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/heading-group-react':
         specifier: 'catalog:'
-        version: 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/heading-react':
         specifier: 'catalog:'
-        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/icon-react':
         specifier: 'catalog:'
-        version: 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/link-button-react':
         specifier: 'catalog:'
-        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/link-list-react':
         specifier: 'catalog:'
-        version: 1.1.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/link-react':
         specifier: 'catalog:'
-        version: 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/navigation-bar-react':
         specifier: 'catalog:'
-        version: 1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/paragraph-react':
         specifier: 'catalog:'
-        version: 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/radio-react':
         specifier: 'catalog:'
-        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/text-input-react':
         specifier: 'catalog:'
-        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@types/react':
         specifier: catalog:react19
         version: 19.2.9
@@ -574,10 +567,10 @@ importers:
         version: 19.2.3(@types/react@19.2.9)
       '@utrecht/component-library-react':
         specifier: 'catalog:'
-        version: 15.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 15.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/data-badge-react':
         specifier: 'catalog:'
-        version: 1.0.9(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        version: 1.0.9(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       clsx:
         specifier: 'catalog:'
         version: 2.1.1
@@ -589,10 +582,10 @@ importers:
         version: 19.2.3
       react-dom:
         specifier: 19.2.3
-        version: 19.2.3(react@19.2.3)
+        version: 19.3.1(react@19.2.3)
       react-i18next:
         specifier: 17.1.9
-        version: 17.1.9(i18next@26.5.12(typescript@5.9.3))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(typescript@5.9.3)
+        version: 17.1.9(i18next@26.5.12(typescript@5.9.3))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(typescript@5.9.3)
       react-markdown:
         specifier: 'catalog:'
         version: 10.1.0(@types/react@19.2.9)(react@19.2.3)
@@ -662,14 +655,14 @@ importers:
         version: 19.2.3
       react-dom:
         specifier: 19.2.3
-        version: 19.2.3(react@19.2.3)
+        version: 19.3.1(react@19.2.3)
     devDependencies:
       '@types/react':
         specifier: 'catalog:'
         version: 19.2.9
       '@types/react-dom':
         specifier: 'catalog:'
-        version: 19.2.3(@types/react@19.2.9)
+        version: 19.3.0(@types/react@19.2.9)
 
   proprietary-example:
     dependencies:
@@ -681,14 +674,14 @@ importers:
         version: 19.2.3
       react-dom:
         specifier: 19.2.3
-        version: 19.2.3(react@19.2.3)
+        version: 19.3.1(react@19.2.3)
     devDependencies:
       '@types/react':
         specifier: 'catalog:'
         version: 19.2.9
       '@types/react-dom':
         specifier: 'catalog:'
-        version: 19.2.3(@types/react@19.2.9)
+        version: 19.3.0(@types/react@19.2.9)
 
 packages:
 
@@ -743,24 +736,28 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@astrojs/compiler-binding-linux-arm64-musl@0.5.3':
     resolution: {integrity: sha512-DRcjEOFWcMbaaTsbOEferYozr2zDUf/roDzcF6WxHSSto+rqZ1N87xxj/pjOpz0JtTBlZ3V59nZGONcNiQUSWw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@astrojs/compiler-binding-linux-x64-gnu@0.5.3':
     resolution: {integrity: sha512-8rIMmEFtuVe5mMvwBR59uSHZL7CaJ/CPm5Hh3r3Bd5JLoSPkBbl1xk8kwUkNKJ0QSbGEFdWkUnx73JRZq46i2A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@astrojs/compiler-binding-linux-x64-musl@0.5.3':
     resolution: {integrity: sha512-+sZCsIXq/PQBiemALIr+GbERKQbQ82mHW2ibJUlCDtsjyFA/8Udm8WGZhS7AGjb2P9ekQ4j7Z8dbxb0f3E0oZw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@astrojs/compiler-binding-wasm32-wasi@0.5.3':
     resolution: {integrity: sha512-cEhZ7XAoZYffJdNYb3MDWci1UKhSEjPN+DMaLEB8X1tKlhlYNw9eVWUyNZTe1gb3nr7JJBVXdXDioqE00dyVLQ==}
@@ -986,24 +983,28 @@ packages:
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@biomejs/cli-linux-arm64@2.6.9':
     resolution: {integrity: sha512-x73OpQSuQLuvNfzXWEjf0mK95NxlJQX4eG/jmuSrGWOz+/jcLUE4N/21yBu3n0X+wa8bJ3NsWNvmNacLnyc2CQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@biomejs/cli-linux-x64-musl@2.6.9':
     resolution: {integrity: sha512-o73Sk1hCbGOFOrDlxtpHGIubnLwMXscT32+ujMwUyq9o0f4onxO7OznzkFgcZGbwKy1R3ohroOkqZDXqj1u29g==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@biomejs/cli-linux-x64@2.6.9':
     resolution: {integrity: sha512-uVrqS0HDjRzFlx88ZpfmlZvJ+xIwTU+110vunzrYvZQ5OqXl/1ugMTNvAs61hejH7jh7iequKJwagRVarrYcSQ==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@biomejs/cli-win32-arm64@2.6.9':
     resolution: {integrity: sha512-4yvNG4nQGJsJA/PTVAt8IBFXvY6hXk4UdjtPlTf4QTMIjH7ysOwBew78bKThkRv1eyRwH2mGLIk4lAZp8tfAdw==}
@@ -1044,21 +1045,25 @@ packages:
     resolution: {integrity: sha512-aeH365GHaqv01wRSiHaGUlpL28U8e9UnV9LxjIF6BOyTj71/M5bop4HKomcis4VxFZjd68fDqNyU22yFkF/h7A==}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@bruits/satteri-linux-arm64-musl@0.11.7':
     resolution: {integrity: sha512-72WlBhuwOHm+2Nv4Qf1WzfS75PHOLz81sYkDJnmj0Rm2C4Xax5faSiTDt7vWo1IcK6rDlkuRDNnWIw8uIKWuVQ==}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@bruits/satteri-linux-x64-gnu@0.11.7':
     resolution: {integrity: sha512-gDp4v1jjckeNCetLtrMUfDV4CKGYL6fayDPdoaQq09nkDCSrclxEFK7kAmRuHhoalgsao4bZMFqQr3HQtN2NEQ==}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@bruits/satteri-linux-x64-musl@0.11.7':
     resolution: {integrity: sha512-zqzSpQLA6V3J/TO2Vjuc1VRQPIQQdoSYmzKKFL+3GwGlbXiFQP2ZUDSLw9xlm0tTKXkCM9ANr4jMiDASZ+JGUw==}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@bruits/satteri-wasm32-wasi@0.11.7':
     resolution: {integrity: sha512-L46f6rtlaBR4fsTWGCTFcXtbtka2GyM3l9TsmE0FgTxjXGq+sndYg5X3hzlhWDkNvJpRtCHCmgTRJ5+cIi4o3A==}
@@ -1418,89 +1423,105 @@ packages:
     resolution: {integrity: sha512-uobFASVW42cKPBb+Vzk/ISzq9POzJ2BurZFvZqamTctzBxcAHc8mOBg3m+kxywHoDaOFziZeTg6uCcMv3s3vkA==}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-libvips-linux-arm@1.3.5':
     resolution: {integrity: sha512-rxz62CIW3nu8nVQtjNzLsxU3I590vF3KyD5WIlGAxkFRAF8SRgCxuwJDxMUDFoRXDohHFuBO9l3KNOBY4FfPzQ==}
     cpu: [arm]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-libvips-linux-ppc64@1.3.5':
     resolution: {integrity: sha512-GGNQrxW1GlzSrAYU1s0e6Uf8w24xefGnqxdeC5nebMq/3vG5zhn1nejvUOEmCP97K2W8OnE3jkz+mJiYZonR9g==}
     cpu: [ppc64]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-libvips-linux-riscv64@1.3.5':
     resolution: {integrity: sha512-GPkVkpYZ0SUIntq4rVW5rdw9MDYCMHnRk4rk7jUb9kyBHaK4hZIyzaco5c4scbcOrihrx00ju2moYIVwaQb76g==}
     cpu: [riscv64]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-libvips-linux-s390x@1.3.5':
     resolution: {integrity: sha512-euEyiYAiYzQsQaMiD2ozdHIhv6z7zpQAQ/+DF4U+rK+WX5O/HOtoUG4gzE9RDG3SnH14fjmb0doIETOmSXIXnQ==}
     cpu: [s390x]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-libvips-linux-x64@1.3.5':
     resolution: {integrity: sha512-3VGDsRGFGVidz6AIeLWYxNlo6yZizVkEr0O3dgex6rsNHtCm6jgIj6bseSfOamn8Nq/Hcw6JZ9TxTT5ASjy+Sg==}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-libvips-linuxmusl-arm64@1.3.5':
     resolution: {integrity: sha512-9HL8D3phclHet2O7tYDc2iCvXWwK53K2Aq8vAhyRP0sGlaaPkNrjPSIHB0Zv70OV/k2XEOfM/R/TOQZf5YqTuA==}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@img/sharp-libvips-linuxmusl-x64@1.3.5':
     resolution: {integrity: sha512-jqKulDPZucLJvnGhItA8h48eIiV8NbN5pPhYfv2KOYAA7JhuKSLIyrkhXcSoOpeTGpp6M9ALEPWR3WSD1lWTFg==}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@img/sharp-linux-arm64@0.35.6':
     resolution: {integrity: sha512-XcdFuf3VFqBnbe6GzK2HJVrm4qxZFjvVt7MUO3+kIY2vVVt92/6RgnFlyYPr2jIMMYh2L0u3y6Cu51W+vlDeXg==}
     engines: {node: '>=20.9.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-linux-arm@0.35.6':
     resolution: {integrity: sha512-Bt+upJ9wz8U77LRFAX+Js8m4YV77rSJzQaproiujWp+iuGixrb5K7fiB45r4z6Ggr2bNKtwOTAAYz/QwfLtGjw==}
     engines: {node: '>=20.9.0'}
     cpu: [arm]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-linux-ppc64@0.35.6':
     resolution: {integrity: sha512-kjOL3DyNNtMZp/yMMNjak5F0LrAB0tdkI23mq5vLBqKBbT/z4+Xm3BIt588j/1OIuj2/zT37B6HuuL65KLDUJQ==}
     engines: {node: '>=20.9.0'}
     cpu: [ppc64]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-linux-riscv64@0.35.6':
     resolution: {integrity: sha512-Py3xmzx9Kdfon125Y8mhUxty+8HT002EZvXpO/5ChlBUssL7/wTsdioqe90ssgcKUacBIY6XPWDCNy3ga3vO7g==}
     engines: {node: '>=20.9.0'}
     cpu: [riscv64]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-linux-s390x@0.35.6':
     resolution: {integrity: sha512-zaUowlVkx7BNhLh4FwTiR3rPK24BzgdS31V2FBdYZPVPqCjevlWj+UyoEvAjUEsaVAIBBWvJ3ykExLgMAIz/rQ==}
     engines: {node: '>=20.9.0'}
     cpu: [s390x]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-linux-x64@0.35.6':
     resolution: {integrity: sha512-z3/TzV7HWy04uyYKJwZPoUIbiKeFhDZCfDbnSs8QidcXNT+EIWm5TqveYCRqcpN3prdZsG4rp58ImdPZXmeKQQ==}
     engines: {node: '>=20.9.0'}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@img/sharp-linuxmusl-arm64@0.35.6':
     resolution: {integrity: sha512-1Zm1Fls7MArY5PYUDb9NXjm12oKCmhMoT0gd2u+gIzzXURtEe00Z7iBOYmgHmeSOk2vnQt1mQ73wvnRoWLT5Ag==}
     engines: {node: '>=20.9.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@img/sharp-linuxmusl-x64@0.35.6':
     resolution: {integrity: sha512-PW4giS1EckJ9xRssMaqByoapbipIlHqeisneFxzyMfe6DzWm7l0n7P/6pYXisNKVG0YCLpGi2O7SHlap0qn7Fg==}
     engines: {node: '>=20.9.0'}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@img/sharp-wasm32@0.35.6':
     resolution: {integrity: sha512-rHnklXQRJbyqcbSXK6mKSep9M9XM70xtiYQfwmlgzlWDgXutzvDXRL8Si2lYleuypW1VENqZoupsiKJEaS0kjg==}
@@ -1683,48 +1704,56 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-parser/binding-linux-arm64-musl@0.127.0':
     resolution: {integrity: sha512-EoTCZneNFU/P2qrpEM+RHmQwt+CvDkyGESG6qhr7KaegXLZwePfbrkCDfAk8/rhxbDUVGsZILX+2tqPzFtoFWA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@oxc-parser/binding-linux-ppc64-gnu@0.127.0':
     resolution: {integrity: sha512-zALjmZYgxFLHjXeudcDF0xFGNydTAtkAeXAr2EuC17ywCyFxcmQra4w0BMde0Yi/re4Bi4iwEoEXtYN7l6eBLQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-parser/binding-linux-riscv64-gnu@0.127.0':
     resolution: {integrity: sha512-fPP8M6zQLS7Jz7o9d5ArUSuAuSK3e+WCYVrCpdzeCOejidtZExJ9tjhDrAd3HEPqARBCPmdpqxESPFqy44vkBQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-parser/binding-linux-riscv64-musl@0.127.0':
     resolution: {integrity: sha512-7IcC4Ao02oGpfnjt+X/oF4U2mllo2qoSkw5xxiXNKL9MCTsTiAC6616beOuehdxGcnz1bRoPC1RQ2f1GQDdN+g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
+    libc: [musl]
 
   '@oxc-parser/binding-linux-s390x-gnu@0.127.0':
     resolution: {integrity: sha512-pbXIhiNFHoqWeqDNLiJ9JkpHz1IM9k4DXa66x+1GTWMG7iLxtkXgE53iiuKSXwmk3zIYmaPVfBvgcAhS583K4Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-parser/binding-linux-x64-gnu@0.127.0':
     resolution: {integrity: sha512-MYCguB9RvBvlSd6gbuNI7QwiLoCCAlGnlRJFPrzLI6U1/9wkC/WK6LtBAUln55H1Ctqw45PWmqrobKoMhsYQzQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-parser/binding-linux-x64-musl@0.127.0':
     resolution: {integrity: sha512-5eY0B/bxf1xIUxb4NOTvOI3KWtBQfPWYyKAzgcrCt0mDibSZygVpO1Pz8bkeiSZ5Jj9+M09dkggG3H8I5d0Uyg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@oxc-parser/binding-openharmony-arm64@0.127.0':
     resolution: {integrity: sha512-Gld0ajrFTUXNtdw20fVBuTQx66FA75nIVg+//pPfR3sXkuABB4mTBhl3r9JNzrJpgW//qiwxf0nWXUWGJSL3UQ==}
@@ -1800,41 +1829,49 @@ packages:
     resolution: {integrity: sha512-CUEYvlX1Fk7E9kUMzuswru1J9HLxMwnpDeQGjQuI4ZH+iNCoa2X9T+pvyzrbsgl7WnIeTFTlNlHsRfVdf5g9/g==}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-resolver/binding-linux-arm64-musl@11.21.2':
     resolution: {integrity: sha512-ViN1ZibQyxwC67GpoP33oo+S9UyUnkog13vzQb9+v9bCNvrVzJuk0MRdacjtv/9xfRMVF/eqHFyl8YOeykI10Q==}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@oxc-resolver/binding-linux-ppc64-gnu@11.21.2':
     resolution: {integrity: sha512-CU1sCqWnhGqYD5I1HedHk5pujrn7ssDkNB/AEQd/pd3D/EojVSgJUlpbafwIbyhia3PgIfkvdFpRPWSALzVumA==}
     cpu: [ppc64]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-resolver/binding-linux-riscv64-gnu@11.21.2':
     resolution: {integrity: sha512-jWVyZtIHca4Gb96x7dag+y69vlei7ffjrsveLkmf2ZhqEAz6ZSBnY1GWvgZUaZlwZP62A3xD092BW97Q5VGc+g==}
     cpu: [riscv64]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-resolver/binding-linux-riscv64-musl@11.21.2':
     resolution: {integrity: sha512-LF29obFqNgBUgDX7rmUK7M4D0JQG5LxhYzn3xXmECcHU9aQAdWG7NiY052qybtesEdwHQXKNTWYQ7mTsybNvWg==}
     cpu: [riscv64]
     os: [linux]
+    libc: [musl]
 
   '@oxc-resolver/binding-linux-s390x-gnu@11.21.2':
     resolution: {integrity: sha512-+NYcm+cCHBbtdQQ3A4phQTSuVRYnNHz7wrl9XRAPEovcdoqi0mb1K5ZOl+jN54ZD+q1zz3V0vltbFJmzecJKmw==}
     cpu: [s390x]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-resolver/binding-linux-x64-gnu@11.21.2':
     resolution: {integrity: sha512-UQqZDdG2r2HhAOsZEgufkIWHPQ886IUyuJQkoZByvzhW8j51R4UNzGBJFkTiTnLhQnggwJRdJgFWK4uY6ZVIMw==}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@oxc-resolver/binding-linux-x64-musl@11.21.2':
     resolution: {integrity: sha512-3Q9PMRjalWkT6NZ4jfujuqTCFwoWErg3y3BnOgb544B8IMw4PktiwWOigMfOHNRLMghZeJ7hpfpZf4CP7rV7Og==}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@oxc-resolver/binding-openharmony-arm64@11.21.2':
     resolution: {integrity: sha512-Eljeq3ndtyKhM+Es8LITi4Zl2htzuRZcrPMF3kMCsrILztvU6AjZ3FuEhHHKobPUB9rMpzLpJP5bDqXI7r+iog==}
@@ -2507,36 +2544,42 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@rolldown/binding-linux-arm64-musl@1.3.4':
     resolution: {integrity: sha512-Gr78X2ur/AgLCkmZgHffk/FerIX8S5zb/eII4bCcvJo0ANzeXhTShahdNbpnY6bpiszIAgIfiuKS9ziziWsamw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@rolldown/binding-linux-ppc64-gnu@1.3.4':
     resolution: {integrity: sha512-o9Wcn8nWrsQasaBRYM4d//FwhlBsTJYWkPVlhlt6FwzpwEoovY4IopRZjk5Fq3+ntRuSDORJjF/nA8sFeF2q6w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
+    libc: [glibc]
 
   '@rolldown/binding-linux-s390x-gnu@1.3.4':
     resolution: {integrity: sha512-UDWu4jkVcx2kiBKm3Ec//4lVCbeTWj8gmJ9SyLWCdLWtTlyq7fQVeVV/14nXvRtSLErvJ2+yA/Ux5taS31Y17Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
+    libc: [glibc]
 
   '@rolldown/binding-linux-x64-gnu@1.3.4':
     resolution: {integrity: sha512-W9mGtTa0w4fWh8RLMNPyaEhhcuqUfO07Q4I1bBc4PDMNg7gQSw0yPQNQ3D0qwbkXwxbyL4YrIzc8n6k1vuFExQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@rolldown/binding-linux-x64-musl@1.3.4':
     resolution: {integrity: sha512-8B+ofyQZ7/aCmkqnyMonPr5zKLqMVNczhRGFNtdIuItiwNn8iQWJawMq2E58r7bxD1XEbtRRsULY/eCWwZQ01Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@rolldown/binding-openharmony-arm64@1.3.4':
     resolution: {integrity: sha512-TlD0FSZaC7o2B4NCe9V5N11ugTnhzTM9ksj4sgRLvrKosDzjEkvlsTX3ehkw4ZlPv8AADimZZTvJGEa16pfXug==}
@@ -2607,66 +2650,79 @@ packages:
     resolution: {integrity: sha512-DxH0P3wxm+Yzs/p3zrk9dw1rURu8p0Nv5+MRK/L7OtnLNg5rLZraSBFZ8iUXOd9f2BlhJyEpIZUH/emjq4UJ4g==}
     cpu: [arm]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-arm-musleabihf@4.61.0':
     resolution: {integrity: sha512-T6ZvMNe84kAz6TBWHC7hGAoEtzP1LWYw/AqayGWEF6uISt3Abk/st06LqRD9THd7Xz3NxzurUpzAuEAUbZf+nw==}
     cpu: [arm]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-arm64-gnu@4.61.0':
     resolution: {integrity: sha512-q/4hzvQkDs8b4jIBab1pnLiiM0ayTZsN2amBFPDzuyZxjEd4wDwx0UJFYM3cOZzSf5Kw8fnWSprJzIBMkcR44Q==}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-arm64-musl@4.61.0':
     resolution: {integrity: sha512-vvYWX3akdEAY6km+9wAqFDnk6pQsbJKVnj7xawcvs/+fdlYBGp+U+Qq/lLfpIxYIZvZLHMAKD9HLdacSx/r3dw==}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-loong64-gnu@4.61.0':
     resolution: {integrity: sha512-DePa5cqOxDP/Zp0VOXpeWaGew5iIv5DXp9NYbzkX5PFQyWVX9184WCTh3hvr/7lhXo8ZVlbFLkz8+o/q1dU6gA==}
     cpu: [loong64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-loong64-musl@4.61.0':
     resolution: {integrity: sha512-LV8aWMB8UChglMCEzs7RkN0GsH29RJaLLqwm9fCIjlqwxQTiWAqNcc7wjBkH31hV0PU/yVxGYvrYsgfea2qw6g==}
     cpu: [loong64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-ppc64-gnu@4.61.0':
     resolution: {integrity: sha512-QoNSnwQtaeNu5grdBbsL0tt1uyl5EnS8DA8Mr3nluMXbhdQNyhN+G4tBax7VCdxLKj8YJ0/4OO9Ho84jMnJtKA==}
     cpu: [ppc64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-ppc64-musl@4.61.0':
     resolution: {integrity: sha512-/zZp5MKapIIApE8trN8qLGNSiRN9TUoaUZ1cmVu4XnVdd5LQLOXTtyi+vtfUbNnT3iyjzpPqYeKXmvJ+gJGYWw==}
     cpu: [ppc64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-riscv64-gnu@4.61.0':
     resolution: {integrity: sha512-RbrzcD3aJ1k3UbtMRRBNwojdVVyXjuVAFTfn/xPa6EEl6GE9Sm/akPgFTb9aAC9pMKGJ6CtWxaGrqWcabH+ySg==}
     cpu: [riscv64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-riscv64-musl@4.61.0':
     resolution: {integrity: sha512-ZF+onDsBso8PJf1XaG9lB+O9RnBpKGnY6OrzC4CSHrtC1jb6jWLTKK4bRqdoCXHd22gyr2hiYmEAm8Wns/BOCw==}
     cpu: [riscv64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-s390x-gnu@4.61.0':
     resolution: {integrity: sha512-Atk0aSIk5Zx2Wuh9dgRQgLP0Koc8hOeYpbWryMXyk8G8/HmPkwPPkMqIIDhrXHHYqfUzSJA/I7IWSBv8xSmRBA==}
     cpu: [s390x]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-x64-gnu@4.61.0':
     resolution: {integrity: sha512-0uMOcf3eZ5K+K4cYHkdxShFMPlPXCOdfDFEFn9dNYAEEd2cVvmOfH7zFgRVoDgmtQ1m9k5q7qfrHzyMAubKYUA==}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-x64-musl@4.61.0':
     resolution: {integrity: sha512-mvFtE4A/t/7hRJ7X8Ozmu8FsIkAUat2nzl12pgU337BRmq87AQUJztwHz2Zv5/tjo9/C95E66CK03SI/ToEDJw==}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-openbsd-x64@4.61.0':
     resolution: {integrity: sha512-z9b9+aTxvt8n2rNltMPvyaUfB8NJ+CVyOrGK/MdIKHx7B+lXmZpm/XbRsU7Rpf3fRqJ2uS6mBJiJveCtq8LHDg==}
@@ -2896,6 +2952,11 @@ packages:
     resolution: {integrity: sha512-jp2L/eY6fn+KgVVQAOqYItbF0VY/YApe5Mz2F0aykSO8gx31bYCZyvSeYxCHKvzHG5eZjc+zyaS5BrBWya2+kQ==}
     peerDependencies:
       '@types/react': ^19.2.0
+
+  '@types/react-dom@19.3.0':
+    resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
+    peerDependencies:
+      '@types/react': ^19.3.0
 
   '@types/react@19.2.9':
     resolution: {integrity: sha512-Lpo8kgb/igvMIPeNV2rsYKTgaORYdO1XGVZ4Qz3akwOj0ySGYMPlQWa8BaLn0G63D1aSaAQ5ldR06wCpChQCjA==}
@@ -5184,24 +5245,28 @@ packages:
     engines: {node: '>= 12.0.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   lightningcss-linux-arm64-musl@1.33.0:
     resolution: {integrity: sha512-yiO5ROMuYQgXbC60yjZU5CYSFZGKXL0HFATXt9mHJn1+zW55oCtMI9NfcVhYLMFDL7gV7oBPon/EmMMGg2OvtQ==}
     engines: {node: '>= 12.0.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   lightningcss-linux-x64-gnu@1.33.0:
     resolution: {integrity: sha512-ar+Ju7LmcN0Jo4FpL4hpFybwNG9/3A/Br5KW2n2jyODg3MEZXaDYADdemoNS+BDNfMgKvylJLj4S5tyRActuAg==}
     engines: {node: '>= 12.0.0'}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   lightningcss-linux-x64-musl@1.33.0:
     resolution: {integrity: sha512-RYiYbkokw0trfKqqzfF55lginwEPrD3OJDfTuJzFs1MK6iFnDenaz1fqLLtX4ITG3OktJQXOeTaw1awrBAlZPw==}
     engines: {node: '>= 12.0.0'}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   lightningcss-win32-arm64-msvc@1.33.0:
     resolution: {integrity: sha512-1K+MPfLSFVpphzpdbfkhlWk6wBrTObBzS2T6db10PNOZgR9GoVsAWzwNyuhUYYbTp23j+4RrncfujZ4uAzXvwA==}
@@ -5718,6 +5783,11 @@ packages:
     peerDependencies:
       react: 19.2.3
 
+  react-dom@19.3.1:
+    resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
+    peerDependencies:
+      react: 19.2.3
+
   react-i18next@17.1.9:
     resolution: {integrity: sha512-OgYqIH13XHPlWTaaI795Dz+k2AdKnXcOxNQVnf750T8Ij0TYWp1nYvXRpoJBulPqlyk2OAbn1PM4tFKiIj/byA==}
     peerDependencies:
@@ -5843,6 +5913,9 @@ packages:
 
   scheduler@0.27.0:
     resolution: {integrity: sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==}
+
+  scheduler@0.28.0:
+    resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
@@ -6487,19 +6560,19 @@ snapshots:
       '@amsterdam/design-system-assets': 1.0.0
       '@amsterdam/design-system-tokens': 1.0.1
 
-  '@amsterdam/design-system-react-icons@1.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@amsterdam/design-system-react-icons@1.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@amsterdam/design-system-react@1.1.0(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@amsterdam/design-system-react@1.1.0(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@amsterdam/design-system-css': 1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1)
-      '@amsterdam/design-system-react-icons': 1.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@amsterdam/design-system-react-icons': 1.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@babel/runtime': 7.27.4
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@amsterdam/design-system-tokens@1.0.1': {}
 
@@ -6591,16 +6664,16 @@ snapshots:
     dependencies:
       prismjs: 1.30.0
 
-  '@astrojs/react-renderer@0.1.4(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@astrojs/react-renderer@0.1.4(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.13.3
       '@astrojs/runtime': 0.1.3
       '@types/react': 19.2.9
-      '@types/react-dom': 19.2.3(@types/react@19.2.9)
+      '@types/react-dom': 19.3.0(@types/react@19.2.9)
       '@vitejs/plugin-react': 6.3.1(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       entities: 9.0.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
       ultrahtml: 1.7.0
     transitivePeerDependencies:
       - '@rolldown/plugin-babel'
@@ -6608,15 +6681,15 @@ snapshots:
       - oxc-transform-react
       - vite
 
-  '@astrojs/react@7.1.9(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.13.3
-      '@astrojs/react-renderer': 0.1.4(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
+      '@astrojs/react-renderer': 0.1.4(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@types/react': 19.2.9
-      '@types/react-dom': 19.2.3(@types/react@19.2.9)
+      '@types/react-dom': 19.3.0(@types/react@19.2.9)
       '@vitejs/plugin-react': 6.3.1(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@rolldown/plugin-babel'
       - babel-plugin-react-compiler
@@ -7545,11 +7618,11 @@ snapshots:
   '@oxc-resolver/binding-win32-x64-msvc@11.21.2':
     optional: true
 
-  '@piwikpro/react-piwik-pro@3.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@piwikpro/react-piwik-pro@3.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@piwikpro/tracking-base-library': 2.0.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@piwikpro/tracking-base-library@2.0.0': {}
 
@@ -7585,12 +7658,12 @@ snapshots:
       '@utrecht/accordion-css': 3.0.1
       '@utrecht/button-css': 3.1.0
 
-  '@rijkshuisstijl-community/accordion-react@3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/accordion-react@3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/accordion-css': 2.2.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7600,12 +7673,12 @@ snapshots:
     dependencies:
       '@utrecht/action-group-css': 2.0.0
 
-  '@rijkshuisstijl-community/action-group-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/action-group-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/action-group-css': 1.2.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7616,13 +7689,13 @@ snapshots:
       '@utrecht/alert-css': 2.4.0
       '@utrecht/icon-css': 2.0.1
 
-  '@rijkshuisstijl-community/alert-react@3.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/alert-react@3.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/alert-css': 4.2.0
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7632,12 +7705,12 @@ snapshots:
     dependencies:
       '@utrecht/article-css': 1.5.1
 
-  '@rijkshuisstijl-community/article-react@2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/article-react@2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/article-css': 2.2.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7647,23 +7720,23 @@ snapshots:
     dependencies:
       '@utrecht/blockquote-css': 1.6.1
 
-  '@rijkshuisstijl-community/blockquote-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/blockquote-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/blockquote-css': 1.2.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/body-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/body-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/body-react': 0.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/body-react': 0.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7673,12 +7746,12 @@ snapshots:
     dependencies:
       '@utrecht/breadcrumb-nav-css': 1.5.1
 
-  '@rijkshuisstijl-community/breadcrumb-nav-react@0.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/breadcrumb-nav-react@0.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/breadcrumb-nav-css': 1.2.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7688,13 +7761,13 @@ snapshots:
     dependencies:
       '@utrecht/button-css': 3.1.0
 
-  '@rijkshuisstijl-community/button-react@1.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/button-react@1.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/button-css': 1.2.0
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7705,14 +7778,14 @@ snapshots:
       '@rijkshuisstijl-community/link-css': 1.2.0
       '@utrecht/img-css': 1.3.1
 
-  '@rijkshuisstijl-community/card-as-link-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/card-as-link-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/card-as-link-css': 1.2.0
-      '@rijkshuisstijl-community/image-react': 2.1.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/image-react': 2.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7723,13 +7796,13 @@ snapshots:
       '@rijkshuisstijl-community/link-css': 1.2.0
       '@utrecht/img-css': 1.3.1
 
-  '@rijkshuisstijl-community/card-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/card-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/card-css': 1.2.0
-      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7743,23 +7816,23 @@ snapshots:
     dependencies:
       '@rijkshuisstijl-community/checkbox-css': 1.1.0
 
-  '@rijkshuisstijl-community/checkbox-group-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/checkbox-group-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/checkbox-group-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/checkbox-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/checkbox-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/checkbox-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7769,36 +7842,36 @@ snapshots:
 
   '@rijkshuisstijl-community/code-input-group-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/code-input-group-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/code-input-group-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/code-input-group-css': 1.1.0
-      '@rijkshuisstijl-community/code-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/fieldset-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/code-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/fieldset-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/code-input-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/code-input-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/code-input-css': 1.1.0
-      '@rijkshuisstijl-community/text-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/text-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/column-layout-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/column-layout-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -7913,87 +7986,87 @@ snapshots:
       - '@amsterdam/design-system-assets'
       - '@amsterdam/design-system-tokens'
 
-  '@rijkshuisstijl-community/components-react@17.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(@amsterdam/design-system-tokens@1.0.1)(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/components-react@17.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(@amsterdam/design-system-tokens@1.0.1)(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@amsterdam/design-system-react': 1.1.0(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@amsterdam/design-system-react': 1.1.0(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.29.7)(react@19.2.3)
       '@nl-design-system-candidate/skip-link-react': 1.1.7(@babel/runtime@7.29.7)(react@19.2.3)
-      '@rijkshuisstijl-community/accordion-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/action-group-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/alert-react': 3.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/article-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/blockquote-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/body-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/breadcrumb-nav-react': 0.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/button-react': 1.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/card-as-link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/card-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/checkbox-group-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/checkbox-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/code-input-group-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/code-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/column-layout-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/data-badge-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/data-summary-item-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/data-summary-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/dot-badge-react': 1.1.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/drawer-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/fieldset-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/figure-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/file-input-react': 2.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/file-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/footer-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/heading-group-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/hero-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/image-react': 2.1.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/language-navigation-react': 2.0.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-list-card-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-list-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/listbox-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/logo-react': 1.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/message-list-item-react': 0.0.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/message-list-react': 1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/navigation-bar-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/navigation-list-item-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/navigation-list-react': 1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/number-badge-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/ordered-list-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/page-body-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/page-content-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/page-header-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/page-layout-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/page-number-navigation-react': 1.0.3(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(@amsterdam/design-system-tokens@1.0.1)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/pre-heading-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/radio-group-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/radio-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/root-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/rounded-corner-react': 1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/separator-react': 2.0.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/side-nav-item-react': 1.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/side-nav-link-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/side-nav-list-react': 1.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/side-nav-react': 1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/skip-link-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/text-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/textarea-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/toggletip-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/unordered-list-item-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/unordered-list-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/visually-hidden-react': 1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/body-react': 0.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/page-body-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/page-footer-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/page-header-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/page-layout-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/root-react': 1.0.17(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/accordion-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/action-group-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/alert-react': 3.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/article-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/blockquote-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/body-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/breadcrumb-nav-react': 0.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/button-react': 1.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/card-as-link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/card-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/checkbox-group-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/checkbox-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/code-input-group-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/code-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/column-layout-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/data-badge-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/data-summary-item-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/data-summary-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/dot-badge-react': 1.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/drawer-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/fieldset-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/figure-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/file-input-react': 2.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/file-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/footer-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/heading-group-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/hero-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/image-react': 2.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/language-navigation-react': 2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-list-card-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-list-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/listbox-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/logo-react': 1.1.1(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/message-list-item-react': 0.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/message-list-react': 1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/navigation-bar-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/navigation-list-item-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/navigation-list-react': 1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/number-badge-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/ordered-list-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/page-body-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/page-content-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/page-header-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/page-layout-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/page-number-navigation-react': 1.0.3(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(@amsterdam/design-system-tokens@1.0.1)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/pre-heading-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/radio-group-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/radio-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/root-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/rounded-corner-react': 1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/separator-react': 2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/side-nav-item-react': 1.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/side-nav-link-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/side-nav-list-react': 1.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/side-nav-react': 1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/skip-link-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/text-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/textarea-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/toggletip-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/unordered-list-item-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/unordered-list-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/visually-hidden-react': 1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/body-react': 0.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/page-body-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/page-footer-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/page-header-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/page-layout-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/root-react': 1.0.17(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@amsterdam/design-system-assets'
       - '@amsterdam/design-system-css'
@@ -8007,12 +8080,12 @@ snapshots:
       '@utrecht/data-badge-css': 1.0.1
       '@utrecht/focus-ring-css': 2.3.1
 
-  '@rijkshuisstijl-community/data-badge-button-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/data-badge-button-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/data-badge-button-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8020,23 +8093,23 @@ snapshots:
 
   '@rijkshuisstijl-community/data-summary-css@1.0.0': {}
 
-  '@rijkshuisstijl-community/data-summary-item-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/data-summary-item-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/data-summary-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/data-summary-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/data-summary-css': 1.0.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8046,32 +8119,32 @@ snapshots:
 
   '@rijkshuisstijl-community/dot-badge-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/dot-badge-react@1.1.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/dot-badge-react@1.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/dot-badge-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/drawer-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/drawer-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/fieldset-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/fieldset-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8081,12 +8154,12 @@ snapshots:
     dependencies:
       '@utrecht/figure-css': 1.6.0
 
-  '@rijkshuisstijl-community/figure-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/figure-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/figure-css': 1.2.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8099,29 +8172,29 @@ snapshots:
       '@rijkshuisstijl-community/button-css': 1.2.0
       '@rijkshuisstijl-community/paragraph-css': 2.2.0
 
-  '@rijkshuisstijl-community/file-input-react@2.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/file-input-react@2.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/button-react': 1.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/button-react': 1.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/file-input-css': 1.1.0
-      '@rijkshuisstijl-community/file-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/file-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/file-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/file-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/alert-react': 3.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/button-react': 1.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/alert-react': 3.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/button-react': 1.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/file-css': 1.1.0
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8135,17 +8208,17 @@ snapshots:
       '@rijkshuisstijl-community/paragraph-css': 2.2.0
       '@utrecht/page-footer-css': 4.0.2
 
-  '@rijkshuisstijl-community/footer-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/footer-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/column-layout-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/column-layout-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/footer-css': 1.0.1
-      '@rijkshuisstijl-community/heading-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-react': 1.1.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/page-footer-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/heading-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-react': 1.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/page-footer-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8157,32 +8230,32 @@ snapshots:
     dependencies:
       '@nl-design-system-candidate/heading-css': 1.1.3
 
-  '@rijkshuisstijl-community/heading-group-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/heading-group-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/heading-group-css': 1.5.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/heading-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/heading-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@nl-design-system-candidate/heading-react': 1.1.7(@babel/runtime@7.29.7)(react@19.2.3)
       '@rijkshuisstijl-community/heading-css': 1.0.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/heading-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/heading-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@nl-design-system-candidate/heading-react': 1.1.7(@babel/runtime@7.29.7)(react@19.2.3)
       '@rijkshuisstijl-community/heading-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
@@ -8192,37 +8265,37 @@ snapshots:
       '@utrecht/heading-group-css': 1.5.1
       '@utrecht/img-css': 1.3.1
 
-  '@rijkshuisstijl-community/hero-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/hero-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/heading-group-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/heading-group-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/hero-css': 1.1.0
-      '@rijkshuisstijl-community/image-react': 2.1.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/image-react': 2.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/icon-react@3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/icon-react@3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/icon-css': 2.0.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/image-react@2.1.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/image-react@2.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/img-css': 1.3.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8235,14 +8308,14 @@ snapshots:
       '@utrecht/focus-ring-css': 2.3.1
       '@utrecht/listbox-css': 2.1.1
 
-  '@rijkshuisstijl-community/language-navigation-react@2.0.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/language-navigation-react@2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/language-navigation-css': 1.1.0
-      '@rijkshuisstijl-community/link-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8252,12 +8325,12 @@ snapshots:
     dependencies:
       '@utrecht/link-button-css': 2.0.1
 
-  '@rijkshuisstijl-community/link-button-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/link-button-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/link-button-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8272,14 +8345,14 @@ snapshots:
 
   '@rijkshuisstijl-community/link-list-card-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/link-list-card-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/link-list-card-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/link-list-card-css': 1.1.0
-      '@rijkshuisstijl-community/link-list-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-list-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8291,32 +8364,32 @@ snapshots:
       '@utrecht/icon-css': 2.0.1
       '@utrecht/link-list-css': 2.3.1
 
-  '@rijkshuisstijl-community/link-list-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/link-list-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/link-list-css': 1.2.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/link-react@1.1.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/link-react@1.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.29.7)(react@19.2.3)
       '@rijkshuisstijl-community/link-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/link-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/link-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.29.7)(react@19.2.3)
       '@rijkshuisstijl-community/link-css': 1.2.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
@@ -8324,12 +8397,12 @@ snapshots:
     dependencies:
       '@utrecht/listbox-css': 2.1.1
 
-  '@rijkshuisstijl-community/listbox-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/listbox-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/listbox-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8339,48 +8412,48 @@ snapshots:
     dependencies:
       '@utrecht/icon-css': 2.0.1
 
-  '@rijkshuisstijl-community/logo-react@1.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/logo-react@1.1.1(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/logo-css': 1.2.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@rijkshuisstijl-community/message-list-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/message-list-item-react@0.0.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/message-list-item-react@0.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/dot-badge-react': 1.1.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/dot-badge-react': 1.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/message-list-react@1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/message-list-react@1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/message-list-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@rijkshuisstijl-community/navigation-bar-css@1.1.0':
     dependencies:
       '@rijkshuisstijl-community/heading-css': 1.1.0
       '@rijkshuisstijl-community/link-css': 1.2.0
 
-  '@rijkshuisstijl-community/navigation-bar-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/navigation-bar-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/column-layout-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-list-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/column-layout-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-list-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/navigation-bar-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8388,33 +8461,33 @@ snapshots:
 
   '@rijkshuisstijl-community/navigation-list-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/navigation-list-item-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/navigation-list-item-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/navigation-list-react@1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/navigation-list-react@1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/navigation-list-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@rijkshuisstijl-community/number-badge-css@1.1.0':
     dependencies:
       '@nl-design-system-candidate/number-badge-css': 1.1.5
 
-  '@rijkshuisstijl-community/number-badge-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/number-badge-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@nl-design-system-candidate/number-badge-react': 1.3.2(@babel/runtime@7.29.7)(react@19.2.3)
       '@rijkshuisstijl-community/number-badge-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
@@ -8422,47 +8495,47 @@ snapshots:
     dependencies:
       '@utrecht/ordered-list-css': 2.0.0
 
-  '@rijkshuisstijl-community/ordered-list-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/ordered-list-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/page-body-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/page-body-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/page-body-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/page-body-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/page-content-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/page-content-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/page-header-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/page-header-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/page-header-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/page-header-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/page-layout-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/page-layout-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/page-layout-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/page-layout-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
@@ -8473,12 +8546,12 @@ snapshots:
       - '@amsterdam/design-system-assets'
       - '@amsterdam/design-system-tokens'
 
-  '@rijkshuisstijl-community/page-number-navigation-react@1.0.3(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(@amsterdam/design-system-tokens@1.0.1)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/page-number-navigation-react@1.0.3(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(@amsterdam/design-system-tokens@1.0.1)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@amsterdam/design-system-react': 1.1.0(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@amsterdam/design-system-react': 1.1.0(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/page-number-navigation-css': 1.1.0(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@amsterdam/design-system-assets'
       - '@amsterdam/design-system-css'
@@ -8488,12 +8561,12 @@ snapshots:
     dependencies:
       '@nl-design-system-candidate/paragraph-css': 2.1.3
 
-  '@rijkshuisstijl-community/paragraph-react@2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/paragraph-react@2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@nl-design-system-candidate/paragraph-react': 2.2.2(@babel/runtime@7.29.7)(react@19.2.3)
       '@rijkshuisstijl-community/paragraph-css': 2.2.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
@@ -8501,13 +8574,13 @@ snapshots:
     dependencies:
       '@utrecht/pre-heading-css': 1.4.1
 
-  '@rijkshuisstijl-community/pre-heading-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/pre-heading-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/pre-heading-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8522,23 +8595,23 @@ snapshots:
       '@utrecht/form-fieldset-css': 1.5.1
       '@utrecht/radio-button-css': 1.6.1
 
-  '@rijkshuisstijl-community/radio-group-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/radio-group-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/radio-group-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/radio-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/radio-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/radio-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8549,32 +8622,32 @@ snapshots:
       '@utrecht/focus-ring-css': 2.3.1
       '@utrecht/root-css': 4.1.2
 
-  '@rijkshuisstijl-community/root-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/root-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/root-react': 1.0.17(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/root-react': 1.0.17(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
   '@rijkshuisstijl-community/rounded-corner-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/rounded-corner-react@1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/rounded-corner-react@1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/rounded-corner-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@rijkshuisstijl-community/separator-css@2.1.0':
     dependencies:
       '@utrecht/separator-css': 1.5.1
 
-  '@rijkshuisstijl-community/separator-react@2.0.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/separator-react@2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/separator-css': 2.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8582,42 +8655,42 @@ snapshots:
 
   '@rijkshuisstijl-community/side-nav-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/side-nav-item-react@1.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/side-nav-item-react@1.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@rijkshuisstijl-community/side-nav-link-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/side-nav-link-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/side-nav-list-react@1.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/side-nav-list-react@1.0.0(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@rijkshuisstijl-community/side-nav-react@1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/side-nav-react@1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/side-nav-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@rijkshuisstijl-community/skip-link-css@1.1.0':
     dependencies:
       '@nl-design-system-candidate/skip-link-css': 1.0.5
 
-  '@rijkshuisstijl-community/skip-link-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/skip-link-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@nl-design-system-candidate/skip-link-react': 1.1.7(@babel/runtime@7.29.7)(react@19.2.3)
       '@rijkshuisstijl-community/skip-link-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
 
@@ -8625,12 +8698,12 @@ snapshots:
     dependencies:
       '@utrecht/textbox-css': 2.0.0
 
-  '@rijkshuisstijl-community/text-input-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/text-input-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/text-input-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8640,12 +8713,12 @@ snapshots:
     dependencies:
       '@utrecht/textarea-css': 2.3.2
 
-  '@rijkshuisstijl-community/textarea-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/textarea-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/textarea-css': 1.1.0
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8655,14 +8728,14 @@ snapshots:
     dependencies:
       '@utrecht/icon-css': 2.0.1
 
-  '@rijkshuisstijl-community/toggletip-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/toggletip-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@rijkshuisstijl-community/alert-react': 3.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/alert-react': 3.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@rijkshuisstijl-community/toggletip-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8672,21 +8745,21 @@ snapshots:
     dependencies:
       '@utrecht/unordered-list-css': 1.5.1
 
-  '@rijkshuisstijl-community/unordered-list-item-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/unordered-list-item-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/unordered-list-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/unordered-list-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
     transitivePeerDependencies:
       - '@babel/runtime'
       - react-vega
@@ -8694,11 +8767,11 @@ snapshots:
 
   '@rijkshuisstijl-community/visually-hidden-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/visually-hidden-react@1.0.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@rijkshuisstijl-community/visually-hidden-react@1.0.3(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@rijkshuisstijl-community/visually-hidden-css': 1.1.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@rolldown/binding-android-arm-eabi@1.3.4':
     optional: true
@@ -8881,11 +8954,11 @@ snapshots:
       axe-core: 4.12.1
       storybook: 10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3)
 
-  '@storybook/addon-docs@10.6.10(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))':
+  '@storybook/addon-docs@10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))':
     dependencies:
       '@mdx-js/react': 3.1.1(@types/react@19.2.9)(react@19.2.3)
       '@storybook/icons': 2.1.0(react@19.2.3)
-      '@storybook/react-dom-shim': 10.6.10(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))
+      '@storybook/react-dom-shim': 10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
       storybook: 10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3)
@@ -8920,26 +8993,35 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@storybook/react-dom-shim@10.6.10(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))':
+  '@storybook/react-dom-shim@10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))':
     dependencies:
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
       storybook: 10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3)
     optionalDependencies:
       '@types/react': 19.2.9
-      '@types/react-dom': 19.2.3(@types/react@19.2.9)
+      '@types/react-dom': 19.3.0(@types/react@19.2.9)
 
-  '@storybook/react-vite@10.6.10(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(rollup@4.61.0)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(typescript@5.9.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@storybook/react-dom-shim@10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))':
+    dependencies:
+      react: 19.2.3
+      react-dom: 19.3.1(react@19.2.3)
+      storybook: 10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3)
+    optionalDependencies:
+      '@types/react': 19.2.9
+      '@types/react-dom': 19.3.0(@types/react@19.2.9)
+
+  '@storybook/react-vite@10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(rollup@4.61.0)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(typescript@5.9.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(typescript@5.9.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
       '@rollup/pluginutils': 5.5.1(rollup@4.61.0)
       '@storybook/builder-vite': 10.6.10(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))
-      '@storybook/react': 10.6.10(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(typescript@5.9.3)
+      '@storybook/react': 10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(typescript@5.9.3)
       empathic: 2.0.1
       magic-string: 1.4.5
       react: 19.2.3
       react-docgen: 8.0.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
       resolve: 1.22.12
       storybook: 10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3)
       tsconfig-paths: 4.2.0
@@ -8952,18 +9034,18 @@ snapshots:
       - rollup
       - supports-color
 
-  '@storybook/react@10.6.10(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(typescript@5.9.3)':
+  '@storybook/react@10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))(typescript@5.9.3)':
     dependencies:
       '@storybook/global': 5.0.0
-      '@storybook/react-dom-shim': 10.6.10(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))
+      '@storybook/react-dom-shim': 10.6.10(@types/react-dom@19.3.0(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(storybook@10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3))
       react: 19.2.3
       react-docgen: 8.0.3
       react-docgen-typescript: 2.4.0(typescript@5.9.3)
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
       storybook: 10.6.10(@types/react@19.2.9)(prettier@2.8.8)(react@19.2.3)
     optionalDependencies:
       '@types/react': 19.2.9
-      '@types/react-dom': 19.2.3(@types/react@19.2.9)
+      '@types/react-dom': 19.3.0(@types/react@19.2.9)
       typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
@@ -9070,6 +9152,10 @@ snapshots:
     dependencies:
       '@types/react': 19.2.9
 
+  '@types/react-dom@19.3.0(@types/react@19.2.9)':
+    dependencies:
+      '@types/react': 19.2.9
+
   '@types/react@19.2.9':
     dependencies:
       csstype: 3.2.3
@@ -9102,21 +9188,21 @@ snapshots:
 
   '@utrecht/action-group-css@4.0.1': {}
 
-  '@utrecht/action-group-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/action-group-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/action-group-css': 4.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/action-group-react@1.1.6(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/action-group-react@1.1.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/action-group-css': 4.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/alert-css@2.4.0': {}
 
@@ -9160,13 +9246,13 @@ snapshots:
 
   '@utrecht/body-css@4.0.1': {}
 
-  '@utrecht/body-react@0.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/body-react@0.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/body-css': 4.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/breadcrumb-nav-css@1.5.1': {}
 
@@ -9182,21 +9268,21 @@ snapshots:
 
   '@utrecht/button-group-css@2.0.1': {}
 
-  '@utrecht/button-group-react@1.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/button-group-react@1.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/button-group-css': 2.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/button-group-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/button-group-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/button-group-css': 2.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/button-link-css@1.3.1': {}
 
@@ -9204,47 +9290,47 @@ snapshots:
 
   '@utrecht/button-link-css@3.0.1': {}
 
-  '@utrecht/button-react@3.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/button-react@3.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/button-css': 4.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/button-react@3.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/button-react@3.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/button-css': 4.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/calendar-css@3.0.0': {}
 
   '@utrecht/calendar-css@3.0.1': {}
 
-  '@utrecht/calendar-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/calendar-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
-      '@utrecht/button-react': 3.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/button-react': 3.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/calendar-css': 3.0.0
       clsx: 2.1.1
       date-fns: 4.1.0
       lodash-es: 4.18.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/calendar-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/calendar-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
-      '@utrecht/button-react': 3.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/button-react': 3.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/calendar-css': 3.0.1
       clsx: 2.1.1
       date-fns: 4.1.0
       es-toolkit: 1.46.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/card-css@2.0.0':
     dependencies:
@@ -9254,23 +9340,23 @@ snapshots:
     dependencies:
       '@utrecht/img-css': 3.0.1
 
-  '@utrecht/card-react@0.0.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/card-react@0.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/card-css': 2.0.0
-      '@utrecht/link-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/link-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/card-react@0.0.6(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/card-react@0.0.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/card-css': 2.0.1
-      '@utrecht/link-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/link-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/checkbox-css@1.6.1': {}
 
@@ -9280,23 +9366,23 @@ snapshots:
 
   '@utrecht/checkbox-css@3.1.0': {}
 
-  '@utrecht/checkbox-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/checkbox-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/checkbox-css': 3.0.0
       '@utrecht/custom-checkbox-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/checkbox-react@1.0.15(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/checkbox-react@1.0.15(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/checkbox-css': 3.1.0
       '@utrecht/custom-checkbox-css': 3.1.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/code-block-css@3.0.0': {}
 
@@ -9320,21 +9406,21 @@ snapshots:
 
   '@utrecht/combobox-css@3.0.1': {}
 
-  '@utrecht/combobox-react@0.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/combobox-react@0.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/combobox-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/combobox-react@0.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/combobox-react@0.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/combobox-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/component-library-css@9.0.12':
     dependencies:
@@ -9440,11 +9526,11 @@ snapshots:
       '@utrecht/url-data-css': 3.0.1
       '@utrecht/youtube-video-css': 3.0.1
 
-  '@utrecht/component-library-react@13.3.1(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/component-library-react@13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/accordion-css': 4.0.0
-      '@utrecht/action-group-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/action-group-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/alert-css': 4.0.1
       '@utrecht/alert-dialog-css': 3.0.0
       '@utrecht/alternate-lang-nav-css': 3.0.0
@@ -9454,36 +9540,36 @@ snapshots:
       '@utrecht/badge-list-css': 4.0.0
       '@utrecht/blockquote-css': 3.0.0
       '@utrecht/breadcrumb-nav-css': 3.0.0
-      '@utrecht/button-group-react': 1.1.4(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/button-group-react': 1.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/button-link-css': 3.0.0
-      '@utrecht/button-react': 3.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/calendar-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/button-react': 3.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/calendar-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/card-css': 2.0.0
-      '@utrecht/card-react': 0.0.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/checkbox-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/card-react': 0.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/checkbox-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/code-block-css': 3.0.0
       '@utrecht/code-css': 3.0.0
       '@utrecht/color-sample-css': 3.0.0
       '@utrecht/column-layout-css': 3.0.0
-      '@utrecht/combobox-react': 0.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/combobox-react': 0.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/currency-data-css': 3.0.0
       '@utrecht/custom-checkbox-css': 3.0.0
       '@utrecht/data-badge-css': 3.0.0
-      '@utrecht/data-badge-react': 1.0.8(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/data-badge-react': 1.0.8(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/data-list-css': 3.0.0
       '@utrecht/data-placeholder-css': 3.0.0
       '@utrecht/digid-button-css': 2.0.0
       '@utrecht/document-css': 3.0.0
       '@utrecht/drawer-css': 3.0.0
       '@utrecht/emphasis-css': 3.0.0
-      '@utrecht/fieldset-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/fieldset-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/figure-css': 3.0.0
       '@utrecht/focus-ring-css': 4.0.0
-      '@utrecht/form-field-checkbox-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-description-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-error-message-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-label-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-checkbox-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-description-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-error-message-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-label-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/form-toggle-css': 3.0.0
       '@utrecht/heading-1-css': 3.0.0
       '@utrecht/heading-2-css': 3.0.0
@@ -9499,10 +9585,10 @@ snapshots:
       '@utrecht/index-char-nav-css': 3.0.0
       '@utrecht/link-button-css': 3.0.0
       '@utrecht/link-list-css': 4.0.0
-      '@utrecht/link-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/link-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/link-social-css': 3.0.0
       '@utrecht/list-social-css': 3.0.0
-      '@utrecht/listbox-react': 1.0.16(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/listbox-react': 1.0.16(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/logo-button-css': 2.0.0
       '@utrecht/logo-css': 3.0.0
       '@utrecht/logo-image-css': 2.0.0
@@ -9515,7 +9601,7 @@ snapshots:
       '@utrecht/number-badge-css': 4.0.0
       '@utrecht/number-data-css': 3.0.0
       '@utrecht/open-forms-container-css': 3.0.0
-      '@utrecht/open-forms-container-react': 1.0.9(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/open-forms-container-react': 1.0.9(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/ordered-list-css': 4.0.0
       '@utrecht/page-content-css': 3.0.0
       '@utrecht/page-css': 3.0.0
@@ -9525,7 +9611,7 @@ snapshots:
       '@utrecht/paragraph-css': 4.0.0
       '@utrecht/pre-heading-css': 3.0.0
       '@utrecht/preserve-data-css': 3.0.0
-      '@utrecht/radio-button-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/radio-button-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/rich-text-css': 3.0.0
       '@utrecht/search-bar-css': 4.0.0
       '@utrecht/select-css': 3.0.0
@@ -9539,7 +9625,7 @@ snapshots:
       '@utrecht/table-css': 3.0.0
       '@utrecht/table-of-contents-css': 2.0.0
       '@utrecht/textarea-css': 4.0.0
-      '@utrecht/textbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/textbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/top-task-link-css': 3.0.0
       '@utrecht/top-task-nav-css': 2.0.0
       '@utrecht/unordered-list-css': 3.1.0
@@ -9548,13 +9634,13 @@ snapshots:
       clsx: 2.1.1
       lodash.chunk: 4.2.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/component-library-react@15.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/component-library-react@15.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/accordion-css': 4.1.0
-      '@utrecht/action-group-react': 1.1.6(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/action-group-react': 1.1.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/alert-css': 4.0.2
       '@utrecht/alert-dialog-css': 3.0.1
       '@utrecht/alternate-lang-nav-css': 3.0.1
@@ -9564,36 +9650,36 @@ snapshots:
       '@utrecht/badge-list-css': 4.0.1
       '@utrecht/blockquote-css': 3.0.1
       '@utrecht/breadcrumb-nav-css': 3.0.1
-      '@utrecht/button-group-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/button-group-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/button-link-css': 3.0.1
-      '@utrecht/button-react': 3.0.3(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/calendar-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/button-react': 3.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/calendar-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/card-css': 2.0.1
-      '@utrecht/card-react': 0.0.6(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/checkbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/card-react': 0.0.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/checkbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/code-block-css': 3.0.1
       '@utrecht/code-css': 3.0.1
       '@utrecht/color-sample-css': 3.0.1
       '@utrecht/column-layout-css': 3.0.1
-      '@utrecht/combobox-react': 0.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/combobox-react': 0.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/currency-data-css': 3.0.1
       '@utrecht/custom-checkbox-css': 3.1.0
       '@utrecht/data-badge-css': 3.0.1
-      '@utrecht/data-badge-react': 1.0.9(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/data-badge-react': 1.0.9(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/data-list-css': 3.0.1
       '@utrecht/data-placeholder-css': 3.0.1
       '@utrecht/digid-button-css': 2.0.1
       '@utrecht/document-css': 3.0.1
       '@utrecht/drawer-css': 3.1.0
       '@utrecht/emphasis-css': 3.0.1
-      '@utrecht/fieldset-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/fieldset-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/figure-css': 3.0.1
       '@utrecht/focus-ring-css': 4.0.1
-      '@utrecht/form-field-checkbox-react': 1.1.7(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-checkbox-react': 1.1.7(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/form-toggle-css': 3.0.1
       '@utrecht/heading-1-css': 3.0.1
       '@utrecht/heading-2-css': 3.0.1
@@ -9609,10 +9695,10 @@ snapshots:
       '@utrecht/index-char-nav-css': 3.0.1
       '@utrecht/link-button-css': 3.1.0
       '@utrecht/link-list-css': 4.0.1
-      '@utrecht/link-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/link-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/link-social-css': 3.0.1
       '@utrecht/list-social-css': 3.0.1
-      '@utrecht/listbox-react': 1.0.17(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/listbox-react': 1.0.17(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/logo-button-css': 2.0.1
       '@utrecht/logo-css': 3.0.1
       '@utrecht/logo-image-css': 2.0.1
@@ -9625,7 +9711,7 @@ snapshots:
       '@utrecht/number-badge-css': 4.0.1
       '@utrecht/number-data-css': 3.0.1
       '@utrecht/open-forms-container-css': 3.1.0
-      '@utrecht/open-forms-container-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/open-forms-container-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/ordered-list-css': 4.0.1
       '@utrecht/page-content-css': 3.0.1
       '@utrecht/page-css': 3.0.1
@@ -9635,7 +9721,7 @@ snapshots:
       '@utrecht/paragraph-css': 4.0.1
       '@utrecht/pre-heading-css': 3.0.1
       '@utrecht/preserve-data-css': 3.0.1
-      '@utrecht/radio-button-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/radio-button-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/rich-text-css': 3.0.1
       '@utrecht/search-bar-css': 4.0.1
       '@utrecht/select-css': 3.0.1
@@ -9649,7 +9735,7 @@ snapshots:
       '@utrecht/table-css': 3.0.1
       '@utrecht/table-of-contents-css': 2.0.1
       '@utrecht/textarea-css': 4.1.0
-      '@utrecht/textbox-react': 1.1.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/textbox-react': 1.1.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       '@utrecht/top-task-link-css': 3.1.0
       '@utrecht/top-task-nav-css': 2.0.1
       '@utrecht/unordered-list-css': 4.0.0
@@ -9657,7 +9743,7 @@ snapshots:
       clsx: 2.1.1
       lodash.chunk: 4.2.0
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/currency-data-css@3.0.0': {}
 
@@ -9679,21 +9765,21 @@ snapshots:
 
   '@utrecht/data-badge-css@3.0.1': {}
 
-  '@utrecht/data-badge-react@1.0.8(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/data-badge-react@1.0.8(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/data-badge-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/data-badge-react@1.0.9(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/data-badge-react@1.0.9(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/data-badge-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/data-list-css@1.4.1': {}
 
@@ -9727,21 +9813,21 @@ snapshots:
 
   '@utrecht/emphasis-css@3.0.1': {}
 
-  '@utrecht/fieldset-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/fieldset-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-fieldset-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/fieldset-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/fieldset-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-fieldset-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/figure-css@1.6.0': {}
 
@@ -9757,29 +9843,29 @@ snapshots:
 
   '@utrecht/form-css@3.0.1': {}
 
-  '@utrecht/form-field-checkbox-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-field-checkbox-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
-      '@utrecht/checkbox-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-description-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-error-message-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-label-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/checkbox-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-description-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-error-message-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-label-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/form-field-checkbox-react@1.1.7(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-field-checkbox-react@1.1.7(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
-      '@utrecht/checkbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-field-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@utrecht/checkbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-field-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
+      '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/form-field-css@1.5.1': {}
 
@@ -9793,21 +9879,21 @@ snapshots:
 
   '@utrecht/form-field-description-css@3.0.1': {}
 
-  '@utrecht/form-field-description-react@1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-field-description-react@1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-field-description-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/form-field-description-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-field-description-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-field-description-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/form-field-error-message-css@1.5.1': {}
 
@@ -9815,37 +9901,37 @@ snapshots:
 
   '@utrecht/form-field-error-message-css@3.0.1': {}
 
-  '@utrecht/form-field-error-message-react@1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-field-error-message-react@1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-field-error-message-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/form-field-error-message-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-field-error-message-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-field-error-message-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/form-field-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-field-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-field-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/form-field-react@2.0.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-field-react@2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-field-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/form-fieldset-css@1.5.1': {}
 
@@ -9859,21 +9945,21 @@ snapshots:
 
   '@utrecht/form-label-css@3.0.1': {}
 
-  '@utrecht/form-label-react@1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-label-react@1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-label-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/form-label-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/form-label-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-label-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/form-toggle-css@3.0.0': {}
 
@@ -9955,21 +10041,21 @@ snapshots:
 
   '@utrecht/link-list-css@4.0.1': {}
 
-  '@utrecht/link-react@1.0.11(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/link-react@1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/link-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/link-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/link-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/link-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/link-social-css@3.0.0': {}
 
@@ -9985,21 +10071,21 @@ snapshots:
 
   '@utrecht/listbox-css@3.0.1': {}
 
-  '@utrecht/listbox-react@1.0.16(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/listbox-react@1.0.16(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/listbox-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/listbox-react@1.0.17(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/listbox-react@1.0.17(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/listbox-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/logo-button-css@2.0.0': {}
 
@@ -10058,21 +10144,21 @@ snapshots:
       '@utrecht/heading-2-css': 3.0.1
       '@utrecht/textbox-css': 4.1.0
 
-  '@utrecht/open-forms-container-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/open-forms-container-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/open-forms-container-css': 3.1.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/open-forms-container-react@1.0.9(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/open-forms-container-react@1.0.9(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/open-forms-container-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/ordered-list-css@2.0.0': {}
 
@@ -10082,13 +10168,13 @@ snapshots:
 
   '@utrecht/page-body-css@2.1.1': {}
 
-  '@utrecht/page-body-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/page-body-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/page-body-css': 2.1.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/page-content-css@3.0.0': {}
 
@@ -10102,35 +10188,35 @@ snapshots:
 
   '@utrecht/page-footer-css@4.0.2': {}
 
-  '@utrecht/page-footer-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/page-footer-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/page-footer-css': 4.0.2
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/page-header-css@3.0.0': {}
 
   '@utrecht/page-header-css@3.0.2': {}
 
-  '@utrecht/page-header-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/page-header-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/page-header-css': 3.0.2
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/page-layout-css@4.0.1': {}
 
-  '@utrecht/page-layout-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/page-layout-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/page-layout-css': 4.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/pagination-css@3.0.0': {}
 
@@ -10158,21 +10244,21 @@ snapshots:
 
   '@utrecht/radio-button-css@3.0.1': {}
 
-  '@utrecht/radio-button-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/radio-button-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/radio-button-css': 3.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/radio-button-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/radio-button-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/radio-button-css': 3.0.1
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/rich-text-css@3.0.0': {}
 
@@ -10180,13 +10266,13 @@ snapshots:
 
   '@utrecht/root-css@4.1.2': {}
 
-  '@utrecht/root-react@1.0.17(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/root-react@1.0.17(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/root-css': 4.1.2
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/search-bar-css@4.0.0': {}
 
@@ -10256,21 +10342,21 @@ snapshots:
 
   '@utrecht/textbox-css@4.1.0': {}
 
-  '@utrecht/textbox-react@1.0.15(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/textbox-react@1.0.15(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/textbox-css': 4.0.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
-  '@utrecht/textbox-react@1.1.0(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@utrecht/textbox-react@1.1.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/textbox-css': 4.1.0
       clsx: 2.1.1
       react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
 
   '@utrecht/tooltip-css@3.0.1': {}
 
@@ -12190,7 +12276,12 @@ snapshots:
       react: 19.2.3
       scheduler: 0.27.0
 
-  react-i18next@17.1.9(i18next@26.5.12(typescript@5.9.3))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(typescript@5.9.3):
+  react-dom@19.3.1(react@19.2.3):
+    dependencies:
+      react: 19.2.3
+      scheduler: 0.28.0
+
+  react-i18next@17.1.9(i18next@26.5.12(typescript@5.9.3))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(typescript@5.9.3):
     dependencies:
       '@babel/runtime': 7.29.7
       html-parse-stringify: 4.0.1
@@ -12198,7 +12289,7 @@ snapshots:
       react: 19.2.3
       use-sync-external-store: 1.6.0(react@19.2.3)
     optionalDependencies:
-      react-dom: 19.2.3(react@19.2.3)
+      react-dom: 19.3.1(react@19.2.3)
       typescript: 5.9.3
 
   react-is@17.0.2: {}
@@ -12405,6 +12496,8 @@ snapshots:
   sax@1.6.1: {}
 
   scheduler@0.27.0: {}
+
+  scheduler@0.28.0: {}
 
   semver@7.8.6: {}
 
