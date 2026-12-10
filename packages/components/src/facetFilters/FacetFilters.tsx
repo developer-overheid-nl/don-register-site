@@ -24,7 +24,7 @@ import styles from "./styles.module.css";
 import { type FilterData, FilterType, type SelectedFilters } from "./types";
 
 export { getSelectedFilters, getSelectedFiltersMap } from "./selectedFilters";
-export type { FilterData, SelectOption } from "./types";
+export type { FilterData, SelectedFiltersMap, SelectOption } from "./types";
 
 export interface FacetFiltersProps extends HTMLProps<HTMLDivElement> {
   title?: string;

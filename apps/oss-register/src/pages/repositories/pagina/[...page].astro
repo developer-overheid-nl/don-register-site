@@ -9,33 +9,17 @@ import {
 } from "astro:env/server";
 import {
   Alert,
-  AlignBox,
   Article,
-  BadgeList,
   ButtonAction,
-  CardAsLink,
-  CardsList,
-  CardsListItem,
-  DataBadgeLink,
   type FilterData,
   getSelectedFiltersMap,
   Heading,
-  HeadingGroup,
-  Icon,
-  Markdown,
-  Pagination,
-  Paragraph,
-  PillBadge,
-  Search,
-  SortForm,
   type SortOption,
-  ToolTip,
 } from "@developer-overheid-nl/don-register-components";
 import { PiwikPro } from "@developer-overheid-nl/don-register-components/analytics";
 import i18n from "@developer-overheid-nl/don-register-components/i18n";
 import {
   DonOverview,
-  getPagination,
   getRouting,
   getSearchParams,
   parseHeaders,
@@ -43,8 +27,24 @@ import {
 import createClient from "openapi-fetch";
 import appConfig from "../../../../app.config";
 import FacetFiltersForm from "../../../components/FacetFiltersForm";
-import RepoIcon from "../../../components/RepoIcon.astro";
+import { ItemsList } from "../../../components/ItemsList.tsx";
+import Pagination from "../../../components/Pagination";
+import ResultsHeading from "../../../components/ResultsHeading";
+import Search from "../../../components/Search";
+import SortForm from "../../../components/SortForm";
+import {
+  applyExplicitFalseFilters,
+  EXPLICIT_FALSE_FILTERS,
+} from "../../../helpers/explicitFalseFilters";
+import { getErrorMessage } from "../../../helpers/getErrorMessage";
 import { Content as Intro } from "../../../partials/intro.mdx";
+import {
+  $items,
+  $pagination,
+  $routingObj,
+  $selectedFilters,
+  $sort,
+} from "../../../store/repositories";
 import { ApiPaths, type paths } from "../../../types/api-schema";
 
 const { page = 1 } = Astro.params;
@@ -62,6 +62,12 @@ const routingObj = getRouting(
   Astro.routePattern,
   Astro.params,
 );
+
+$routingObj.set(routingObj);
+$sort.set({
+  sortBy: routingObj.query[SORT_BY_QUERY_KEY],
+  sortOrder: routingObj.query[SORT_ORDER_QUERY_KEY],
+});
 
 const facetFilterQuery = getSearchParams(routingObj.url, {
   exclude: SORT_QUERY_KEYS,
@@ -117,7 +123,7 @@ const {
   });
 
 const paginationObj = parseHeaders(headers);
-const pagination = getPagination(paginationObj, routingObj.url, 2);
+$pagination.set({ headers: paginationObj, url: routingObj.url.href });
 
 const outOfBounds = Boolean(
   paginationObj.totalPages && Number(page) > paginationObj.totalPages,
@@ -144,27 +150,16 @@ const searchObject = isSearchPage
 
 const items = error ? null : data;
 
-/* TODO: this should come from the filters API; see issue: ... */
-const explicitFalseFilters = ["publiccode"];
-const isExplicitFalseNegateLabels = ["Heeft geen publiccode.yml"];
+$items.set(items);
 
-const newFacetFilters = facetfilters?.map((facet) => {
-  return explicitFalseFilters.includes(facet.key)
-    ? {
-        ...facet,
-        isExplicitFalse: true,
-        label: [
-          facet.label,
-          isExplicitFalseNegateLabels[explicitFalseFilters.indexOf(facet.key)],
-        ],
-      }
-    : facet;
-});
+const newFacetFilters = applyExplicitFalseFilters(facetfilters);
 
 const selectedFiltersMap = getSelectedFiltersMap(
   newFacetFilters as unknown as FilterData[],
   true,
 );
+
+$selectedFilters.set(selectedFiltersMap);
 
 const labels = {
   filtersTitle: t("components.filters-title"),
@@ -195,13 +190,6 @@ const sortOptions: SortOption[] = [
   },
 ];
 
-const searchHiddenFields = getSearchParams(
-  routingObj.url,
-  {
-    exclude: [SEARCH_QUERY_KEY],
-  },
-  "array",
-);
 const sortHiddenFields = getSearchParams(
   routingObj.url,
   {
@@ -216,29 +204,6 @@ const filterHiddenFields = getSearchParams(
   },
   "array",
 );
-
-const getFilterBadgeHref = (key: string, filterValue: string) => {
-  const isExplicitFalse = explicitFalseFilters.includes(key);
-
-  if (isExplicitFalse) {
-    const searchParams = new URLSearchParams(routingObj.url.searchParams);
-    searchParams.set(key, filterValue === "true" ? "false" : "true");
-    return new URL(`?${searchParams}`, routingObj.url).toString();
-  }
-
-  return new URL(
-    `/repositories?${new URLSearchParams(
-      getSearchParams(
-        routingObj.url,
-        {
-          exclude: [[key, filterValue]],
-        },
-        "array",
-      ),
-    )}`,
-    routingObj.url,
-  ).toString();
-};
 
 // Different from api-register because of the explicit filters
 const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
@@ -256,11 +221,11 @@ const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
     ><Intro components={{ a: ButtonAction }} /></Article
   >
   <Search
+    client:load
     slot="search"
     searchUrl={new URL(`/repositories`, routingObj?.url).toString()}
     searchKey={SEARCH_QUERY_KEY}
     searchTerm={routingObj.query[SEARCH_QUERY_KEY]}
-    hiddenFields={searchHiddenFields}
   />
 
   <FacetFiltersForm
@@ -270,83 +235,19 @@ const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
     action={new URL(`/repositories`, routingObj?.url).toString()}
     method="GET"
     labels={labels}
-    explicitFalseFilters={explicitFalseFilters}
+    explicitFalseFilters={EXPLICIT_FALSE_FILTERS}
     hiddenFields={filterHiddenFields}
   />
   {
     facetfiltersError && (
       <Alert slot="filters" type="error">
-        {/* biome-ignore lint/suspicious/noExplicitAny: error handling needs any at this moment */}
-        {(facetfiltersError as unknown as any).message || (facetfiltersError as unknown as any).error_msg || `${facetfiltersStatus}: ${facetfiltersStatusText}` || t('components.fuzz-error')}
+        {getErrorMessage(facetfiltersError) || `${facetfiltersStatus}: ${facetfiltersStatusText}` || t('components.fuzz-error')}
       </Alert>
     )
   }
 
   <div class="results-toolbar">
-    <HeadingGroup className="heading-results" title={t('components.search-results', {context: i18nContext})} level={2}>
-    <BadgeList table role="menu" aria-label={t('components.current-filters')}>
-      {[...selectedFiltersMap].map(([[key, keyLabel], filter]) => (
-        <li data-key={key}>
-          <small class="label" id={key}>{keyLabel}:</small>
-          {
-            filter.map(([filterValue, filterLabel]) => (
-              <DataBadgeLink
-                appearance="subtle"
-                helperText={t("components.remove-filter")}
-                href={getFilterBadgeHref(key, filterValue)} 
-                role="menuitem"
-              >
-                {filterLabel}
-                <Icon slot="icon" name="kruis-inline" />
-              </DataBadgeLink>
-            ))
-          }
-        </li>
-      ))}
-      {
-        routingObj.queryObject[SEARCH_QUERY_KEY] !== undefined && (
-          // biome-ignore lint/a11y/useSemanticElements: fieldset would not be correct
-          <li role="group" aria-labelledby="search-term">
-            <small class="label" id="search-term">{t('components.search-term')}:</small>
-            <DataBadgeLink
-              appearance="subtle"
-              href={new URL(
-                `/repositories?${new URLSearchParams(
-                  getSearchParams(routingObj.url, {
-                    exclude: [[SEARCH_QUERY_KEY, routingObj.queryObject[SEARCH_QUERY_KEY].toString()]]
-                  }, "array"),
-                )}`,
-                routingObj.url,
-              ).toString()}
-              role="menuitem"
-            >
-              {routingObj.queryObject[SEARCH_QUERY_KEY]}
-              <Icon slot="icon" name="kruis-inline" />
-            </DataBadgeLink>
-          </li>
-        )
-      }
-      {
-        selectedFiltersMap.size > 1 && (
-          <li class="deselect-all">
-            <DataBadgeLink
-              appearance="link"
-              href={new URL(`/repositories?${new URLSearchParams(
-                getSearchParams(routingObj.url, {
-                  include: SORT_QUERY_KEYS
-                }, "array"),
-              )}`, routingObj.url).toString()}
-              role="menuitem"
-              >
-                {t('components.remove-all-filters')}
-                <Icon slot="icon" name="kruis-inline" />
-            </DataBadgeLink>
-          </li>
-        )
-      }
-    </BadgeList>
-    <Paragraph role="status">{t('components.search-results-amount', {context: i18nContext, amount: paginationObj.totalCount})}</Paragraph>
-    </HeadingGroup>
+    <ResultsHeading client:load />
 
     <SortForm
       client:load
@@ -360,8 +261,7 @@ const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
 
   { error && (
     <Alert type="error">
-    {/* biome-ignore lint/suspicious/noExplicitAny: error handling needs any at this moment */}
-    {(error as unknown as any).message || (error as unknown as any).error_msg || `${status}: ${statusText}` || t('components.fuzz-error')}
+    {getErrorMessage(error) || `${status}: ${statusText}` || t('components.fuzz-error')}
     </Alert>
   )}
 
@@ -372,59 +272,8 @@ const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
     </Alert>
   )}
 
-  { items && items.length > 0 ? (
-    <CardsList>
-      {
-        items.map((item, index, array) => (
-          <CardsListItem index={index} setsize={array.length}>
-            <CardAsLink
-              href={new URL(`../${item.id}`, routingObj?.url).toString()}
-              linkLabel={t('components.view-details')}
-              data-track-content
-              data-content-name="Overview Page Card"
-            >
-              <HeadingGroup slot="heading" title={item.name || '🗄️'} level={2} appearanceLevel={4}>
-                <div class="subtitle" slot="subTitle">
-                  <Paragraph slot="subTitle" data-content-piece="Organisation Name" itemScope={true} itemType="https://schema.org/Organization" itemID={item.organisation?.uri} className="moveAbove">
-                    <span itemprop="name"><DataBadgeLink data-content-target="Organisation Badge" appearance="subtle" className="orgLink" href={new URL(`../?organisation=${item.organisation?.uri}`, routingObj.url).toString()}>
-                      {item.organisation?.label}
-                    </DataBadgeLink></span>
-                  </Paragraph>
-                  <div class="header-meta">
-                    <RepoIcon url={item.url || ''} name={item.name} className="moveAbove"></RepoIcon>
-                    { ["TECHNICAL_FORK", "GIT_FORK", "VARIANT_FORK", "MIRROR"].includes(item.forkType ?? '') && (
-                      <ToolTip id={`fork-${item.id}`} text={t("components.is-fork", {context: item.forkType})}>
-                        <button type="button" class="forked-button" command="toggle-popover" commandfor={`fork-${item.id}`} aria-label={t("components.is-fork")}>
-                          <Icon name={item.forkType === "VARIANT_FORK" ? 'variant-fork-inline' : item.forkType === "MIRROR" ? 'mirror-fork-inline' : 'git-fork-inline'} className="forked moveAbove" />
-                        </button>
-                      </ToolTip>
-                    )}
-                    { item.archived && (
-                      <ToolTip id={`archived-${item.id}`} text={t("components.is-archived")}>
-                        <button type="button" class="archived-button" command="toggle-popover" commandfor={`archived-${item.id}`} aria-label={t("components.is-archived")}>
-                          <Icon name="lade-archiefkast" className="archived moveAbove" />
-                        </button>
-                      </ToolTip>
-                    )}
-                  </div>
-              </div>
-              </HeadingGroup>
-              <div slot="description" class="description utrecht-html"><Markdown text={item.shortDescription} openLinksInNewTab allowedElements={['p', 'a', 'ul', 'ol', 'li']} /></div>
-              <AlignBox align="space-between" slot="metadata" className="meta">
-                <PillBadge startValue={`publiccode.yml`} endValue={item.publicCodeUrl ? "✔" : "NA"} type="color" color={item.publicCodeUrl ? "mintgroen" : "grijs"} />
-                {item.scanSummary?.status !== "failed" ? <PillBadge startValue={t(`components.score`)} endValue={item.scanSummary?.repoScorePercentage} type="percentage"/> : null }
-                <span class="last-updated">{t(`components.last-activity-at`)}: {new Date(item.lastActivityAt || '').toLocaleDateString('nl-NL')}</span>
-              </AlignBox>
-            </CardAsLink>
-          </CardsListItem>
-        ))
-      }
-    </CardsList>
-  ) : 
-  ( 
-    <Alert type="warning">{t('components.no-items-found')}</Alert> 
-  )}
-  <Pagination slot="pagination" {...pagination} />
+  <ItemsList client:load />
+  <Pagination client:load slot="pagination" />
 </DonOverview>
 
 <style>
@@ -453,14 +302,6 @@ const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
     .results-toolbar {
       grid-template-columns: minmax(0, 1fr);
     }
-  }
-
-  .heading-results {
-    padding-inline-start: calc(var(--rhc-card-as-link-border-width, 1px) + var(--rhc-card-as-link-padding-inline-start, 16px));
-  }
-
-  .deselect-all {
-    align-self: flex-end;
   }
 
   .subtitle {

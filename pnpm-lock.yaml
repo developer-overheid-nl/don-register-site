@@ -217,6 +217,12 @@ importers:
       '@developer-overheid-nl/proprietary':
         specifier: workspace:@developer-overheid-nl/proprietary-don@*
         version: link:proprietary-don
+      '@inox-tools/request-nanostores':
+        specifier: ^2.0.0
+        version: 2.0.0(astro@7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))(nanostores@1.5.5)
+      '@nanostores/react':
+        specifier: ^2.0.1
+        version: 2.0.1(nanostores@1.5.5)(react@19.2.3)
       '@piwikpro/react-piwik-pro':
         specifier: 'catalog:'
         version: 3.0.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -235,6 +241,9 @@ importers:
       i18next:
         specifier: 'catalog:'
         version: 26.5.12(typescript@5.9.3)
+      nanostores:
+        specifier: ^1.5.5
+        version: 1.5.5
       openapi-fetch:
         specifier: 'catalog:'
         version: 0.17.0
@@ -1529,6 +1538,25 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@inox-tools/request-nanostores@2.0.0':
+    resolution: {integrity: sha512-d5rO6g+LnLPwjcJw0DThaM81lJr0gcMCTBLCD0HYZnfKDu8KgHVfrNpQjNesf5MWGlxEDytkYCsbqqxKBJ/wlQ==}
+    peerDependencies:
+      astro: '>=7.4.7'
+      nanostores: ^1.1.1
+
+  '@inox-tools/request-state@2.0.0':
+    resolution: {integrity: sha512-Q3hhCQkYBiQoDQwX0+YYMGbroNitlzwDPwmIi5axnbvaypphhfk7Nsym07aX4eWaA0DQjDaSLFc3NF3KApMNaQ==}
+    peerDependencies:
+      astro: '>=7.4.7'
+
+  '@inox-tools/utils@1.1.1':
+    resolution: {integrity: sha512-EwbddV6XBPbLmPOJm1GisFPKzuF2o58o0YPufnYYLwjYeoIldCpm875hHKGtHjnpUQSgZJ3z/WFREr7FX+PqTg==}
+    peerDependencies:
+      nanostores: ^1.1.0
+    peerDependenciesMeta:
+      nanostores:
+        optional: true
+
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
@@ -1576,6 +1604,13 @@ packages:
     resolution: {integrity: sha512-f++rKLQgUVYDAtECQ6fn/is15GkEH9+nZPM3MS0RcxVqoTfawHvDlSCH7JbMhAM6uJ32v3eXLvLmLvjGu7PTQw==}
     peerDependencies:
       '@types/react': '>=16'
+      react: 19.2.3
+
+  '@nanostores/react@2.0.1':
+    resolution: {integrity: sha512-txbZTd+7/hnO7FhtF8Pmr+cu0ThdCuCnOyEEh0DsEM2Hp9PfOa5EY4uj3wpZpypSzp5BuqDgf2AxVAKoUIWOFQ==}
+    engines: {node: ^22.0.0 || ^24.0.0 || >=26.0.0}
+    peerDependencies:
+      nanostores: ^1.2.0
       react: 19.2.3
 
   '@napi-rs/wasm-runtime@1.2.7':
@@ -4437,6 +4472,10 @@ packages:
     resolution: {integrity: sha512-gk/Z852D2Wtb//0I+kRFNKKE9dIIVirjoqPoA1wJU+XePVXZfGeBpk45+A1rKO4Q43prqWBNY/MiIeRLbPWUaA==}
     engines: {node: '>=4.0.0'}
 
+  content-type@1.0.5:
+    resolution: {integrity: sha512-nTjqfcBFEipKdXCv4YDQWCfmcLZKm81ldF0pAopTvyrFGVbcR6P/VAAd5G7N+0tTr8QqiU0tFadD6FK4NtJwOA==}
+    engines: {node: '>= 0.6'}
+
   convert-source-map@2.0.0:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
 
@@ -4554,6 +4593,9 @@ packages:
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
+
+  devalue@5.9.4:
+    resolution: {integrity: sha512-sPAT4pztbu6586/hrhOnMKS17IJrvg12mXiSPSS3W5qDeN2RGgvZ0diZCm31dBbnevfVmujNO3IM2wrS4Y2Rhg==}
 
   devalue@6.0.4:
     resolution: {integrity: sha512-8L3d5HaKt6/wnWKRtwmJu7qrLM6YiGb6mxktIFfgjQzQzIAR5vAZdHioZv/252Pp4SN/xu47oxe7RlwoZzWTTA==}
@@ -5471,6 +5513,10 @@ packages:
     resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
+
+  nanostores@1.5.5:
+    resolution: {integrity: sha512-FixtE239Gl6Gz0ZGCK0WzvNwObNCIwVT+L7zQcf1QgcA6AzBxblzqe9OT88qiucNkhsjSOqiogSaF5jVbJiqSA==}
+    engines: {node: ^20.0.0 || >=22.0.0}
 
   napi-windows-process-start-time@0.1.0:
     resolution: {integrity: sha512-zHxhzKsIFu3elch3eFw69WEUGc79DFhbc3nD/WEOzWL/pFFLZRW13EHnuO0c+0YjncE5uCaS9ICHxOBXkb6vPw==}
@@ -7291,6 +7337,26 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
+  '@inox-tools/request-nanostores@2.0.0(astro@7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))(nanostores@1.5.5)':
+    dependencies:
+      '@inox-tools/request-state': 2.0.0(astro@7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))(nanostores@1.5.5)
+      '@inox-tools/utils': 1.1.1(nanostores@1.5.5)
+      astro: 7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1)
+      nanostores: 1.5.5
+
+  '@inox-tools/request-state@2.0.0(astro@7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))(nanostores@1.5.5)':
+    dependencies:
+      '@inox-tools/utils': 1.1.1(nanostores@1.5.5)
+      astro: 7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1)
+      content-type: 1.0.5
+      devalue: 5.9.4
+    transitivePeerDependencies:
+      - nanostores
+
+  '@inox-tools/utils@1.1.1(nanostores@1.5.5)':
+    optionalDependencies:
+      nanostores: 1.5.5
+
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
   '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(typescript@5.9.3)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))':
@@ -7344,6 +7410,11 @@ snapshots:
     dependencies:
       '@types/mdx': 2.0.14
       '@types/react': 19.2.9
+      react: 19.2.3
+
+  '@nanostores/react@2.0.1(nanostores@1.5.5)(react@19.2.3)':
+    dependencies:
+      nanostores: 1.5.5
       react: 19.2.3
 
   '@napi-rs/wasm-runtime@1.2.7(@emnapi/core@1.11.0)(@emnapi/runtime@1.11.0)':
@@ -10719,6 +10790,8 @@ snapshots:
 
   common-tags@1.8.2: {}
 
+  content-type@1.0.5: {}
+
   convert-source-map@2.0.0: {}
 
   cookie-es@1.2.3: {}
@@ -10863,6 +10936,8 @@ snapshots:
   destr@2.0.5: {}
 
   detect-libc@2.1.2: {}
+
+  devalue@5.9.4: {}
 
   devalue@6.0.4: {}
 
@@ -11918,6 +11993,8 @@ snapshots:
   ms@2.1.3: {}
 
   nanoid@3.3.20: {}
+
+  nanostores@1.5.5: {}
 
   napi-windows-process-start-time@0.1.0:
     optional: true

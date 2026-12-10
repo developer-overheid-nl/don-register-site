@@ -1,11 +1,13 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, userEvent } from "storybook/test";
+import { expect, fn, userEvent } from "storybook/test";
 import SortForm from "./SortForm";
 
 /**
  * SortForm is een native GET-formulier met één gecombineerde keuze voor het
  * sorteerveld en de sorteervolgorde. De keuze wordt direct toegepast. Actieve
  * zoek- en filterparameters kunnen als verborgen velden behouden blijven.
+ * Met `onSortChange` wordt het formulier niet verstuurd; de aanroeper bepaalt
+ * dan zelf hoe de sortering wordt toegepast, bijvoorbeeld via een store.
  */
 const meta = {
   title: "Components/SortForm",
@@ -107,5 +109,34 @@ export const WithActiveSortAndFilters: Story = {
       "desc",
     );
     await expect(submitCount).toBe(1);
+  },
+};
+
+export const WithSortChangeCallback: Story = {
+  name: "Met onSortChange",
+  args: {
+    sortBy: "title",
+    sortOrder: "asc",
+    onSortChange: fn(),
+  },
+  play: async ({ args, canvas, canvasElement }) => {
+    const form = canvasElement.querySelector("form");
+    const sortSelect = canvas.getByLabelText("Sorteer op");
+    let submitCount = 0;
+
+    form?.addEventListener("submit", (event) => {
+      event.preventDefault();
+      submitCount += 1;
+    });
+
+    await userEvent.selectOptions(sortSelect, "adrScore:desc");
+
+    await expect(args.onSortChange).toHaveBeenCalledWith({
+      sortBy: "adrScore",
+      sortOrder: "desc",
+      label: "ADR-score hoog–laag",
+    });
+    await expect(sortSelect).toHaveValue("adrScore:desc");
+    await expect(submitCount).toBe(0);
   },
 };

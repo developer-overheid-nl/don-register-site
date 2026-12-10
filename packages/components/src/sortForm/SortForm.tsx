@@ -2,7 +2,7 @@ import {
   FormFieldSelect,
   SelectOption,
 } from "@rijkshuisstijl-community/components-react/no-side-effects";
-import { type ChangeEvent, useId, useRef } from "react";
+import { type ChangeEvent, useId, useRef, useState } from "react";
 import { I18nextProvider, useTranslation } from "react-i18next";
 import Heading from "../heading/Heading";
 import i18n from "../i18n";
@@ -23,6 +23,12 @@ export interface SortFormProps {
   sortOrder?: string | null;
   hiddenFields?: [string, string][];
   className?: string;
+  /**
+   * Called with the chosen option when the sorting changes. When provided, the
+   * form is not submitted, so the consumer decides how to apply the sorting
+   * (e.g. by updating a store). Without it the form is submitted as a GET request.
+   */
+  onSortChange?: (option: SortOption) => void;
 }
 
 const SortForm = ({
@@ -32,6 +38,7 @@ const SortForm = ({
   sortOrder = "asc",
   hiddenFields = [],
   className,
+  onSortChange,
 }: SortFormProps) => {
   const { t } = useTranslation();
   const headingId = useId();
@@ -44,6 +51,21 @@ const SortForm = ({
   const selectedValue = selectedOption
     ? `${selectedOption.sortBy}:${selectedOption.sortOrder}`
     : undefined;
+  const [value, setValue] = useState(selectedValue);
+  const [previousSelectedValue, setPreviousSelectedValue] =
+    useState(selectedValue);
+
+  // Follow changes of the sorting from outside (e.g. a store or navigation)
+  if (selectedValue !== previousSelectedValue) {
+    setPreviousSelectedValue(selectedValue);
+    setValue(selectedValue);
+  }
+
+  // The hidden inputs follow the select, so they stay in sync after a re-render
+  const currentOption =
+    options.find(
+      ({ sortBy, sortOrder }) => `${sortBy}:${sortOrder}` === value,
+    ) ?? selectedOption;
 
   const handleChange = (event: ChangeEvent<HTMLSelectElement>) => {
     const option = options.find(
@@ -57,6 +79,14 @@ const SortForm = ({
 
     sortByInputRef.current.value = option.sortBy;
     sortOrderInputRef.current.value = option.sortOrder;
+
+    setValue(event.currentTarget.value);
+
+    if (onSortChange) {
+      onSortChange(option);
+      return;
+    }
+
     event.currentTarget.form?.requestSubmit();
   };
 
@@ -85,17 +115,17 @@ const SortForm = ({
           ref={sortByInputRef}
           type="hidden"
           name="sortBy"
-          defaultValue={selectedOption?.sortBy}
+          defaultValue={currentOption?.sortBy}
         />
         <input
           ref={sortOrderInputRef}
           type="hidden"
           name="sortOrder"
-          defaultValue={selectedOption?.sortOrder}
+          defaultValue={currentOption?.sortOrder}
         />
         <FormFieldSelect
           label={t("components.sort-by")}
-          defaultValue={selectedValue}
+          value={value}
           onChange={handleChange}
         >
           {options.map(({ sortBy, sortOrder, label }) => (
