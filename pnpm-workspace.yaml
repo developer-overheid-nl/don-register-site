@@ -12,7 +12,7 @@ catalog:
   "@piwikpro/react-piwik-pro": 3.0.0
   # RHC umbrella packages: components-css holds styles that have no separate package
   # (form-field, form-field-select, table, …); components-react holds FormField* and Table*.
-  "@rijkshuisstijl-community/components-css": 18.0.2
+  "@rijkshuisstijl-community/components-css": 19.0.0
   "@rijkshuisstijl-community/components-react": 17.0.1
   "@rijkshuisstijl-community/design-tokens": 18.0.1
   # RHC per-component packages: keep versions in sync with what components-react pins,
