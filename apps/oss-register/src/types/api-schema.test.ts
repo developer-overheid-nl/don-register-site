@@ -306,10 +306,10 @@ export interface components {
             scanSummary?: components["schemas"]["RepositoryScanSummary"];
         };
         /**
-         * @description Derived fork classification based on the git fork flag, publiccode.yml url, and isBasedOn metadata.
+         * @description Derived fork classification based on the repository type from the crawler, the git fork flag, publiccode.yml url, isBasedOn and x-mirrors metadata. MIRROR is a mirror of a repository elsewhere: the code hosting provider reports it as a mirror, the repository is listed in x-mirrors, or it is on code.overheid.nl and the publiccode.yml url is on another host.
          * @enum {string}
          */
-        RepositoryForkType: "TECHNICAL_FORK" | "VARIANT_FORK" | "GIT_FORK" | "URL_MISTAKE";
+        RepositoryForkType: "TECHNICAL_FORK" | "VARIANT_FORK" | "GIT_FORK" | "URL_MISTAKE" | "MIRROR";
         /**
          * Repository input
          * @description A repository input for creating or updating a repository in the catalog
@@ -318,8 +318,16 @@ export interface components {
             url?: components["schemas"]["RepositoryUrl"];
             organisationUri?: components["schemas"]["OrganisationUri"];
             publicCodeUrl?: components["schemas"]["PublicCodeUrl"];
-            /** @description Fork status supplied by the crawler based on the code hosting provider. */
+            /**
+             * @deprecated
+             * @description Fork status supplied by the crawler based on the code hosting provider. Use type instead; isFork is only used when type is omitted.
+             */
             isFork?: boolean;
+            /**
+             * @description Repository type supplied by the crawler based on the code hosting provider: FORK for a fork, MIRROR for a (pull) mirror of a repository elsewhere. Omit for a repository that is neither. When omitted, isFork is used and the repository is not a mirror.
+             * @enum {string}
+             */
+            type?: "FORK" | "MIRROR";
             /** @description Archived status supplied by the crawler based on the code hosting provider. */
             archived?: boolean;
             shortDescription?: components["schemas"]["RepositoryShortDescription"];
@@ -363,16 +371,21 @@ export interface components {
             /** @description Description of what this filter does. */
             description: string;
             /**
-             * @description Filter type. toggle: on/off switch. date: date input (ISO 8601). multi-select: multiple values selectable. single-select: one value selectable from a list.
+             * @description Filter type. toggle: on/off switch. date: date input (ISO 8601). multi-select: multiple values selectable. single-select: one value selectable from a list. search-single-select: one value selectable from a long list, which the client shortens to the first showTop options and makes searchable. search-multi-select: as search-single-select, with multiple values selectable.
              * @enum {string}
              */
-            type: "toggle" | "date" | "multi-select" | "single-select";
+            type: "toggle" | "date" | "multi-select" | "single-select" | "search-single-select" | "search-multi-select";
             /** @description Current filter value. For toggle: boolean true or false. For date: ISO 8601 date (yyyy-MM-dd). Not present for multi-select. */
             value?: boolean | string;
             /** @description For toggle filters, the number of repositories with the toggle condition available. For date filters, the number of repositories matching the current date value; only present when a date is set. Not present for multi-select. */
             count?: number | null;
-            /** @description Available options with counts. Only present for multi-select type. */
+            /** @description Available options with counts. Present for multi-select, single-select, search-single-select and search-multi-select. For search-single-select and search-multi-select the options with the most matches come first. */
             options?: components["schemas"]["FilterOption"][];
+            /**
+             * @description Only for search-single-select and search-multi-select: how many options to show before the user searches or expands the list.
+             * @example 10
+             */
+            showTop?: number;
         };
         /**
          * Scan submission
@@ -484,10 +497,10 @@ export interface components {
         /** @description Mandatory and conditionally mandatory fields extracted from publiccode.yml v0.5.0. */
         PublicCode: {
             /**
-             * @description Version of the publiccode.yml schema.
-             * @enum {string}
+             * @description Version of the publiccode.yml schema, as declared in the publiccode.yml file (e.g. `0.5`, `0.5.0`).
+             * @example 0.5.0
              */
-            publiccodeYmlVersion: "0" | "0.2" | "0.2.0" | "0.2.1" | "0.2.2" | "0.3" | "0.3.0" | "0.4" | "0.4.0" | "0.5" | "0.5.0";
+            publiccodeYmlVersion: string;
             /** @description Software name from publiccode.yml. */
             name: string;
             /**
@@ -591,12 +604,14 @@ export interface components {
         SortBy: "title" | "lastActivity";
         /** @description Direction used to sort the filtered repository collection. */
         SortOrder: "asc" | "desc";
-        /** @description Filter by organisation URI. */
-        OrganisationFilter: string;
+        /** @description Filter by organisation URI. Repeatable for multiple values; a result matches any of them. */
+        OrganisationFilter: string[];
         /** @description Filter on publiccode.yml presence. Omit or set true for repositories with a publiccode.yml URL. Set false for repositories without a publiccode.yml URL. */
         PublicCodeFilter: boolean;
         /** @description Filter archived repositories. Defaults to false, hiding repositories marked as archived. Set true to return only archived repositories. */
         ArchivedFilter: boolean;
+        /** @description Filter mirrors (forkType MIRROR), such as the code.overheid.nl copies of repositories hosted elsewhere. Defaults to false, hiding mirrors. Set true to return only mirrors. */
+        MirrorFilter: boolean;
         /** @description Filter by last activity date. Format: ISO 8601 (yyyy-MM-dd). */
         LastActivityAfterFilter: string;
         /** @description Filter by software type. Repeatable for multiple values. */
@@ -644,7 +659,7 @@ export interface operations {
                 page?: components["parameters"]["Page"];
                 /** @description Number of results per page. */
                 perPage?: components["parameters"]["PerPage"];
-                /** @description Filter by organisation URI. */
+                /** @description Filter by organisation URI. Repeatable for multiple values; a result matches any of them. */
                 organisation?: components["parameters"]["OrganisationFilter"];
             };
             header?: never;
@@ -702,12 +717,14 @@ export interface operations {
             query?: {
                 /** @description Search term to combine with repository filters. Matches repository name, short description, long description, publiccode.yml url and publiccode.yml landingURL. */
                 q?: components["parameters"]["SearchFilter"];
-                /** @description Filter by organisation URI. */
+                /** @description Filter by organisation URI. Repeatable for multiple values; a result matches any of them. */
                 organisation?: components["parameters"]["OrganisationFilter"];
                 /** @description Filter on publiccode.yml presence. Omit or set true for repositories with a publiccode.yml URL. Set false for repositories without a publiccode.yml URL. */
                 publiccode?: components["parameters"]["PublicCodeFilter"];
                 /** @description Filter archived repositories. Defaults to false, hiding repositories marked as archived. Set true to return only archived repositories. */
                 archived?: components["parameters"]["ArchivedFilter"];
+                /** @description Filter mirrors (forkType MIRROR), such as the code.overheid.nl copies of repositories hosted elsewhere. Defaults to false, hiding mirrors. Set true to return only mirrors. */
+                mirror?: components["parameters"]["MirrorFilter"];
                 /** @description Filter by last activity date. Format: ISO 8601 (yyyy-MM-dd). */
                 lastActivityAfter?: components["parameters"]["LastActivityAfterFilter"];
                 /** @description Filter by software type. Repeatable for multiple values. */
@@ -755,12 +772,14 @@ export interface operations {
                 sortOrder?: components["parameters"]["SortOrder"];
                 /** @description Search term to combine with repository filters. Matches repository name, short description, long description, publiccode.yml url and publiccode.yml landingURL. */
                 q?: components["parameters"]["SearchFilter"];
-                /** @description Filter by organisation URI. */
+                /** @description Filter by organisation URI. Repeatable for multiple values; a result matches any of them. */
                 organisation?: components["parameters"]["OrganisationFilter"];
                 /** @description Filter on publiccode.yml presence. Omit or set true for repositories with a publiccode.yml URL. Set false for repositories without a publiccode.yml URL. */
                 publiccode?: components["parameters"]["PublicCodeFilter"];
                 /** @description Filter archived repositories. Defaults to false, hiding repositories marked as archived. Set true to return only archived repositories. */
                 archived?: components["parameters"]["ArchivedFilter"];
+                /** @description Filter mirrors (forkType MIRROR), such as the code.overheid.nl copies of repositories hosted elsewhere. Defaults to false, hiding mirrors. Set true to return only mirrors. */
+                mirror?: components["parameters"]["MirrorFilter"];
                 /** @description Filter by last activity date. Format: ISO 8601 (yyyy-MM-dd). */
                 lastActivityAfter?: components["parameters"]["LastActivityAfterFilter"];
                 /** @description Filter by software type. Repeatable for multiple values. */
@@ -833,7 +852,7 @@ export interface operations {
                 page?: components["parameters"]["Page"];
                 /** @description Number of results per page. */
                 perPage?: components["parameters"]["PerPage"];
-                /** @description Filter by organisation URI. */
+                /** @description Filter by organisation URI. Repeatable for multiple values; a result matches any of them. */
                 organisation?: components["parameters"]["OrganisationFilter"];
                 /** @description Search term. */
                 q: string;

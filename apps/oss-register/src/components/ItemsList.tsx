@@ -144,8 +144,7 @@ export const ItemsList = () => {
                             name={
                               item.forkType === "VARIANT_FORK"
                                 ? "variant-fork-inline"
-                                : // @ts-expect-error "MIRROR" is not in RepositoryForkType in the API schema (yet)
-                                  item.forkType === "MIRROR"
+                                : item.forkType === "MIRROR"
                                   ? "mirror-fork-inline"
                                   : "git-fork-inline"
                             }

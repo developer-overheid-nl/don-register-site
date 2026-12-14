@@ -421,15 +421,21 @@ export interface components {
             /** @description Description of what this filter controls. */
             description: string;
             /**
-             * @description UI control type for the filter.
+             * @description UI control type for the filter. search-single-select: one value selectable from a long list, which the client shortens to the first showTop options and makes searchable. search-multi-select: as search-single-select, with multiple values selectable.
              * @enum {string}
              */
-            type: "multi-select" | "single-select" | "toggle" | "date";
+            type: "multi-select" | "single-select" | "search-single-select" | "search-multi-select" | "toggle" | "date";
             /** @description Current value for non-option filters. */
             value?: unknown;
             /** @description Count for toggle or date filters. */
             count?: number;
+            /** @description Available options with counts. For search-single-select and search-multi-select the options with the most matches come first. */
             options?: components["schemas"]["FilterOption"][];
+            /**
+             * @description Only for search-single-select and search-multi-select: how many options to show before the user searches or expands the list.
+             * @example 10
+             */
+            showTop?: number;
         };
         /**
          * API (JSON-LD)
@@ -634,8 +640,8 @@ export interface components {
         SortOrder: "asc" | "desc";
         /** @description Search term to combine with API filters. Matches API title. */
         Search: string;
-        /** @description Filter on organisation URI. */
-        Organisation: string;
+        /** @description Filter on organisation URI. Repeatable for multiple values; a result matches any of them. */
+        Organisation: string[];
         /** @description Comma-separated list of API IDs. */
         Ids: string;
         /** @description Filter on lifecycle status. Repeat the parameter or use comma-separated values. */
@@ -679,7 +685,7 @@ export interface operations {
                 sortOrder?: components["parameters"]["SortOrder"];
                 /** @description Search term to combine with API filters. Matches API title. */
                 q?: components["parameters"]["Search"];
-                /** @description Filter on organisation URI. */
+                /** @description Filter on organisation URI. Repeatable for multiple values; a result matches any of them. */
                 organisation?: components["parameters"]["Organisation"];
                 /** @description Comma-separated list of API IDs. */
                 ids?: components["parameters"]["Ids"];
@@ -749,7 +755,7 @@ export interface operations {
                 page?: components["parameters"]["Page"];
                 /** @description Number of results per page. */
                 perPage?: components["parameters"]["PerPage"];
-                /** @description Filter on organisation URI. */
+                /** @description Filter on organisation URI. Repeatable for multiple values; a result matches any of them. */
                 organisation?: components["parameters"]["Organisation"];
                 /** @description Search term. */
                 q: string;
@@ -783,7 +789,7 @@ export interface operations {
             query?: {
                 /** @description Search term to combine with API filters. Matches API title. */
                 q?: components["parameters"]["Search"];
-                /** @description Filter on organisation URI. */
+                /** @description Filter on organisation URI. Repeatable for multiple values; a result matches any of them. */
                 organisation?: components["parameters"]["Organisation"];
                 /** @description Comma-separated list of API IDs. */
                 ids?: components["parameters"]["Ids"];
