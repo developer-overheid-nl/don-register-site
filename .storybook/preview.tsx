@@ -16,8 +16,7 @@ import IconSprite, { type IconSet, iconSetLabels } from "./IconSprite";
 const DocumentClasses = ({
   children,
   iconSet,
-  js = true,
-}: PropsWithChildren<{ iconSet?: IconSet; js?: boolean }>) => {
+}: PropsWithChildren<{ iconSet?: IconSet }>) => {
   useEffect(() => {
     document.body.classList.add("utrecht-document", "don-document");
 
@@ -25,11 +24,6 @@ const DocumentClasses = ({
       document.body.classList.remove("utrecht-document", "don-document");
     };
   }, []);
-
-  // `html.js` is set by the Base layout; a story with `parameters: { noJs: true }` shows the no-JS fallbacks
-  useEffect(() => {
-    document.documentElement.classList.toggle("js", js);
-  }, [js]);
 
   return (
     <>
@@ -55,12 +49,14 @@ const preview: Preview = {
       },
     },
   },
+  // `html.js` is set by the Base layout. Set it here before the story renders (and before its play function runs),
+  // so a story with `parameters: { noJs: true }` shows the no-JS fallbacks and all others the JavaScript look.
+  beforeEach: ({ parameters }) => {
+    document.documentElement.classList.toggle("js", !parameters.noJs);
+  },
   decorators: [
     (Story, context) => (
-      <DocumentClasses
-        iconSet={context.globals.iconSet}
-        js={!context.parameters.noJs}
-      >
+      <DocumentClasses iconSet={context.globals.iconSet}>
         <div
           className={
             context.parameters.layout === "narrow"
