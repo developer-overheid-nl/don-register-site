@@ -1,18 +1,20 @@
 .facetFiltersForm {
   position: relative;
-}
 
-.filterButton {
-  position: sticky;
-  bottom: 1rem;
-  left: 100%;
-  display: none;
+  /* Nested for specificity: the button's own `display` would win when its CSS loads later */
+  .filterButton {
+    position: sticky;
+    bottom: 1rem;
+    left: 100%;
+    display: none;
 
-  &.touched {
-    display: inline-flex;
+    &.touched {
+      display: inline-flex;
 
-    &:not(:disabled) {
-      animation: shake-bottom 0.8s cubic-bezier(0.455, 0.03, 0.515, 0.955) both;
+      &:not(:disabled) {
+        animation: shake-bottom 0.8s cubic-bezier(0.455, 0.03, 0.515, 0.955)
+          both;
+      }
     }
   }
 }
