@@ -110,7 +110,7 @@ describe("oss register", () => {
     cy.get("#sort-form").parents("astro-island").should("not.have.attr", "ssr");
     cy.get("#sort-form select").select("lastActivity:desc");
 
-    cy.location("pathname").should("eq", "/repositories");
+    cy.location("pathname").should("eq", "/repositories/pagina/1");
     cy.location("search").should("include", "q=code");
     cy.location("search").should("include", "sortBy=lastActivity");
     cy.location("search").should("include", "sortOrder=desc");

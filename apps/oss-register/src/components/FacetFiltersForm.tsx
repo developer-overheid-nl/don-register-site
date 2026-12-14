@@ -9,6 +9,7 @@ import {
   Overlay,
   type SelectedFiltersMap,
 } from "@developer-overheid-nl/don-register-components";
+import { useStore } from "@nanostores/react";
 import clsx from "clsx";
 import {
   type MouseEvent,
@@ -20,7 +21,7 @@ import {
 } from "react";
 import { applyExplicitFalseFilters } from "../helpers/explicitFalseFilters";
 import { pushLocation } from "../helpers/pushLocation";
-import { $selectedFilters } from "../store/repositories";
+import { $selectedFilters, $sort } from "../store/repositories";
 import styles from "./FacetFiltersForm.module.css";
 
 /** Time in ms after the last filter change before the filters are applied automatically. */
@@ -47,8 +48,20 @@ const FacetFiltersForm = (props: FacetFiltersFormProps) => {
     method: formMethod,
     labels,
     explicitFalseFilters,
-    hiddenFields = [],
+    hiddenFields: initialHiddenFields = [],
   } = props;
+  const { sortBy, sortOrder } = useStore($sort);
+
+  // The sorting can change client-side, so it follows the store instead of the initial props
+  const hiddenFields = initialHiddenFields.filter(
+    ([name]) => name !== "sortBy" && name !== "sortOrder",
+  );
+  if (sortBy) {
+    hiddenFields.push(["sortBy", sortBy]);
+  }
+  if (sortOrder) {
+    hiddenFields.push(["sortOrder", sortOrder]);
+  }
   const [{ data, error }, action, pending] = useActionState(
     withState(actions.getFilters),
     {
