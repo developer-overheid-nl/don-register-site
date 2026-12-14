@@ -2,8 +2,8 @@ import {
   Search as BaseSearch,
   type SearchProps,
 } from "@developer-overheid-nl/don-register-components";
+import { getFilterQuery } from "@developer-overheid-nl/don-register-layouts/helpers";
 import { useStore } from "@nanostores/react";
-import { getFilterQuery } from "../helpers/filterQuery";
 import { $selectedFilters, $sort } from "../store/repositories";
 
 /**

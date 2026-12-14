@@ -41,10 +41,20 @@ describe("getFilterQuery", () => {
 
   it("toggles an explicit-false filter instead of removing it", () => {
     expect(
-      getFilterQuery({ ...base, withoutFilter: ["publiccode", "true"] }).get(
+      getFilterQuery({
+        ...base,
+        withoutFilter: ["publiccode", "true"],
+        explicitFalseFilters: ["publiccode"],
+      }).get("publiccode"),
+    ).toBe("false");
+  });
+
+  it("removes a filter that has no explicit false state", () => {
+    expect(
+      getFilterQuery({ ...base, withoutFilter: ["publiccode", "true"] }).has(
         "publiccode",
       ),
-    ).toBe("false");
+    ).toBe(false);
   });
 
   it("removes the search term", () => {

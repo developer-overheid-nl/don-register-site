@@ -7,7 +7,11 @@ import {
 } from "astro:env/server";
 import type { FilterData } from "@developer-overheid-nl/don-register-components";
 import i18n from "@developer-overheid-nl/don-register-components/i18n";
-import { parseHeaders } from "@developer-overheid-nl/don-register-layouts";
+import {
+  getErrorMessage,
+  parseHeaders,
+  searchParamsToObject,
+} from "@developer-overheid-nl/don-register-layouts/helpers";
 import { z } from "astro/zod";
 import createClient from "openapi-fetch";
 import { ApiPaths, type components, type paths } from "../types/api-schema";
@@ -26,15 +30,7 @@ export const server = {
     accept: "form", // "json"
     input: z.any(),
     handler: async (input, _ctx) => {
-      const queryObject: Record<string, string | string[]> = {};
-      const searchParams = new URLSearchParams(input);
-
-      for (const [key] of searchParams) {
-        if (!Object.hasOwn(queryObject, key)) {
-          const values: string | string[] = searchParams.getAll(key);
-          queryObject[key] = values.length >= 2 ? values : values.join();
-        }
-      }
+      const queryObject = searchParamsToObject(new URLSearchParams(input));
 
       delete queryObject._astroActionState; // Remove internal action state param if present
 
@@ -55,8 +51,7 @@ export const server = {
       if (error) {
         throw new ActionError({
           code: "INTERNAL_SERVER_ERROR",
-          // biome-ignore lint/suspicious/noExplicitAny: oas needs update
-          message: `${t("actions.error-server")} — ${(error as any).detail || (error as any).error_msg || `${status}: ${statusText}` || t("actions.error-unknown")}`,
+          message: `${t("actions.error-server")} — ${getErrorMessage(error) || `${status}: ${statusText}` || t("actions.error-unknown")}`,
           stack: JSON.stringify(error),
         });
       }
@@ -73,15 +68,7 @@ export const server = {
     accept: "form", // "json"
     input: z.any(),
     handler: async (input, _ctx) => {
-      const queryObject: Record<string, string | string[]> = {};
-      const searchParams = new URLSearchParams(input);
-
-      for (const [key] of searchParams) {
-        if (!Object.hasOwn(queryObject, key)) {
-          const values: string | string[] = searchParams.getAll(key);
-          queryObject[key] = values.length >= 2 ? values : values.join();
-        }
-      }
+      const queryObject = searchParamsToObject(new URLSearchParams(input));
 
       delete queryObject._astroActionState; // Remove internal action state param if present
 
@@ -98,8 +85,7 @@ export const server = {
       if (error) {
         throw new ActionError({
           code: "INTERNAL_SERVER_ERROR",
-          // biome-ignore lint/suspicious/noExplicitAny: oas needs update
-          message: `${t("actions.error-server")} — ${(error as any).detail || (error as any).error_msg || t("actions.error-unknown")}`,
+          message: `${t("actions.error-server")} — ${getErrorMessage(error) || t("actions.error-unknown")}`,
           stack: JSON.stringify(error),
         });
       }

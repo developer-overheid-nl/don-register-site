@@ -1,9 +1,5 @@
 import type { SelectedFiltersMap } from "@developer-overheid-nl/don-register-components";
-import { EXPLICIT_FALSE_FILTERS } from "./explicitFalseFilters";
-
-/** Key/value of a filter entry, which are `[value, label]` tuples when built withLabels. */
-const firstOf = (item: string | [string, string]) =>
-  Array.isArray(item) ? item[0] : item;
+import { selectedFiltersToEntries } from "./selectedFilters";
 
 export interface FilterQueryOptions {
   filters: Partial<SelectedFiltersMap> | null | undefined;
@@ -16,10 +12,12 @@ export interface FilterQueryOptions {
   withoutFilter?: [key: string, value: string];
   /** Leave out all filters, and the search term */
   withoutFilters?: boolean;
+  /** Keys of the filters that have an explicit `false` state, see `applyExplicitFalseFilters` */
+  explicitFalseFilters?: string[];
 }
 
 /**
- * Builds the query string of the overview for the current filters, search term and sorting,
+ * Builds the query string of an overview for the current filters, search term and sorting,
  * e.g. for the links that remove a filter.
  */
 export const getFilterQuery = ({
@@ -30,6 +28,7 @@ export const getFilterQuery = ({
   withoutSearchTerm = false,
   withoutFilter,
   withoutFilters = false,
+  explicitFalseFilters = [],
 }: FilterQueryOptions) => {
   const searchParams = new URLSearchParams();
 
@@ -38,19 +37,14 @@ export const getFilterQuery = ({
       searchParams.append("q", searchTerm);
     }
 
-    for (const [key, values] of filters?.entries?.() ?? []) {
-      const name = firstOf(key);
+    for (const [name, value] of selectedFiltersToEntries(filters)) {
+      const isRemoved =
+        withoutFilter?.[0] === name && withoutFilter?.[1] === value;
 
-      for (const item of values) {
-        const value = firstOf(item);
-        const isRemoved =
-          withoutFilter?.[0] === name && withoutFilter?.[1] === value;
-
-        if (!isRemoved) {
-          searchParams.append(name, value);
-        } else if (EXPLICIT_FALSE_FILTERS.includes(name)) {
-          searchParams.append(name, value === "true" ? "false" : "true");
-        }
+      if (!isRemoved) {
+        searchParams.append(name, value);
+      } else if (explicitFalseFilters.includes(name)) {
+        searchParams.append(name, value === "true" ? "false" : "true");
       }
     }
   }

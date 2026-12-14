@@ -1,38 +1,40 @@
-import {
-  BadgeList,
-  DataBadgeLink,
-  Icon,
-} from "@developer-overheid-nl/don-register-components";
-import i18n from "@developer-overheid-nl/don-register-components/i18n";
-import { useStore } from "@nanostores/react";
-import { getFilterQuery } from "../helpers/filterQuery";
-import "../helpers/registerAppTranslations";
-import { $routingObj, $selectedFilters, $sort } from "../store/repositories";
+import type { PropsWithChildren } from "react";
+import { I18nextProvider, useTranslation } from "react-i18next";
+import BadgeList from "../badgeList/BadgeList";
+import DataBadgeLink from "../dataBadgeLink/DataBadgeLink";
+import type { SelectedFiltersMap } from "../facetFilters/types";
+import i18n from "../i18n";
+import Icon from "../iconsSprite/Icon";
 import styles from "./FilterBadges.module.css";
 
-const { t } = i18n;
+/** What a badge link removes from the current query. */
+export interface FilterBadgeLinkOptions {
+  /** Leave out this filter value; explicit-false filters are toggled to the opposite value */
+  withoutFilter?: [key: string, value: string];
+  /** Leave out the search term */
+  withoutSearchTerm?: boolean;
+  /** Leave out all filters, and the search term */
+  withoutFilters?: boolean;
+}
+
+export interface FilterBadgesProps {
+  /** Selected filters, built with labels (`getSelectedFiltersMap(filters, true)`) */
+  filters: Partial<SelectedFiltersMap> | null | undefined;
+  searchTerm?: string;
+  /** URL of the overview without what the options leave out, followed when a badge is clicked */
+  getHref: (options: FilterBadgeLinkOptions) => string;
+}
 
 /**
- * The selected filters and search term as badges that remove themselves when followed,
- * kept in line with the store after filters change client-side.
+ * The selected filters and search term as badges that remove themselves when followed.
+ * The links work without JavaScript.
  */
-const FilterBadges = () => {
-  const routingObj = useStore($routingObj);
-  const selectedFilters = useStore($selectedFilters);
-  const { sortBy, sortOrder } = useStore($sort);
-  const searchTerm = routingObj?.query?.q;
-
-  const getHref = (options: Parameters<typeof getFilterQuery>[0]) =>
-    new URL(
-      `/repositories?${getFilterQuery(options)}`,
-      routingObj?.url,
-    ).toString();
-
-  const base = { filters: selectedFilters, searchTerm, sortBy, sortOrder };
+const FilterBadges = ({ filters, searchTerm, getHref }: FilterBadgesProps) => {
+  const { t } = useTranslation();
 
   return (
     <BadgeList table role="menu" aria-label={t("components.current-filters")}>
-      {[...(selectedFilters?.entries?.() ?? [])].map(([key, filter]) => {
+      {[...(filters?.entries?.() ?? [])].map(([key, filter]) => {
         const [name, label] = Array.isArray(key) ? key : [key, key];
 
         return (
@@ -51,7 +53,7 @@ const FilterBadges = () => {
                   key={value}
                   appearance="subtle"
                   helperText={t("components.remove-filter")}
-                  href={getHref({ ...base, withoutFilter: [name, value] })}
+                  href={getHref({ withoutFilter: [name, value] })}
                   role="menuitem"
                 >
                   {valueLabel}
@@ -71,7 +73,7 @@ const FilterBadges = () => {
           <DataBadgeLink
             icon={<Icon name="kruis-inline" />}
             appearance="subtle"
-            href={getHref({ ...base, withoutSearchTerm: true })}
+            href={getHref({ withoutSearchTerm: true })}
             role="menuitem"
           >
             {searchTerm}
@@ -79,12 +81,12 @@ const FilterBadges = () => {
         </li>
         // biome-ignore-end lint/a11y/useSemanticElements: fieldset would not be correct
       )}
-      {(selectedFilters?.size ?? 0) > 1 && (
+      {(filters?.size ?? 0) > 1 && (
         <li className={styles.deselectAll}>
           <DataBadgeLink
             icon={<Icon name="kruis-inline" />}
             appearance="link"
-            href={getHref({ ...base, withoutFilters: true })}
+            href={getHref({ withoutFilters: true })}
             role="menuitem"
           >
             {t("components.remove-all-filters")}
@@ -95,4 +97,12 @@ const FilterBadges = () => {
   );
 };
 
-export default FilterBadges;
+const TranslatedFilterBadges = (
+  props: PropsWithChildren<FilterBadgesProps>,
+) => (
+  <I18nextProvider i18n={i18n}>
+    <FilterBadges {...props} />
+  </I18nextProvider>
+);
+
+export default TranslatedFilterBadges;

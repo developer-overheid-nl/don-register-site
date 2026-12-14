@@ -3,8 +3,8 @@ import {
   type SortFormProps,
   type SortOption,
 } from "@developer-overheid-nl/don-register-components";
+import { pushLocation } from "@developer-overheid-nl/don-register-layouts/helpers";
 import { useStore } from "@nanostores/react";
-import { pushLocation } from "../helpers/pushLocation";
 import { $sort } from "../store/repositories";
 
 /**

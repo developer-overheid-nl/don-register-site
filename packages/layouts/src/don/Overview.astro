@@ -128,3 +128,20 @@ const { appConfig, titlePage, description } = Astro.props;
     grid-area: pagination;
   }
 </style>
+
+<style is:global>
+  /* Heading with the current filters, next to the sorting; both are in the default slot of the page */
+  .results-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1rem;
+    align-items: end;
+    margin-block-end: 1rem;
+  }
+
+  @media (--md-and-below-viewport) {
+    .results-toolbar {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

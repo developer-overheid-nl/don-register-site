@@ -1,96 +1,39 @@
-import { actions, isInputError } from "astro:actions";
+import { actions } from "astro:actions";
 import { withState } from "@astrojs/react/actions";
 import {
-  Button,
-  FacetFilters,
+  FacetFiltersForm as BaseFacetFiltersForm,
+  type FacetFiltersFormProps,
   type FilterData,
-  Icon,
-  Overlay,
+  getSelectedFiltersMap,
 } from "@developer-overheid-nl/don-register-components";
-import clsx from "clsx";
-import { startTransition, useActionState, useRef, useState } from "react";
-import styles from "./FacetFiltersForm.module.css";
+import { pushFilters } from "@developer-overheid-nl/don-register-layouts/helpers";
+import { $selectedFilters } from "../store/schemas";
 
-interface FacetFiltersFormProps {
-  filters: FilterData[];
-  action: string;
-  method: string;
-  labels: {
-    filtersTitle: string;
-    filterButtonLabel: string;
-  };
-  hiddenFields?: [string, string][];
-}
+const getFilters = withState(actions.getFilters);
 
-const FacetFiltersForm = (props: FacetFiltersFormProps) => {
-  const formRef = useRef<HTMLFormElement>(null);
-  const {
-    filters,
-    action: formAction,
-    method: formMethod,
-    labels,
-    hiddenFields = [],
-  } = props;
-  const [{ data, error }, action, pending] = useActionState(
-    withState(actions.getFilters),
-    {
-      data: filters,
-      error: undefined,
-    },
-  );
-  const [touched, setTouched] = useState(pending);
+/**
+ * Connects the generic `FacetFiltersForm` to the store, so the filters are applied (in the
+ * store and the browser location) without a page reload.
+ */
+const FacetFiltersForm = (
+  props: Omit<FacetFiltersFormProps, "getFilters" | "onApply">,
+) => {
+  const handleApply = (facets: FilterData[]) => {
+    const selectedFilters = getSelectedFiltersMap(facets, true);
 
-  if (!touched && pending) {
-    setTouched(true);
-  }
-
-  const _inputErrors = isInputError(error) ? error.fields : {};
-
-  const handleChange = () => {
-    startTransition(() => {
-      if (formRef.current) {
-        const formData = new FormData(formRef.current);
-        action(formData);
-      }
-    });
+    $selectedFilters.set(selectedFilters);
+    pushFilters(
+      facets.map(({ key }) => key),
+      selectedFilters,
+    );
   };
 
   return (
-    <div className="facet-filters-wrapper">
-      <form
-        id="get-filters"
-        className={styles.facetFiltersForm}
-        ref={formRef}
-        action={formAction}
-        method={formMethod}
-      >
-        {hiddenFields.map(([name, value], index) => (
-          <input
-            key={`${name}-${value}-${index}`}
-            type="hidden"
-            name={name}
-            value={value}
-          />
-        ))}
-        <Overlay active={pending} />
-        <FacetFilters
-          id="facetfilters"
-          title={labels.filtersTitle}
-          filters={data}
-          onFilterChange={handleChange}
-        />
-        <Button
-          appearance="primary-action-button"
-          type="submit"
-          className={clsx(styles.filterButton, touched && styles.touched)}
-          disabled={pending}
-          title="Enter ↵"
-        >
-          {labels?.filterButtonLabel}
-          <Icon name="trechter" slot="icon" width="1.5rem" height="1.5rem" />
-        </Button>
-      </form>
-    </div>
+    <BaseFacetFiltersForm
+      {...props}
+      getFilters={getFilters}
+      onApply={handleApply}
+    />
   );
 };
 

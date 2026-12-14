@@ -19,7 +19,9 @@ import {
 import { PiwikPro } from "@developer-overheid-nl/don-register-components/analytics";
 import i18n from "@developer-overheid-nl/don-register-components/i18n";
 import {
+  applyExplicitFalseFilters,
   DonOverview,
+  getErrorMessage,
   getRouting,
   getSearchParams,
   parseHeaders,
@@ -32,11 +34,7 @@ import Pagination from "../../../components/Pagination";
 import ResultsHeading from "../../../components/ResultsHeading";
 import Search from "../../../components/Search";
 import SortForm from "../../../components/SortForm";
-import {
-  applyExplicitFalseFilters,
-  EXPLICIT_FALSE_FILTERS,
-} from "../../../helpers/explicitFalseFilters";
-import { getErrorMessage } from "../../../helpers/getErrorMessage";
+import { EXPLICIT_FALSE } from "../../../helpers/explicitFalseFilters";
 import { Content as Intro } from "../../../partials/intro.mdx";
 import {
   $items,
@@ -152,7 +150,7 @@ const items = error ? null : data;
 
 $items.set(items);
 
-const newFacetFilters = applyExplicitFalseFilters(facetfilters);
+const newFacetFilters = applyExplicitFalseFilters(facetfilters, EXPLICIT_FALSE);
 
 const selectedFiltersMap = getSelectedFiltersMap(
   newFacetFilters as unknown as FilterData[],
@@ -235,7 +233,7 @@ const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
     action={new URL(`/repositories`, routingObj?.url).toString()}
     method="GET"
     labels={labels}
-    explicitFalseFilters={EXPLICIT_FALSE_FILTERS}
+    explicitFalseFilters={EXPLICIT_FALSE.keys}
     hiddenFields={filterHiddenFields}
   />
   {
@@ -290,20 +288,6 @@ const i18nContext = selectedFiltersMap.size > 0 ? "filtered" : "all";
     }
   }
   
-  .results-toolbar {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 1rem;
-    align-items: end;
-    margin-block-end: 1rem;
-  }
-
-  @media (--md-and-below-viewport) {
-    .results-toolbar {
-      grid-template-columns: minmax(0, 1fr);
-    }
-  }
-
   .subtitle {
     display: flex;
     justify-content: space-between;

@@ -39,12 +39,12 @@ import i18n from "@developer-overheid-nl/don-register-components/i18n";
 import {
   DonBasic,
   DonDetail,
+  getErrorMessage,
 } from "@developer-overheid-nl/don-register-layouts";
 import createClient from "openapi-fetch";
 import appConfig from "../../../app.config";
 import { ProjectsAccordion } from "../../components/ProjectsAccordion";
 import RepoIcon from "../../components/RepoIcon.astro";
-import { getErrorMessage } from "../../helpers/getErrorMessage";
 import { ApiPaths, type paths } from "../../types/api-schema";
 
 const { id = "" } = Astro.params;
