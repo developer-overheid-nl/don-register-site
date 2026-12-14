@@ -67,8 +67,10 @@ describe("API-register", () => {
       const name = filter.attr("name");
       const value = filter.val();
 
-      const re = new RegExp(`${name}=${value}`, "g");
-      cy.location("search").should("match", re);
+      cy.location("search").should(
+        "include",
+        `${name}=${encodeURIComponent(value)}`,
+      );
     });
 
     cy.get("@firstFilter").should("be.checked");
@@ -93,7 +95,7 @@ describe("API-register", () => {
     cy.get("#sort-form").parents("astro-island").should("not.have.attr", "ssr");
     cy.get("#sort-form select").select("adrScore:desc");
 
-    cy.location("pathname").should("eq", "/apis");
+    cy.location("pathname").should("eq", "/apis/pagina/1");
     cy.location("search").should("include", "q=api");
     cy.location("search").should("include", "sortBy=adrScore");
     cy.location("search").should("include", "sortOrder=desc");
