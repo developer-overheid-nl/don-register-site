@@ -49,20 +49,22 @@ const preview: Preview = {
       },
     },
   },
-  // `html.js` is set by the Base layout. Set it here before the story renders (and before its play function runs),
-  // so a story with `parameters: { noJs: true }` shows the no-JS fallbacks and all others the JavaScript look.
-  beforeEach: ({ parameters }) => {
-    document.documentElement.classList.toggle("js", !parameters.noJs);
-  },
   decorators: [
     (Story, context) => (
       <DocumentClasses iconSet={context.globals.iconSet}>
+        {/*
+          The Base layout sets `html.js`; the component styles match any `.js` ancestor. Here each story gets its
+          own `.js` wrapper (not `html`, shared by all stories on a docs page), so `parameters: { noJs: true }`
+          shows the no-JS fallbacks for that story only.
+        */}
         <div
-          className={
-            context.parameters.layout === "narrow"
-              ? "storybook-story storybook-story--narrow"
-              : "storybook-story"
-          }
+          className={[
+            "storybook-story",
+            context.parameters.layout === "narrow" && "storybook-story--narrow",
+            !context.parameters.noJs && "js",
+          ]
+            .filter(Boolean)
+            .join(" ")}
         >
           <Story />
         </div>

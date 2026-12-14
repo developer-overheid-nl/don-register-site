@@ -79,6 +79,6 @@
 }
 
 /* Only needed without JavaScript, where changing the choice does not submit the form */
-:global(html.js) .form .submit {
+:global(.js) .form .submit {
   display: none;
 }

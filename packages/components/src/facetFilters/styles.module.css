@@ -34,7 +34,7 @@
      * Only with JavaScript: without it the "show more" button and search field don't work,
      * so all options are shown (in the scroll area).
      */
-    :global(html.js) & .hidden {
+    :global(.js) & .hidden {
       display: none;
     }
 
@@ -71,6 +71,6 @@
 }
 
 /* Search field and "show more" button need JavaScript */
-:global(html:not(.js)) .facet :is(.searchInput, .moreButton) {
+.facet:not(:global(.js) *) :is(.searchInput, .moreButton) {
   display: none;
 }

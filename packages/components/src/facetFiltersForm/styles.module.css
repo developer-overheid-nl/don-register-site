@@ -15,9 +15,9 @@
 
 /*
  * With `onApply` the filters are applied automatically, so the button only shows after a change.
- * Without JavaScript (no `html.js`) or without `onApply` it is always visible, to submit the form.
+ * Without JavaScript (no `.js` ancestor) or without `onApply` it is always visible, to submit the form.
  */
-:global(html.js) .facetFiltersForm.autoApply .filterButton:not(.touched) {
+:global(.js) .facetFiltersForm.autoApply .filterButton:not(.touched) {
   display: none;
 }
 
