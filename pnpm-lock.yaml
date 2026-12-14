@@ -218,10 +218,10 @@ importers:
         specifier: workspace:@developer-overheid-nl/proprietary-don@*
         version: link:proprietary-don
       '@inox-tools/request-nanostores':
-        specifier: ^2.0.0
+        specifier: 2.0.0
         version: 2.0.0(astro@7.4.14(@types/node@24.0.8)(esbuild@0.28.2)(yaml@2.9.1))(nanostores@1.5.5)
       '@nanostores/react':
-        specifier: ^2.0.1
+        specifier: 2.0.1
         version: 2.0.1(nanostores@1.5.5)(react@19.2.3)
       '@piwikpro/react-piwik-pro':
         specifier: 'catalog:'
@@ -242,7 +242,7 @@ importers:
         specifier: 'catalog:'
         version: 26.5.12(typescript@5.9.3)
       nanostores:
-        specifier: ^1.5.5
+        specifier: 1.5.5
         version: 1.5.5
       openapi-fetch:
         specifier: 'catalog:'
