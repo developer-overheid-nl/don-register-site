@@ -50,8 +50,11 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
   name: "Gewoon formulier",
-  play: async ({ canvasElement }) => {
+  play: async ({ canvas, canvasElement }) => {
     const form = canvasElement.querySelector("form");
+
+    // Zonder `onApply` is de knop altijd zichtbaar om het formulier te versturen
+    await expect(canvas.getByRole("button", { name: "Filter" })).toBeVisible();
 
     await expect(form).toHaveAttribute("action", "/apis");
     await expect(form?.querySelector('input[name="q"]')).toHaveValue(
@@ -74,8 +77,27 @@ export const AutoApply: Story = {
     autoApplyDelay: 50,
   },
   play: async ({ canvas, userEvent }) => {
+    // De filters worden automatisch toegepast, dus de knop verschijnt pas na een wijziging
+    await expect(canvas.queryByRole("button")).not.toBeInTheDocument();
+
     await userEvent.click(canvas.getByLabelText(/Kadaster/));
 
     await waitFor(() => expect(onApply).toHaveBeenCalledTimes(1));
+  },
+};
+
+/**
+ * Zonder JavaScript worden de filters niet automatisch toegepast, dus de knop
+ * is altijd zichtbaar.
+ */
+export const WithoutJavaScript: Story = {
+  name: "Zonder JavaScript",
+  parameters: { noJs: true },
+  args: {
+    getFilters: () => ({ data: [...filters], error: undefined }),
+    onApply,
+  },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByRole("button", { name: "Filter" })).toBeVisible();
   },
 };

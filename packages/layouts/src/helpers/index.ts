@@ -5,6 +5,7 @@ export * from "./getPagination";
 export * from "./getRouting";
 export * from "./getSearchParams";
 export * from "./hiddenFields";
+export * from "./normalizeSortParam";
 export * from "./parseLinkHeader";
 export * from "./pushLocation";
 export * from "./selectedFilters";

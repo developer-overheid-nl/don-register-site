@@ -4,6 +4,7 @@ import {
 } from "@rijkshuisstijl-community/components-react/no-side-effects";
 import { type ChangeEvent, useId, useRef, useState } from "react";
 import { I18nextProvider, useTranslation } from "react-i18next";
+import Button from "../button/Button";
 import Heading from "../heading/Heading";
 import i18n from "../i18n";
 import styles from "./styles.module.css";
@@ -125,6 +126,7 @@ const SortForm = ({
         />
         <FormFieldSelect
           label={t("components.sort-by")}
+          name="sort"
           value={value}
           onChange={handleChange}
         >
@@ -137,6 +139,14 @@ const SortForm = ({
             </SelectOption>
           ))}
         </FormFieldSelect>
+        {/* Without JavaScript the choice is not applied by changing it, so it needs a button */}
+        <Button
+          type="submit"
+          appearance="primary-action-button"
+          className={styles.submit}
+        >
+          {t("components.sort-apply")}
+        </Button>
       </form>
     </section>
   );

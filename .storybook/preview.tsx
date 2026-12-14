@@ -16,7 +16,8 @@ import IconSprite, { type IconSet, iconSetLabels } from "./IconSprite";
 const DocumentClasses = ({
   children,
   iconSet,
-}: PropsWithChildren<{ iconSet?: IconSet }>) => {
+  js = true,
+}: PropsWithChildren<{ iconSet?: IconSet; js?: boolean }>) => {
   useEffect(() => {
     document.body.classList.add("utrecht-document", "don-document");
 
@@ -24,6 +25,11 @@ const DocumentClasses = ({
       document.body.classList.remove("utrecht-document", "don-document");
     };
   }, []);
+
+  // `html.js` is set by the Base layout; a story with `parameters: { noJs: true }` shows the no-JS fallbacks
+  useEffect(() => {
+    document.documentElement.classList.toggle("js", js);
+  }, [js]);
 
   return (
     <>
@@ -51,7 +57,10 @@ const preview: Preview = {
   },
   decorators: [
     (Story, context) => (
-      <DocumentClasses iconSet={context.globals.iconSet}>
+      <DocumentClasses
+        iconSet={context.globals.iconSet}
+        js={!context.parameters.noJs}
+      >
         <div
           className={
             context.parameters.layout === "narrow"

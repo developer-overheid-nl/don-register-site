@@ -110,6 +110,28 @@ describe("API-register", () => {
     );
   });
 
+  it("can filter and sort without JavaScript", () => {
+    cy.visit("/");
+
+    // Without JavaScript the `js` class is not set, which shows the form buttons
+    cy.document().then((doc) => doc.documentElement.classList.remove("js"));
+    cy.get('#get-filters button[type="submit"]').should("be.visible");
+    cy.get('#sort-form button[type="submit"]').should("be.visible");
+    cy.get('#sort-form select[name="sort"]').should("exist");
+
+    // The sort form sends `sort=field:order`, which is redirected to `sortBy` and `sortOrder`
+    cy.request({
+      url: "/apis?sort=adrScore:desc&q=code",
+      followRedirect: false,
+    }).then(({ status, headers }) => {
+      expect(status).to.equal(302);
+      expect(headers.location).to.include("sortBy=adrScore");
+      expect(headers.location).to.include("sortOrder=desc");
+      expect(headers.location).to.include("q=code");
+      expect(headers.location).to.not.include("sort=");
+    });
+  });
+
   it("can navigate to a details page", () => {
     cy.visit("/");
 

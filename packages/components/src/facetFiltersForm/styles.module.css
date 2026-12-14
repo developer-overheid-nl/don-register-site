@@ -6,17 +6,19 @@
     position: sticky;
     bottom: 1rem;
     left: 100%;
-    display: none;
 
-    &.touched {
-      display: inline-flex;
-
-      &:not(:disabled) {
-        animation: shake-bottom 0.8s cubic-bezier(0.455, 0.03, 0.515, 0.955)
-          both;
-      }
+    &.touched:not(:disabled) {
+      animation: shake-bottom 0.8s cubic-bezier(0.455, 0.03, 0.515, 0.955) both;
     }
   }
+}
+
+/*
+ * With `onApply` the filters are applied automatically, so the button only shows after a change.
+ * Without JavaScript (no `html.js`) or without `onApply` it is always visible, to submit the form.
+ */
+:global(html.js) .facetFiltersForm.autoApply .filterButton:not(.touched) {
+  display: none;
 }
 
 /* ----------------------------------------------

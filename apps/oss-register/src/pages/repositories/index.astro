@@ -1,5 +1,15 @@
 ---
+import { normalizeSortParam } from "@developer-overheid-nl/don-register-layouts/helpers";
+
 const searchParams = Astro.url.searchParams;
+
+// A sort form without JavaScript sends `sort=field:order`; redirect to the `sortBy` and `sortOrder` params
+if (normalizeSortParam(searchParams)) {
+  return Astro.redirect(
+    new URL(`?${searchParams.toString()}`, Astro.url).toString(),
+  );
+}
+
 const page = searchParams.get("pagina");
 searchParams.delete("pagina");
 
@@ -9,7 +19,7 @@ if (page) {
     new URL(
       `../repositories/pagina/${page}?${searchParams.toString()}`,
       Astro.url,
-    ),
+    ).toString(),
   );
 }
 

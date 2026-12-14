@@ -77,3 +77,8 @@
     margin-block-end: var(--utrecht-form-field-label-margin-block-end);
   }
 }
+
+/* Only needed without JavaScript, where changing the choice does not submit the form */
+:global(html.js) .form .submit {
+  display: none;
+}

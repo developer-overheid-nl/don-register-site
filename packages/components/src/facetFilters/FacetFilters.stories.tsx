@@ -488,3 +488,19 @@ export const Empty: Story = {
     filters: [],
   },
 };
+
+export const SearchSelectWithoutJavaScript: Story = {
+  name: "Zoeken in opties zonder JavaScript",
+  parameters: { noJs: true },
+  args: {
+    filters: [organisationSearchFilter],
+  },
+  play: async ({ canvas }) => {
+    // Zonder JavaScript werken het zoekveld en 'Toon meer' niet, dus alle opties staan in de lijst
+    await expect(canvas.getAllByRole("radio")).toHaveLength(16);
+    await expect(canvas.queryByRole("searchbox")).not.toBeInTheDocument();
+    await expect(
+      canvas.queryByRole("button", { name: /Toon meer/ }),
+    ).not.toBeInTheDocument();
+  },
+};

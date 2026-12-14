@@ -40,8 +40,29 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {
   play: async ({ canvas }) => {
     await expect(canvas.getByLabelText("Sorteer op")).toHaveValue("title:asc");
+    await expect(canvas.getByLabelText("Sorteer op")).toHaveAttribute(
+      "name",
+      "sort",
+    );
     await expect(canvas.queryByLabelText("Volgorde")).not.toBeInTheDocument();
+    // Met JavaScript wordt de keuze direct toegepast, dus de knop is verborgen
     await expect(canvas.queryByRole("button")).not.toBeInTheDocument();
+  },
+};
+
+/**
+ * Zonder JavaScript wordt een gewijzigde keuze niet direct toegepast. De
+ * keuze (`sort=veld:volgorde`) wordt dan met de knop verstuurd.
+ */
+export const WithoutJavaScript: Story = {
+  name: "Zonder JavaScript",
+  parameters: { noJs: true },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByRole("button", { name: "Sorteer" })).toBeVisible();
+    await expect(canvas.getByLabelText("Sorteer op")).toHaveAttribute(
+      "name",
+      "sort",
+    );
   },
 };
 

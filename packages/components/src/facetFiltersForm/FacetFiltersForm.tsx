@@ -131,7 +131,7 @@ const FacetFiltersForm = ({
     <div className="facet-filters-wrapper">
       <form
         id="get-filters"
-        className={styles.facetFiltersForm}
+        className={clsx(styles.facetFiltersForm, onApply && styles.autoApply)}
         ref={formRef}
         action={formAction}
         method={formMethod}

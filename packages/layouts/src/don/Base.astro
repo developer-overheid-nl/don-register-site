@@ -19,6 +19,7 @@ import {
   TopNavigation,
 } from "@developer-overheid-nl/don-register-components";
 import i18next from "@developer-overheid-nl/don-register-components/i18n";
+import jsFlagUrl from "../scripts/js-flag.js?url&no-inline";
 
 const {
   appConfig: {
@@ -44,6 +45,8 @@ if (Object.hasOwn(meta.ogImages, routePattern)) {
 <html lang="nl">
   <head>
     <meta charset="utf-8">
+    <!-- Sets `html.js` before first paint; a file (not inline) so a strict CSP allows it -->
+    <script is:inline src={jsFlagUrl}></script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <meta name="viewport" content="width=device-width">
     <meta name="generator" content={Astro.generator}>
