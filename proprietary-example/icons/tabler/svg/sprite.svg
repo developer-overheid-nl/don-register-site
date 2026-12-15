@@ -185,6 +185,23 @@
         <path d="M3 7l3.05 3.15a2.9 2.9 0 0 0 4.1 -4.1l-3.15 -3.05" />
       </g>
     </symbol>
+    <symbol id="icon-mirror-fork-inline" viewBox="0 0 24 24">
+      <g
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <!-- <path stroke="none" d="M0 0h24v24H0z" fill="none" /> -->
+        <!-- <path d="M10 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /> -->
+        <path d="M12 3l0 18" />
+        <path d="M5 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+        <path d="M15 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+        <path d="M7 8v2a2 2 0 0 0 2 2h6a2 2 0 0 0 2 -2v-2" />
+        <!-- <path d="M12 12l0 4" /> -->
+      </g>
+    </symbol>
     <symbol id="icon-lade-archiefkast" viewBox="0 0 24 24">
       <g fill="currentColor">
         <!-- <path stroke="none" d="M0 0h24v24H0z" fill="none" /> -->

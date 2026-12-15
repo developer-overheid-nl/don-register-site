@@ -1,5 +1,14 @@
 # @developer-overheid-nl/proprietary-example
 
+## 1.3.0
+
+### Minor Changes
+
+- b5568ca: Repositories met forktype `MIRROR` krijgen in het overzicht een eigen icoon (`mirror-fork-inline`) en een eigen tooltip ("mirror (fork)").
+  
+  - Nieuw icoon `mirror-fork-inline` in de DON- en Tabler-sprites.
+  - Nieuwe vertaling `components.fork_MIRROR`.
+
 ## 1.2.2
 
 ### Patch Changes

@@ -29,7 +29,7 @@ jobs:
         uses: actions/setup-node@395ad3262231945c25e8478fd5baf05154b1d79f # v6.1.0
         with:
           node-version: 24.22.3
-          cache: 'pnpm'
+          cache: "pnpm"
 
       - id: build-publish
         uses: bitovi/github-actions-storybook-to-github-pages@ddd9d35f670cceedd2bfc444be681001b0709730 #v1.0.4

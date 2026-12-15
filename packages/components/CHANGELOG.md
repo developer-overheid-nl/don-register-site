@@ -1,5 +1,49 @@
 # @developer-overheid-nl/don-register-components
 
+## 1.8.0
+
+### Minor Changes
+
+- 1a2903f: `AccordionProvider` toegevoegd, gebaseerd op
+  `@rijkshuisstijl-community/accordion-react`. `label` van een sectie accepteert
+  een `ReactNode` in plaats van alleen een `string`.
+- 1a2903f: `ButtonAction` ondersteunt nu ook `appearance="inline-button"`: een call-to-action die inline in lopende tekst staat, zonder knopachtergrond en -rand (eigen stijl in `button/styles.module.css`).
+- 1a2903f: `DataBadge` toegevoegd: een niet-interactieve badge op basis van `@utrecht/data-badge-react`, met dezelfde `appearance`-varianten en styling als `DataBadgeLink` (de stijlen staan nu in `dataBadge/styles.module.css`). Beide componenten hebben daarnaast de nieuwe `appearance`-varianten `error`, `warning` en `hint`.
+- 1a2903f: `DataList`, `DataListItem`, `DataListKey`, `DataListValue` en `DataListActions` toegevoegd als re-export van `@utrecht/component-library-react`, om uit te proberen voor sleutel-waardelijsten.
+- b2156ed: `FacetFilters` heeft een nieuw filtertype `search-multi-select`: een lange lijst met zoekveld en "Toon meer", waarin meerdere opties gekozen kunnen worden (checkboxes).
+  
+  - `search-select` is hernoemd naar `search-single-select`. Het oude type is verouderd, maar blijft werken.
+  - `getSelectedFilters` en `getSelectedFiltersMap` geven nu ook de gekozen opties van de zoek-filters terug.
+- 252b932: Rijkshuisstijl Community (RHC) bijgewerkt: design-tokens 11 → 18, components-css 12 → 18, components-react 11 → 17.
+  
+  - Componenten komen nu uit de losse RHC-packages
+    (bijv. `@rijkshuisstijl-community/button-react/no-side-effects`).
+    `components-react` blijft alleen nodig voor `FormField*` en `Table*`.
+  - Het thema heet nu `groen`: `design-tokens/dist/groen/root.css` in plaats van `dist/uitvoerend-groen/root.css`.
+  - De footer houdt het oude ontwerp: `footer-react` en `footer-css` staan vast op 1.x.
+  - `--rhc-space-200` is hernoemd naar `--rhc-space-xl`.
+  - `Paragraph` met `purpose="short"` geeft de prop niet meer door aan RHC.
+  - Het uiterlijk blijft gelijk aan RHC 11: `override.css` zet de gewijzigde tokens terug
+    (blauwe koppen, groene kaarten/badges, 24px iconen, footer-tokens, max-breedte 1280px).
+    Alert, Header, Footer en FormFieldCheckboxOption krijgen kleine CSS-correcties.
+- 1a2903f: `Table`, `TableBody`, `TableCaption`, `TableCell`, `TableFooter`, `TableHeader`, `TableHeaderCell` en `TableRow` toegevoegd als re-export van `@rijkshuisstijl-community/components-react`.
+
+### Patch Changes
+
+- b2156ed: `FacetFilters`: `onFilterChange` geeft nu alle wijzigingen sinds de laatste filterdata door. Eerder werd elke wijziging berekend vanaf de `filters`-prop, waardoor bij twee snelle wijzigingen alleen de laatste in de payload stond.
+- b2156ed: `FacetFilters` opgesplitst in een component per filtertype (toggle, multi-select, single-select, search-select). Het gedrag en de exports blijven gelijk.
+  
+  - Het id van de hulptekst bij het zoekveld is nu uniek per filter (`<key>-search-help`).
+  - "Toon meer" / "Toon minder" komen nu uit de vertalingen (`components.show-more`, `components.show-less`).
+- f298d5c: Fix TypeScript errors: CSS-module class helpers in AlignBox, Grid and DataSummary accept `string | undefined`, `ReadOnlyTextInputProps` is exported, and the layouts package declares `astro/client` and `*.astro` types so plain `tsc` can check it.
+- b5568ca: Storybook: toolbar-keuze "Iconenset" om te wisselen tussen de DON- en Tabler-iconen. De icon-galerij toont nu ook `mirror-fork-inline`. Geen wijziging in de componenten zelf.
+- Updated dependencies [b2156ed]
+- Updated dependencies [f298d5c]
+- Updated dependencies [387c4d9]
+- Updated dependencies [1a2903f]
+- Updated dependencies [b5568ca]
+  - @developer-overheid-nl/don-register-locales@1.4.0
+
 ## 1.7.0
 
 ### Minor Changes

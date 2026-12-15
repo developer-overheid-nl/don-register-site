@@ -1,5 +1,24 @@
 # @developer-overheid-nl/don-register-locales
 
+## 1.4.0
+
+### Minor Changes
+
+- f298d5c: Add `components.lifecycle-status-active_future` ("Active, wordt Deprecated per {{date}}") for an active API with an upcoming deprecation date.
+- 387c4d9: Add translation keys for the dependency table per package manager: `components.definition-file`, `package-manager`, `package-manager-table-caption`, `direct-dependencies` and `transitive-dependencies`.
+- 1a2903f: Vertalingen toegevoegd voor scandata van repositories: scan, status (compleet, incompleet, gefaald), checks, score, packages, packagemanagers, manifests (met meervoudsvormen), uitleg en repository-scan.
+- b5568ca: Repositories met forktype `MIRROR` krijgen in het overzicht een eigen icoon (`mirror-fork-inline`) en een eigen tooltip ("mirror (fork)").
+  
+  - Nieuw icoon `mirror-fork-inline` in de DON- en Tabler-sprites.
+  - Nieuwe vertaling `components.fork_MIRROR`.
+
+### Patch Changes
+
+- b2156ed: `FacetFilters` opgesplitst in een component per filtertype (toggle, multi-select, single-select, search-select). Het gedrag en de exports blijven gelijk.
+  
+  - Het id van de hulptekst bij het zoekveld is nu uniek per filter (`<key>-search-help`).
+  - "Toon meer" / "Toon minder" komen nu uit de vertalingen (`components.show-more`, `components.show-less`).
+
 ## 1.3.0
 
 ### Minor Changes

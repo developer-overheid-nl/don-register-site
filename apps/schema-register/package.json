@@ -2,7 +2,7 @@
   "name": "@developer-overheid-nl/schema-register",
   "author": "developer.overheid.nl",
   "type": "module",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "private": true,
   "scripts": {
     "dev": "astro dev",
@@ -21,8 +21,6 @@
     "@developer-overheid-nl/don-register-components": "workspace:*",
     "@developer-overheid-nl/don-register-layouts": "workspace:*",
     "@piwikpro/react-piwik-pro": "catalog:",
-    "@rijkshuisstijl-community/accordion-react": "catalog:",
-    "@rijkshuisstijl-community/components-react": "catalog:",
     "astro": "catalog:",
     "i18next": "catalog:",
     "openapi-fetch": "catalog:",
