@@ -121,9 +121,9 @@ describe("oss register", () => {
           `#facetfilters input[name="${input.attr("name")}"][value="${input.val()}"]`,
         );
 
-      cy.wrap(first).scrollIntoView().check();
+      find(first).check();
       cy.location("search").should("include", query(first));
-      cy.wrap(second).scrollIntoView().check();
+      find(second).check();
       cy.location("search").should("include", query(second));
 
       // Back: the location and the filters are those from before, each time
