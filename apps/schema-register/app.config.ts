@@ -90,9 +90,19 @@ Schema toevoegen?
         current: true,
       },
       {
+        id: "skills",
+        label: "AI-skills",
+        href: "https://skills.developer.overheid.nl",
+      },
+      {
         id: "blog",
         label: "Blog",
         href: `${mainSiteUrl}/blog`,
+      },
+      {
+        id: "initiatieven",
+        label: "Initiatieven",
+        href: `${mainSiteUrl}/initiatieven`,
       },
     ],
     endItems: [

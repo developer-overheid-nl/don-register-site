@@ -103,7 +103,7 @@ Skill toevoegen?
       },
       {
         id: "skills",
-        label: "Skills",
+        label: "AI-skills",
         href: "/skills",
         current: true,
       },
@@ -111,6 +111,11 @@ Skill toevoegen?
         id: "blog",
         label: "Blog",
         href: `${mainSiteUrl}/blog`,
+      },
+      {
+        id: "initiatieven",
+        label: "Initiatieven",
+        href: `${mainSiteUrl}/initiatieven`,
       },
     ],
     endItems: [

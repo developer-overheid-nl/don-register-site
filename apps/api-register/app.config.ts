@@ -67,9 +67,19 @@ export default {
         href: "https://schemas.developer.overheid.nl",
       },
       {
+        id: "skills",
+        label: "AI-skills",
+        href: "https://skills.developer.overheid.nl",
+      },
+      {
         id: "blog",
         label: "Blog",
         href: `${mainSiteUrl}/blog`,
+      },
+      {
+        id: "initiatieven",
+        label: "Initiatieven",
+        href: `${mainSiteUrl}/initiatieven`,
       },
     ],
     endItems: [
