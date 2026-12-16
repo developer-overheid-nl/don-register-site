@@ -1,7 +1,7 @@
 {
   "name": "@developer-overheid-nl/skills-register",
   "author": "developer.overheid.nl",
-  "description": "The site for the AI-skills-register",
+  "description": "The site for the Skills-register",
   "type": "module",
   "version": "0.0.0",
   "private": true,
