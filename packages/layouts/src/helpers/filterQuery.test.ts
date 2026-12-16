@@ -30,6 +30,10 @@ describe("getFilterQuery", () => {
     );
   });
 
+  it("leaves out an empty search term", () => {
+    expect(getFilterQuery({ ...base, searchTerm: "" }).has("q")).toBe(false);
+  });
+
   it("removes a single filter value", () => {
     expect(
       getFilterQuery({

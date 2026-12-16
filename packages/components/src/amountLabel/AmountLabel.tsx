@@ -1,10 +1,11 @@
+import clsx from "clsx";
 import type { ReactNode } from "react";
 import styles from "./styles.module.css";
 
 export interface AmountLabelProps {
   /** The text or content of the label. */
   label: ReactNode;
-  /** Optional amount, shown between brackets: `(` and `)`. */
+  /** Optional amount, shown between brackets: `(` and `)`. With `0` the label is struck through: no items. */
   amount?: string | number;
 }
 
@@ -20,8 +21,13 @@ const AmountLabel = ({
   id?: string;
 }) => (
   <div id={id} className={styles.amountLabel}>
-    <span className={styles.labelText}>{label}</span>&nbsp;
-    {amount ? <span className={styles.amountText}>({amount})</span> : null}
+    <span className={clsx(styles.labelText, amount === 0 && styles.noItems)}>
+      {label}
+    </span>
+    &nbsp;
+    {amount !== undefined && amount !== "" ? (
+      <span className={styles.amountText}>({amount})</span>
+    ) : null}
   </div>
 );
 

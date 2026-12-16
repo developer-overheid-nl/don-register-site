@@ -33,7 +33,7 @@ export const getFilterQuery = ({
   const searchParams = new URLSearchParams();
 
   if (!withoutFilters) {
-    if (searchTerm !== undefined && !withoutSearchTerm) {
+    if (searchTerm && !withoutSearchTerm) {
       searchParams.append("q", searchTerm);
     }
 

@@ -20,7 +20,7 @@ const ToggleFilter = ({ facet, explicit, onChange }: ToggleFilterProps) => {
       explicit={explicit}
       defaultChecked={facet.value}
       value={explicit ? ["true", "false"] : "true"}
-      amount={facet.count || 0}
+      amount={facet.count}
       labels={{
         on: t("components.filter-on"),
         off: t("components.filter-off"),

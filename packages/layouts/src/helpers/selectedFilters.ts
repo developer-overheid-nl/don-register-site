@@ -4,7 +4,7 @@ import type { SelectedFiltersMap } from "@developer-overheid-nl/don-register-com
  * First element of a key or value, which are `[value, label]` tuples when the
  * selected filters are built with labels.
  */
-export const firstOf = (item: string | [string, string]) =>
+export const firstOf = (item: string | [string, ...unknown[]]) =>
   Array.isArray(item) ? item[0] : item;
 
 /**

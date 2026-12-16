@@ -68,9 +68,17 @@ export type FilterData =
 
 export type SelectedFilters = Record<string, Array<string | [string, string]>>;
 
+/**
+ * A selected value: the value, or `[value, label]` when built with labels.
+ * `count` is the number of items with this value in the current results, `0` when the selection has no items.
+ */
+export type SelectedValue =
+  | string
+  | [value: string, label: string, count?: number];
+
 export type SelectedFiltersMap = Map<
   string | [string, string],
-  Array<string | [string, string]>
+  Array<SelectedValue>
 >;
 
 /** Props shared by every filter type component. */

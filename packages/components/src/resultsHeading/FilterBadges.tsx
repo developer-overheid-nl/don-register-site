@@ -43,9 +43,11 @@ const FilterBadges = ({ filters, searchTerm, getHref }: FilterBadgesProps) => {
               {label}:
             </small>
             {filter.map((item) => {
-              const [value, valueLabel] = Array.isArray(item)
+              const [value, valueLabel, count] = Array.isArray(item)
                 ? item
                 : [item, item];
+              // A selected value without items in the current results
+              const noItems = count === 0;
 
               return (
                 <DataBadgeLink
@@ -56,14 +58,24 @@ const FilterBadges = ({ filters, searchTerm, getHref }: FilterBadgesProps) => {
                   href={getHref({ withoutFilter: [name, value] })}
                   role="menuitem"
                 >
-                  {valueLabel}
+                  {noItems ? (
+                    <>
+                      <span className={styles.noItems}>{valueLabel}</span>
+                      <span className="sr-only">
+                        {" "}
+                        {t("components.no-items")}
+                      </span>
+                    </>
+                  ) : (
+                    valueLabel
+                  )}
                 </DataBadgeLink>
               );
             })}
           </li>
         );
       })}
-      {searchTerm !== undefined && (
+      {!!searchTerm && (
         // biome-ignore-start lint/a11y/useSemanticElements: fieldset would not be correct
         // axe-linter-disable-next-line aria-allowed-role
         <li role="group" aria-labelledby="search-term">

@@ -25,11 +25,7 @@ const ResultsHeading = () => {
       filters={filters}
       searchTerm={searchTerm}
       totalCount={pagination?.headers.totalCount ?? 0}
-      context={
-        (filters?.size ?? 0) > 0 || searchTerm !== undefined
-          ? "filtered"
-          : "all"
-      }
+      context={(filters?.size ?? 0) > 0 || searchTerm ? "filtered" : "all"}
       getHref={(options) =>
         new URL(
           `/apis?${getFilterQuery({ filters, searchTerm, ...sort, ...options })}`,

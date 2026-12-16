@@ -9,3 +9,8 @@
 .amountText {
   font-size: smaller;
 }
+
+/* No items for this option */
+.noItems {
+  text-decoration: line-through;
+}
