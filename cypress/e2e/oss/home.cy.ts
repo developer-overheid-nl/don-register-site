@@ -104,45 +104,80 @@ describe("oss register", () => {
       .parents("astro-island")
       .should("not.have.attr", "ssr");
 
-    // Two different filters, which are applied one after the other
-    cy.get("#facetfilters input:visible").then(($inputs) => {
+    const query = (input: JQuery<HTMLElement>) =>
+      `${input.attr("name")}=${encodeURIComponent(String(input.val()))}`;
+    const find = (input: JQuery<HTMLElement>) =>
+      cy.get(
+        `#facetfilters input[name="${input.attr("name")}"][value="${input.val()}"]`,
+        { timeout: 10000 },
+      );
+    // Not the switches: their inputs are covered by the switch itself
+    const getInputs = () =>
+      cy
+        .get("#facetfilters input:visible")
+        .then((inputs) => inputs.not(".utrecht-form-toggle__checkbox"));
+    // The page reloads after the location changed, which takes a while: wait for the new page
+    const goAndWaitForReload = (direction: "back" | "forward") => {
+      cy.window().then((win) => {
+        (win as unknown as { oldPage?: boolean }).oldPage = true;
+      });
+      cy.go(direction);
+      cy.window({ timeout: 10000 }).should(
+        (win) =>
+          expect((win as unknown as { oldPage?: boolean }).oldPage).to.be
+            .undefined,
+      );
+      cy.get("#get-filters", { timeout: 10000 })
+        .parents("astro-island")
+        .should("not.have.attr", "ssr");
+    };
+
+    // The overview can have badges without selecting a filter, e.g. default filters
+    const badges = '[aria-label="Huidige filters"] a';
+    let initialBadges = 0;
+    cy.get("body").then(($body) => {
+      initialBadges = $body.find(badges).length;
+    });
+
+    getInputs().then(($inputs) => {
       const first = $inputs.last();
-      const second = $inputs
-        .filter(
-          (_, el) =>
-            el.getAttribute("name") !== first.attr("name") &&
-            !(el as HTMLInputElement).checked,
-        )
-        .first();
-      const query = (input: JQuery<HTMLElement>) =>
-        `${input.attr("name")}=${encodeURIComponent(String(input.val()))}`;
-      const find = (input: JQuery<HTMLElement>) =>
-        cy.get(
-          `#facetfilters input[name="${input.attr("name")}"][value="${input.val()}"]`,
-        );
 
       find(first).check();
       cy.location("search").should("include", query(first));
-      find(second).check();
-      cy.location("search").should("include", query(second));
 
-      // Back: the location and the filters are those from before, each time
-      cy.go("back");
-      cy.location("search").should("include", query(first));
-      cy.location("search").should("not.include", query(second));
-      find(first).should("be.checked");
-      find(second).should("not.be.checked");
+      // The options change with the filter: pick the second one from those that are left
+      getInputs().then(($left) => {
+        const second = $left
+          .filter(
+            (_, el) =>
+              el.getAttribute("name") !== first.attr("name") &&
+              !(el as HTMLInputElement).checked,
+          )
+          .first();
 
-      cy.go("back");
-      cy.location("search").should("not.include", query(first));
-      find(first).should("not.be.checked");
-      find(second).should("not.be.checked");
-      cy.get('[aria-label="Huidige filters"] a').should("not.exist");
+        find(second).check();
+        cy.location("search").should("include", query(second));
 
-      // Forward: and the other way around
-      cy.go("forward");
-      cy.location("search").should("include", query(first));
-      find(first).should("be.checked");
+        // Back: the location and the filters are those from before, each time
+        goAndWaitForReload("back");
+        cy.location("search").should("include", query(first));
+        cy.location("search").should("not.include", query(second));
+        find(first).should("be.checked");
+        find(second).should("not.be.checked");
+
+        goAndWaitForReload("back");
+        cy.location("search").should("not.include", query(first));
+        find(first).should("not.be.checked");
+        find(second).should("not.be.checked");
+        cy.get("body").should(($body) => {
+          expect($body.find(badges)).to.have.length(initialBadges);
+        });
+
+        // Forward: and the other way around
+        goAndWaitForReload("forward");
+        cy.location("search").should("include", query(first));
+        find(first).should("be.checked");
+      });
     });
   });
 
