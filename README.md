@@ -55,11 +55,12 @@ De [Astro] site van het Open Source Register.
 
 De [Astro] site van het Schema-register.
 
-### AI-skills-register
+### Skills-register
 
-> Dit wordt het AI-skills-register van de Nederlandse overheid: AI-skills die beschikbaar zijn voor (her)gebruik binnen de overheid.
+> Dit is het Skills-register van de Nederlandse overheid: AI-skills die beschikbaar zijn voor (her)gebruik binnen de overheid.  
+> [skills.developer.overheid.nl](https://skills.developer.overheid.nl)
 
-De [Astro] site van het AI-skills-register. Deze site is in ontwikkeling en nog niet online.
+De [Astro] site van het Skills-register. Deze site is in ontwikkeling.
 
 ### Je eigen register
 
