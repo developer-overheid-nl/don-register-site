@@ -3,35 +3,35 @@ type i18nTranslations = Record<string, string | Record<string, string>>;
 const mainSiteUrl = "https://developer.overheid.nl";
 
 export default {
-  title: "AI-skills-register",
+  title: "Skills-register",
   meta: {
     description:
-      "Welkom bij het AI-skills-register. Hier vind je AI-skills die beschikbaar zijn voor (her)gebruik binnen de overheid.",
+      "Welkom bij het Skills-register. Hier vind je AI-skills die beschikbaar zijn voor (her)gebruik binnen de overheid.",
     ogImages: {
-      // TODO: replace with a social card for the AI-skills-register
+      // TODO: replace with a social card for the Skills-register
       "/": {
         url: "/favicon.svg",
-        alt: "AI-skills-register: Hier vind je AI-skills die beschikbaar zijn voor (her)gebruik binnen de overheid.",
+        alt: "Skills-register: Hier vind je AI-skills die beschikbaar zijn voor (her)gebruik binnen de overheid.",
       },
     },
   },
   /**
    * Site-wide notice, rendered by the Base layout under the main navigation,
-   * like the beta notice of the Schema-register.
+   * like the beta notice of the Schema-register. Short version of the
+   * disclaimer on the accountability page it links to; keep them in line.
    */
   notice: {
     type: "warning",
     // Bold lead on its own line; flush left on purpose: indented text after a
     // blank line is an indented code block.
-    body: `**De AI-skills in dit register zijn niet gecontroleerd: lees een skill
-voordat je hem installeert.**
+    body: `**Het Skills-register is in beta: dit is een verkenning, geen vastgestelde
+standaard.**
 
-Een skill is een set instructies voor je AI-assistent. Daarmee kan de
-assistent bestanden lezen en aanpassen of commando's uitvoeren. Het
-AI-skills-register laat zien welke skills overheidsorganisaties publiceren,
-maar beoordeelt de inhoud niet. Het register is nog in ontwikkeling.
-Skill toevoegen?
-[Bekijk de skills-marketplace](https://github.com/developer-overheid-nl/skills-marketplace).`,
+De skills bevatten samenvattingen en interpretaties, niet de officiële
+standaarden zelf. De teksten zijn deels met generatieve AI samengesteld en
+kunnen onvolledig of onjuist zijn. Bij twijfel geldt de gepubliceerde versie van
+de standaard bij de beheerorganisatie. Zie de
+[verantwoording](${mainSiteUrl}/kennisbank/ai/verantwoording).`,
   },
   mainSite: {
     name: "developer.overheid.nl",
@@ -49,7 +49,7 @@ Skill toevoegen?
       components: {
         items_one: "AI-skill",
         items_other: "AI-skills",
-        "back-to-homepage": "Terug naar het AI-skills-registeroverzicht",
+        "back-to-homepage": "Terug naar het Skills-registeroverzicht",
         plugin: "Plugin",
         marketplace: "Marketplace",
         "source-type_marketplace": "marketplace",
@@ -60,7 +60,7 @@ Skill toevoegen?
         "skill-not-found": "AI-skill niet gevonden",
         install: "Installeren",
         "install-intro":
-          "Installeer de plugin met deze skill in Claude Code. Voeg eerst de marketplace toe:",
+          "Lees een skill voordat je hem installeert: je AI-assistent kan er bestanden mee aanpassen of commando's mee uitvoeren. Installeer de plugin met deze skill in Claude Code. Voeg eerst de marketplace toe:",
         "install-plugin": "Installeer daarna de plugin:",
         "install-other-tools":
           "Andere tools en automatisch bijwerken: zie de README van de [marketplace]({{url}}).",
