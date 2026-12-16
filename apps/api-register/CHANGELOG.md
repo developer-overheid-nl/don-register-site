@@ -1,5 +1,17 @@
 # @developer-overheid-nl/api-register
 
+## 2.2.0
+
+### Minor Changes
+
+- af0b026: AI-skills en Initiatieven toegevoegd aan het hoofdmenu, gelijk aan developer.overheid.nl.
+
+### Patch Changes
+
+- Updated dependencies [de35450]
+  - @developer-overheid-nl/don-register-components@1.8.1
+  - @developer-overheid-nl/don-register-layouts@2.3.1
+
 ## 2.1.2
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @developer-overheid-nl/don-register-components
 
+## 1.8.1
+
+### Patch Changes
+
+- de35450: Biome bijgewerkt naar 2.6.9. De CSS-eigenschappen van de tooltip zijn opnieuw gesorteerd en `getPagination` gebruikt `Math.min`. Het gedrag blijft gelijk.
+
 ## 1.8.0
 
 ### Minor Changes
