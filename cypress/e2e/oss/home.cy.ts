@@ -97,6 +97,55 @@ describe("oss register", () => {
     });
   });
 
+  it("shows the filters of the previous location with the back button", () => {
+    cy.visit("/repositories/pagina/1");
+
+    cy.get("#get-filters")
+      .parents("astro-island")
+      .should("not.have.attr", "ssr");
+
+    // Two different filters, which are applied one after the other
+    cy.get("#facetfilters input:visible").then(($inputs) => {
+      const first = $inputs.last();
+      const second = $inputs
+        .filter(
+          (_, el) =>
+            el.getAttribute("name") !== first.attr("name") &&
+            !(el as HTMLInputElement).checked,
+        )
+        .first();
+      const query = (input: JQuery<HTMLElement>) =>
+        `${input.attr("name")}=${encodeURIComponent(String(input.val()))}`;
+      const find = (input: JQuery<HTMLElement>) =>
+        cy.get(
+          `#facetfilters input[name="${input.attr("name")}"][value="${input.val()}"]`,
+        );
+
+      cy.wrap(first).scrollIntoView().check();
+      cy.location("search").should("include", query(first));
+      cy.wrap(second).scrollIntoView().check();
+      cy.location("search").should("include", query(second));
+
+      // Back: the location and the filters are those from before, each time
+      cy.go("back");
+      cy.location("search").should("include", query(first));
+      cy.location("search").should("not.include", query(second));
+      find(first).should("be.checked");
+      find(second).should("not.be.checked");
+
+      cy.go("back");
+      cy.location("search").should("not.include", query(first));
+      find(first).should("not.be.checked");
+      find(second).should("not.be.checked");
+      cy.get('[aria-label="Huidige filters"] a').should("not.exist");
+
+      // Forward: and the other way around
+      cy.go("forward");
+      cy.location("search").should("include", query(first));
+      find(first).should("be.checked");
+    });
+  });
+
   it("can sort repositories and preserve the query context", () => {
     cy.viewport(1440, 900);
     cy.visit("/repositories/pagina/2?q=code&sortBy=title&sortOrder=asc");
