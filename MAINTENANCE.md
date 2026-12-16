@@ -163,7 +163,7 @@ Canary releases: `pnpm changesets:version:canary` and `pnpm changesets:publish:c
 
 Deploys go through GitHub Actions and a separate infra repository. This repo never deploys directly.
 Three images are built: `ghcr.io/developer-overheid-nl/don-register-site` (api), `don-register-oss-site` and `don-register-schema-site`.
-`skills-register` is only deployed to test: `ghcr.io/developer-overheid-nl/don-register-skills-site` (target `runtime-skills`) via `deploy-test.yml` and the `KUSTOMIZE_PATH_SKILLS` variable. It is not in `build.yml` or `deploy-prod.yml` yet (see [§4 Adding a new app](#adding-a-new-app)).
+`skills-register` has its own image, `ghcr.io/developer-overheid-nl/don-register-skills-site` (target `runtime-skills`), built by `deploy-test.yml` with the `KUSTOMIZE_PATH_SKILLS` variable. It is not in `build.yml` or `deploy-prod.yml` yet: production runs a test image whose tag is set by hand in the infra repository, so merging to `main` does not update it (see [§4 Adding a new app](#adding-a-new-app)).
 
 ### Variables and secrets
 
