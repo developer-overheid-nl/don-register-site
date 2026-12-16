@@ -98,11 +98,13 @@ export const WithoutItemsForFilter: Story = {
 export const WithEmptySearchTerm: Story = {
   name: "Met lege zoekterm",
   args: {
+    filters,
     searchTerm: "",
-    totalCount: 3,
-    context: "all",
+    totalCount: 7,
+    context: "filtered",
   },
   play: async ({ canvas }) => {
+    await expect(canvas.getByText("Kadaster")).toBeVisible();
     await expect(canvas.queryByText(/zoekterm/i)).not.toBeInTheDocument();
   },
 };
