@@ -11,7 +11,7 @@ A pnpm-workspace monorepo hosting four Astro sites for developer.overheid.nl:
 - `apps/api-register` — API-register (apis.developer.overheid.nl)
 - `apps/oss-register` — Open Source Register (oss.developer.overheid.nl)
 - `apps/schema-register` — Schema-register (schemas.developer.overheid.nl)
-- `apps/skills-register` — Skills-register (skills.developer.overheid.nl).
+- `apps/skills-register` — Skills-register (skills.developer.overheid.nl)
 
 They share three publishable packages:
 
