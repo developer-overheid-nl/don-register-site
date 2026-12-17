@@ -22,6 +22,18 @@ const rows = [
   },
 ];
 
+// Typed as Storybook's own `subcomponents` map: RHC doesn't export `TableCaptionProps`, so the
+// inferred type of `meta` would otherwise fail with TS4023.
+const subcomponents: NonNullable<Meta<typeof Table>["subcomponents"]> = {
+  TableCaption,
+  TableHeader,
+  TableBody,
+  TableFooter,
+  TableRow,
+  TableHeaderCell,
+  TableCell,
+};
+
 /**
  * Een tabel toont gegevens in rijen en kolommen, bijvoorbeeld de
  * afhankelijkheden van een schema. De tabel bestaat uit `Table`,
@@ -34,15 +46,7 @@ const rows = [
 const meta = {
   title: "Components/Table",
   component: Table,
-  subcomponents: {
-    TableCaption,
-    TableHeader,
-    TableBody,
-    TableFooter,
-    TableRow,
-    TableHeaderCell,
-    TableCell,
-  },
+  subcomponents,
   tags: ["autodocs", "re-export"],
   args: {
     children: (

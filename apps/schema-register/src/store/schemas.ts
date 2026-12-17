@@ -2,7 +2,7 @@ import type { SelectedFiltersMap } from "@developer-overheid-nl/don-register-com
 import type {
   paginationHeaders,
   RoutingObject,
-} from "@developer-overheid-nl/don-register-layouts";
+} from "@developer-overheid-nl/don-register-layouts/helpers";
 import { shared } from "@it-astro:request-nanostores";
 import { atom, map } from "nanostores";
 import type { components } from "../types/api-schema";
