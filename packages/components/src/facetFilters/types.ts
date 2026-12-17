@@ -73,8 +73,7 @@ export type SelectedFilters = Record<string, Array<string | [string, string]>>;
  * `count` is the number of items with this value in the current results, `0` when the selection has no items.
  */
 export type SelectedValue =
-  | string
-  | [value: string, label: string, count?: number];
+  string | [value: string, label: string, count?: number];
 
 export type SelectedFiltersMap = Map<
   string | [string, string],

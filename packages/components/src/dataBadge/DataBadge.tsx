@@ -5,13 +5,7 @@ import styles from "./styles.module.css";
 
 /** Visual style of a data badge. */
 export type DataBadgeAppearance =
-  | "primary"
-  | "outlined"
-  | "subtle"
-  | "link"
-  | "error"
-  | "warning"
-  | "hint";
+  "primary" | "outlined" | "subtle" | "link" | "error" | "warning" | "hint";
 
 export interface DataBadgeProps extends UtrechtDataBadgeProps {
   /** Visual style of the badge. */
