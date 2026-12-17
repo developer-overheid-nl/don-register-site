@@ -4,6 +4,7 @@ import mdx from "@astrojs/mdx";
 import node from "@astrojs/node";
 import react from "@astrojs/react";
 import postcssGlobalData from "@csstools/postcss-global-data";
+import inoxToolsRequestNanostores from "@inox-tools/request-nanostores";
 import { defineConfig, envField, memoryCache } from "astro/config";
 import postcssCustomMedia from "postcss-custom-media";
 
@@ -65,6 +66,7 @@ export default defineConfig({
   integrations: [
     react(),
     mdx(),
+    inoxToolsRequestNanostores(),
   ],
   build: {
     inlineStylesheets: "never",

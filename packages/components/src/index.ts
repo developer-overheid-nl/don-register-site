@@ -65,7 +65,14 @@ export {
   type FilterData,
   getSelectedFilters,
   getSelectedFiltersMap,
+  type SelectedFiltersMap,
 } from "./facetFilters/FacetFilters";
+export {
+  AUTO_APPLY_DELAY_MS,
+  default as FacetFiltersForm,
+  type FacetFiltersFormProps,
+  type FacetFiltersFormState,
+} from "./facetFiltersForm/FacetFiltersForm";
 export { default as Fieldset } from "./fieldset/FieldSet";
 export { default as Filters } from "./filters/Filters";
 export {
@@ -102,6 +109,15 @@ export {
   default as InfoButton,
   type InfoButtonProps,
 } from "./infoButton/InfoButton";
+export {
+  default as ItemsList,
+  type ItemsListProps,
+} from "./itemsList/ItemsList";
+export {
+  type ItemsActionState,
+  type UseItemsActionOptions,
+  useItemsAction,
+} from "./itemsList/useItemsAction";
 export { default as Link } from "./link/Link";
 export { default as LinkButton } from "./link/LinkButton";
 export {
@@ -120,6 +136,15 @@ export {
   type PillBadgeProps,
 } from "./pillBadge/PillBadge";
 export { default as ReadOnlyTextInput } from "./readOnlyTextInput/ReadOnlyTextInput";
+export {
+  default as FilterBadges,
+  type FilterBadgeLinkOptions,
+  type FilterBadgesProps,
+} from "./resultsHeading/FilterBadges";
+export {
+  default as ResultsHeading,
+  type ResultsHeadingProps,
+} from "./resultsHeading/ResultsHeading";
 export {
   default as ScoreBadge,
   type ScoreBadgeProps,

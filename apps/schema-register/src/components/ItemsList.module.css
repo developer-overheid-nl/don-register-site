@@ -1,0 +1,12 @@
+.description {
+  word-break: break-word;
+
+  a:hover {
+    text-decoration-line: none;
+  }
+}
+
+.badges {
+  display: flex;
+  gap: 0.5rem;
+}

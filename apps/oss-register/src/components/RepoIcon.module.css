@@ -1,0 +1,32 @@
+.repoLink {
+  position: relative;
+  display: inline-block;
+  place-content: center;
+  &:hover::after {
+    position: absolute;
+    top: -0.5rem;
+    right: -0.5rem;
+    bottom: -0.5rem;
+    left: -0.5rem;
+    z-index: -1;
+    content: '';
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+  }
+}
+
+.repoLogo {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.gitlabLogo {
+  object-fit: cover;
+  object-view-box: inset(28% 28% 28% 28%);
+}
+
+.bitbucketLogo {
+  object-fit: cover;
+  object-view-box: inset(14% 14% 14% 14%);
+}

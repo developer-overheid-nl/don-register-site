@@ -1,0 +1,16 @@
+.subtitle {
+  display: flex;
+  justify-content: space-between;
+}
+
+.description {
+  word-break: break-word;
+
+  a:hover {
+    text-decoration-line: none;
+  }
+}
+
+.orgLink {
+  font-size: 0.875rem;
+}

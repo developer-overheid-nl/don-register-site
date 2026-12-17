@@ -144,7 +144,10 @@ const organisationMultiSearchFilter = {
   type: "search-multi-select",
   options: (
     organisationSearchFilter as Extract<FilterData, { showTop?: number }>
-  ).options.map((option) => ({ ...option, selected: option.value === "rvig" })),
+  ).options?.map((option) => ({
+    ...option,
+    selected: option.value === "rvig",
+  })),
 } as unknown as FilterData;
 
 /**
@@ -483,5 +486,21 @@ export const Empty: Story = {
   name: "Geen filters",
   args: {
     filters: [],
+  },
+};
+
+export const SearchSelectWithoutJavaScript: Story = {
+  name: "Zoeken in opties zonder JavaScript",
+  parameters: { noJs: true },
+  args: {
+    filters: [organisationSearchFilter],
+  },
+  play: async ({ canvas }) => {
+    // Zonder JavaScript werken het zoekveld en 'Toon meer' niet, dus alle opties staan in de lijst
+    await expect(canvas.getAllByRole("radio")).toHaveLength(16);
+    await expect(canvas.queryByRole("searchbox")).not.toBeInTheDocument();
+    await expect(
+      canvas.queryByRole("button", { name: /Toon meer/ }),
+    ).not.toBeInTheDocument();
   },
 };

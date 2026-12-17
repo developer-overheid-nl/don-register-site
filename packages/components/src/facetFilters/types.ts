@@ -43,18 +43,18 @@ export interface DateFilterData extends BaseFilterItems {
 
 export interface MultiSelectFilterData extends BaseFilterItems {
   type: FilterType.Multi;
-  options: SelectOption[];
+  options?: SelectOption[];
 }
 
 export interface SingleSelectFilterData extends BaseFilterItems {
   type: FilterType.Single;
-  options: SelectOption[];
+  options?: SelectOption[];
 }
 
 export interface SearchSelectFilterData extends BaseFilterItems {
   /** `search-select` is deprecated and handled as `search-single-select`. */
   type: FilterType.SearchSingle | FilterType.SearchMulti | FilterType.Search;
-  options: SelectOption[];
+  options?: SelectOption[];
   /** Number of options shown before "show more" is used. */
   showTop?: number;
 }
@@ -68,9 +68,17 @@ export type FilterData =
 
 export type SelectedFilters = Record<string, Array<string | [string, string]>>;
 
+/**
+ * A selected value: the value, or `[value, label]` when built with labels.
+ * `count` is the number of items with this value in the current results, `0` when the selection has no items.
+ */
+export type SelectedValue =
+  | string
+  | [value: string, label: string, count?: number];
+
 export type SelectedFiltersMap = Map<
   string | [string, string],
-  Array<string | [string, string]>
+  Array<SelectedValue>
 >;
 
 /** Props shared by every filter type component. */

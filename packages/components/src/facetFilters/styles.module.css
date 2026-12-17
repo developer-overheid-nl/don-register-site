@@ -29,8 +29,12 @@
     --rhc-radio-group-padding-block-end: 0;
     --rhc-checkbox-group-padding-block-end: 0;
 
-    /* RHC FormField does not forward the `hidden` attribute, so use a class */
-    .hidden {
+    /*
+     * RHC FormField does not forward the `hidden` attribute, so use a class.
+     * Only with JavaScript: without it the "show more" button and search field don't work,
+     * so all options are shown (in the scroll area).
+     */
+    :global(.js) & .hidden {
       display: none;
     }
 
@@ -64,4 +68,9 @@
         hue-rotate(185deg) brightness(96%) contrast(96%);
     }
   }
+}
+
+/* Search field and "show more" button need JavaScript */
+.facet:not(:global(.js) *) :is(.searchInput, .moreButton) {
+  display: none;
 }

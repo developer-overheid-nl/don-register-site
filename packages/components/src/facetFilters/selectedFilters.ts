@@ -3,6 +3,7 @@ import {
   FilterType,
   type SelectedFilters,
   type SelectedFiltersMap,
+  type SelectedValue,
 } from "./types";
 
 /**
@@ -21,12 +22,13 @@ export const getSelectedFilters = (
         filter.type === FilterType.Multi ||
         filter.type === FilterType.SearchMulti
       ) {
-        const keys: (string | [string, string])[] = filter.options
-          ?.filter((option) => option.selected)
-          .map((option) =>
-            withLabels ? [option.value, option.label] : option.value,
-          );
-        if (keys?.length > 0) {
+        const keys: (string | [string, string])[] =
+          filter.options
+            ?.filter((option) => option.selected)
+            .map((option) =>
+              withLabels ? [option.value, option.label] : option.value,
+            ) ?? [];
+        if (keys.length > 0) {
           acc[filter.key] = keys;
         }
       } else if (filter.type === FilterType.Toggle && filter.value) {
@@ -71,12 +73,15 @@ export const getSelectedFiltersMap = (
         filter.type === FilterType.Multi ||
         filter.type === FilterType.SearchMulti
       ) {
-        const keys: (string | [string, string])[] = filter.options
-          ?.filter((option) => option.selected)
-          .map((option) =>
-            withLabels ? [option.value, option.label] : option.value,
-          );
-        if (keys?.length > 0) {
+        const keys: SelectedValue[] =
+          filter.options
+            ?.filter((option) => option.selected)
+            .map((option) =>
+              withLabels
+                ? [option.value, option.label, option.count]
+                : option.value,
+            ) ?? [];
+        if (keys.length > 0) {
           withLabels
             ? acc.set([filter.key, filter.label], keys)
             : acc.set(filter.key, keys);
@@ -98,12 +103,18 @@ export const getSelectedFiltersMap = (
 
         if (value) {
           withLabels
-            ? acc.set([filter.key, keyLabel], [[value, valueLabel]])
+            ? acc.set(
+                [filter.key, keyLabel],
+                [[value, valueLabel, filter.count]],
+              )
             : acc.set(filter.key, [value]);
         }
       } else if (filter.type === FilterType.Date && filter.value) {
         withLabels
-          ? acc.set([filter.key, filter.label], [[filter.value, filter.label]])
+          ? acc.set(
+              [filter.key, filter.label],
+              [[filter.value, filter.label, filter.count]],
+            )
           : acc.set(filter.key, [filter.value]);
       } else if (
         filter.type === FilterType.Single ||
@@ -117,7 +128,13 @@ export const getSelectedFiltersMap = (
           withLabels
             ? acc.set(
                 [filter.key, filter.label],
-                [[selectedOption.value, selectedOption.label]],
+                [
+                  [
+                    selectedOption.value,
+                    selectedOption.label,
+                    selectedOption.count,
+                  ],
+                ],
               )
             : acc.set(filter.key, [selectedOption.value]);
         }

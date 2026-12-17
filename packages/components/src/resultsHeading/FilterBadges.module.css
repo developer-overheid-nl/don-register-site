@@ -1,0 +1,8 @@
+.deselectAll {
+  align-self: flex-end;
+}
+
+/* A selected value without items in the current results */
+.noItems {
+  text-decoration: line-through;
+}

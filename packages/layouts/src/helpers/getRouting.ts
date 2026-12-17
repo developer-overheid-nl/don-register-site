@@ -1,12 +1,30 @@
 import type { APIContext } from "astro";
 import { searchParamsToObject } from "./getSearchParams";
 
+export type RoutingObject = {
+  url: APIContext["url"];
+  pattern: {
+    routePattern: APIContext["routePattern"];
+    patternItems: string[];
+    params: APIContext["params"];
+  };
+  path: {
+    pathname: string;
+    pathItems: string[];
+    parentPath: string;
+    originPathname: APIContext["originPathname"];
+    rewrite: boolean;
+  };
+  query: Record<string, string>;
+  queryObject: ReturnType<typeof searchParamsToObject>;
+};
+
 export const getRouting = (
   url: APIContext["url"],
   originPathname: APIContext["originPathname"],
   routePattern: APIContext["routePattern"],
   params: APIContext["params"],
-) => {
+): RoutingObject => {
   const patternItems = routePattern.split("/");
   const pathItems = url.pathname.split("/");
 

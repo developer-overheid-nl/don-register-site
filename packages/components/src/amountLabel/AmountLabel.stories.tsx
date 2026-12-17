@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 import AmountLabel from "./AmountLabel";
 
 /**
@@ -20,6 +21,20 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {};
+
+/** Bij 0 resultaten is het label doorgestreept; het aantal "(0)" blijft leesbaar voor schermlezers. */
+export const NoItems: Story = {
+  name: "Zonder resultaten",
+  args: {
+    amount: 0,
+  },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText("API's")).toHaveStyle(
+      "text-decoration-line: line-through",
+    );
+    await expect(canvas.getByText("(0)")).toBeInTheDocument();
+  },
+};
 
 export const WithoutAmount: Story = {
   args: {

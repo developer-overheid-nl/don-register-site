@@ -39,6 +39,7 @@ import i18n from "@developer-overheid-nl/don-register-components/i18n";
 import {
   DonBasic,
   DonDetail,
+  getErrorMessage,
 } from "@developer-overheid-nl/don-register-layouts";
 import createClient from "openapi-fetch";
 import appConfig from "../../../app.config";
@@ -101,8 +102,7 @@ const getLang = (langKeys: Array<string>) =>
 
 { error && (
   <DonBasic appConfig={appConfig} titlePage="API niet gevonden">
-    {/* biome-ignore lint/suspicious/noExplicitAny: error handling needs any at this moment */}
-    <Alert type="error">{(error as unknown as any).message || (error as unknown as any).detail || `${status}: ${statusText}` || t('components.fuzz-error')}</Alert>
+    <Alert type="error">{getErrorMessage(error) || `${status}: ${statusText}` || t('components.fuzz-error')}</Alert>
     <Paragraph>{t('components.item-not-found-error')}</Paragraph>
   </DonBasic>
 )}

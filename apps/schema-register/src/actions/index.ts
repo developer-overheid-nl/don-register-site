@@ -7,10 +7,16 @@ import {
 } from "astro:env/server";
 import type { FilterData } from "@developer-overheid-nl/don-register-components";
 import i18n from "@developer-overheid-nl/don-register-components/i18n";
+import {
+  getErrorMessage,
+  parseHeaders,
+  searchParamsToObject,
+} from "@developer-overheid-nl/don-register-layouts/helpers";
 import { z } from "astro/zod";
 import createClient from "openapi-fetch";
-import { ApiPaths, type paths } from "../types/api-schema";
+import { ApiPaths, type components, type paths } from "../types/api-schema";
 
+const SCHEMAS_RESOURCE = ApiPaths.listSchemas;
 const FILTERS_RESOURCE = ApiPaths.listSchemaFilters;
 
 const client = createClient<paths>({
@@ -20,21 +26,51 @@ const client = createClient<paths>({
 const { t } = i18n;
 
 export const server = {
-  getFilters: defineAction({
-    accept: "form", // "json"
+  getItems: defineAction({
+    accept: "form",
     input: z.any(),
-    handler: async (input, _ctx) => {
-      const queryObject: Record<string, string | string[]> = {};
-      const searchParams = new URLSearchParams(input);
+    handler: async (input) => {
+      const queryObject = searchParamsToObject(new URLSearchParams(input));
 
-      for (const [key] of searchParams) {
-        if (!Object.hasOwn(queryObject, key)) {
-          const values: string | string[] = searchParams.getAll(key);
-          queryObject[key] = values.length >= 2 ? values : values.join();
-        }
+      delete queryObject._astroActionState;
+
+      const {
+        data,
+        error,
+        response: { status, statusText, headers },
+      } = await client.GET(SCHEMAS_RESOURCE, {
+        headers: {
+          "x-api-key": API_X_API_KEY,
+        },
+        params: {
+          query:
+            queryObject as unknown as paths[typeof SCHEMAS_RESOURCE]["get"]["parameters"]["query"],
+        },
+      });
+
+      if (error) {
+        throw new ActionError({
+          code: "INTERNAL_SERVER_ERROR",
+          message: `${t("actions.error-server")} — ${getErrorMessage(error) || `${status}: ${statusText}` || t("actions.error-unknown")}`,
+          stack: JSON.stringify(error),
+        });
       }
 
-      delete queryObject._astroActionState; // Remove internal action state param if present
+      const paginationObj = parseHeaders(headers);
+
+      return {
+        data: data as unknown as components["schemas"]["SchemaSummary"][],
+        pagination: paginationObj as typeof paginationObj | undefined,
+      };
+    },
+  }),
+  getFilters: defineAction({
+    accept: "form",
+    input: z.any(),
+    handler: async (input) => {
+      const queryObject = searchParamsToObject(new URLSearchParams(input));
+
+      delete queryObject._astroActionState;
 
       const { data, error } = await client.GET(FILTERS_RESOURCE, {
         headers: {
@@ -49,8 +85,7 @@ export const server = {
       if (error) {
         throw new ActionError({
           code: "INTERNAL_SERVER_ERROR",
-          // biome-ignore lint/suspicious/noExplicitAny: oas needs update
-          message: `${t("actions.error-server")} — ${(error as any).detail || (error as any).error_msg || t("actions.error-unknown")}`,
+          message: `${t("actions.error-server")} — ${getErrorMessage(error) || t("actions.error-unknown")}`,
           stack: JSON.stringify(error),
         });
       }
