@@ -1,5 +1,12 @@
 # @developer-overheid-nl/don-register-locales
 
+## 1.4.1
+
+### Patch Changes
+
+- fe88df9: Een filteroptie of geselecteerd filter zonder resultaten wordt doorgestreept: het label van `AmountLabel` (filteropties en switches, het aantal "(0)" blijft zichtbaar) en de badge in `FilterBadges`. De `ToggleFilter` geeft een onbekend aantal niet meer door als 0. Een badge heeft voor schermlezers de tekst "(geen resultaten)". `getSelectedFiltersMap` geeft met labels het aantal (`count`) van de geselecteerde waarde mee als derde element van `[waarde, label, count]` (type `SelectedValue`).
+- e6443ae: Nieuwe vertaling `components.sort-apply` voor de verzendknop van het sorteerformulier.
+
 ## 1.4.0
 
 ### Minor Changes
