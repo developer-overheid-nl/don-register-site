@@ -46,7 +46,7 @@ catalog:
   "@utrecht/data-badge-react": 1.0.9
   "@vitest/browser-playwright": 5.1.2
   "@vitest/coverage-v8": 5.1.2
-  altcha: 3.8.0
+  altcha: 3.9.0
   altcha-lib: 2.10.0
   astro: 7.4.14
   clsx: 2.1.1
@@ -54,13 +54,13 @@ catalog:
   i18next: 26.5.12
   openapi-fetch: 0.17.0
   openapi-typescript: 7.13.0
-  postcss-custom-media: 12.0.1
+  postcss-custom-media: 12.0.4
   react: 19.3.1
   react-dom: 19.3.1
   react-markdown: 10.1.0
   remark-gfm: 4.0.1
   typescript: 5.9.3
-  vite: 8.4.1
+  vite: 8.4.4
   vitest: 5.1.2
 
 catalogs:
