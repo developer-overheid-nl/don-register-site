@@ -1,7 +1,7 @@
 ---
 // `/` will show page one of the overview, filtered views included
-return Astro.rewrite(
-  new URL(`/apis/pagina/1?${Astro.url.searchParams.toString()}`, Astro.url),
+return Astro.redirect(
+  //new URL(`/apis/pagina/1?${Astro.url.searchParams.toString()}`, Astro.url),
+  new URL(`/apis`, Astro.url).toString(),
 );
 ---
-
