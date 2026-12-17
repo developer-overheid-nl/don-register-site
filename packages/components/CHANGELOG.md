@@ -1,5 +1,24 @@
 # @developer-overheid-nl/don-register-components
 
+## 1.9.0
+
+### Minor Changes
+
+- fe88df9: Een filteroptie of geselecteerd filter zonder resultaten wordt doorgestreept: het label van `AmountLabel` (filteropties en switches, het aantal "(0)" blijft zichtbaar) en de badge in `FilterBadges`. De `ToggleFilter` geeft een onbekend aantal niet meer door als 0. Een badge heeft voor schermlezers de tekst "(geen resultaten)". `getSelectedFiltersMap` geeft met labels het aantal (`count`) van de geselecteerde waarde mee als derde element van `[waarde, label, count]` (type `SelectedValue`).
+- e6443ae: Het filterformulier, het sorteerformulier en de zoekbare filters zijn bruikbaar zonder JavaScript. De filterknop van `FacetFiltersForm` is zonder JavaScript (en zonder `onApply`) altijd zichtbaar. `SortForm` heeft een verzendknop, die alleen zonder JavaScript zichtbaar is, en stuurt de keuze als `sort=veld:volgorde` mee. In een zoekbaar filter (`SearchSelectFilter`) staan zonder JavaScript alle opties in de lijst. De stijlen herkennen JavaScript aan de klasse `js` op `<html>`; zonder die klasse blijft de terugvaloptie zichtbaar.
+- c2a7bf3: Nieuwe componenten voor het overzicht, zonder afhankelijkheid van een store of Astro: `FacetFiltersForm` (filterformulier dat met `onApply` de filters na een korte pauze toepast zonder het formulier te versturen, en met `getFilters` de facetten ververst; zonder die props blijft het een gewoon GET-formulier), `ResultsHeading` en `FilterBadges` (kop met huidige filters, zoekterm en aantal resultaten), `ItemsList` (kaartenlijst met laad-, fout- en lege toestand) en de hook `useItemsAction` om de items te verversen bij een andere query.
+- 8a89411: SortForm heeft een nieuwe prop `onSortChange`. Als deze is opgegeven, wordt het formulier niet meer verstuurd bij een andere keuze, maar wordt de gekozen `SortOption` doorgegeven aan de aanroeper (bijvoorbeeld om een store bij te werken). Zonder `onSortChange` blijft het gedrag gelijk. De keuze in de lijst volgt daarnaast wijzigingen van `sortBy` en `sortOrder` na de eerste render.
+
+### Patch Changes
+
+- 8a89411: CardAsLink accepteert nu HTML-attributen van het root-element (zoals `suppressHydrationWarning`) in het props-type.
+- fe88df9: Een lege zoekterm (`q=`) telt als geen zoekterm: `FilterBadges` toont geen lege badge meer en `getFilterQuery` neemt geen lege `q` over.
+- 8a89411: `options` is nu optioneel in de types van de multi-, single- en search-select filters (`MultiSelectFilterData`, `SingleSelectFilterData`, `SearchSelectFilterData`), omdat de API deze weglaat als een facet geen waarden heeft. SearchSelectFilter crasht daardoor niet meer bij een zoekopdracht zonder resultaten.
+- 0a1f426: De `Table`-story types de `subcomponents` expliciet, zodat `tsc` geen TS4023 meer geeft op het niet-geëxporteerde `TableCaptionProps` van RHC. Geen functionele wijziging.
+- Updated dependencies [fe88df9]
+- Updated dependencies [e6443ae]
+  - @developer-overheid-nl/don-register-locales@1.4.1
+
 ## 1.8.1
 
 ### Patch Changes
