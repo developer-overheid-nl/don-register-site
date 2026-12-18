@@ -157,7 +157,7 @@ const FacetFiltersForm = ({
           appearance="primary-action-button"
           type="submit"
           className={clsx(styles.filterButton, touched && styles.touched)}
-          disabled={pending}
+          htmlDisabled={pending}
           title="Enter ↵"
           onClick={handleSubmit}
         >
