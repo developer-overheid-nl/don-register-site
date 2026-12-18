@@ -178,6 +178,7 @@ export { default as ToolTip } from "./toolTip/ToolTip";
 export {
   default as TopNavigation,
   type NavBarItem,
+  type ProcessedNavBarItem,
   processNavBarItems,
   type TopNavigationProps,
 } from "./topNavigation/TopNavigation";

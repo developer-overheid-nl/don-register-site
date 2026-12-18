@@ -1,0 +1,13 @@
+---
+"@developer-overheid-nl/don-register-components": major
+"@developer-overheid-nl/don-register-layouts": major
+"@developer-overheid-nl/api-register": patch
+"@developer-overheid-nl/oss-register": patch
+"@developer-overheid-nl/schema-register": patch
+"@developer-overheid-nl/skills-register": patch
+---
+
+Rijkshuisstijl Community en Utrecht bijgewerkt (`components-react` 18, `components-css` 19, `button-react` 2, `navigation-bar-react` 2, `design-tokens` 18.1.1, `@utrecht/component-library-*` 9.0.17 / 15.0.4).
+
+- `Button` gebruikt nu `nl-button` met `--nl-button-*` tokens. `disabled` zet `aria-disabled` en blokkeert klikken niet meer; gebruik `htmlDisabled` voor het echte `disabled`-attribuut. De verzendknoppen van de filters en het sleutelformulier gebruiken `htmlDisabled` tijdens het verzenden.
+- `TopNavigation` is opnieuw opgebouwd op de nieuwe, samenstelbare `NavBar` met een menuknop op smalle schermen. `processNavBarItems` geeft nu `ProcessedNavBarItem[]` terug (met `current` in plaats van `bold`).

@@ -1,54 +1,14 @@
 .container {
-  /* border-block-end: 1px solid var(--rhc-nav-bar-border-color); */
   margin-block-end: 1rem;
 }
 
 .navbar {
   :global(.rhc-nav-bar__link) {
     align-items: center;
-    :global(.don-icon-externe-link-inline) {
-      order: 1;
-    }
   }
-}
 
-@media (--md-and-below-viewport) {
-  .navbar {
-    flex-wrap: wrap;
+  /* The current page is shown in bold */
+  :global(.rhc-nav-bar__link[aria-current='page']) {
+    font-weight: bold;
   }
-}
-
-/* TODO: hamburger menu ? */
-@media (--xs-and-below-viewport) {
-  .navbar.navbar {
-    flex-direction: column;
-    align-items: stretch;
-
-    :global(.rhc-nav-bar__list) {
-      justify-content: center;
-      border-block-end: 1px solid var(--rhc-nav-bar-border-color);
-    }
-
-    :global(.rhc-nav-bar__list--end) {
-      margin-inline-start: revert;
-      border-block-end: revert;
-    }
-  }
-}
-
-@media (--xxs-and-below-viewport) {
-  .navbar {
-    font-size: 0.875rem;
-  }
-}
-
-@media (--xxxs-viewport) {
-  .navbar {
-    font-size: 0.75rem;
-  }
-}
-
-/* modifier style wasn't implemented in RHC */
-:global(.rhc-nav-bar__link--bold) {
-  font-weight: bold;
 }
