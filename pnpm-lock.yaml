@@ -718,6 +718,9 @@ importers:
 
   proprietary-don:
     dependencies:
+      '@rijkshuisstijl-community/design-tokens':
+        specifier: 'catalog:'
+        version: 18.1.1
       react:
         specifier: 19.2.3
         version: 19.2.3
@@ -737,6 +740,9 @@ importers:
       '@fontsource/fira-sans':
         specifier: 5.2.7
         version: 5.2.7
+      '@rijkshuisstijl-community/design-tokens':
+        specifier: 'catalog:'
+        version: 18.1.1
       react:
         specifier: 19.2.3
         version: 19.2.3

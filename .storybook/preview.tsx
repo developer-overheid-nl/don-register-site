@@ -1,7 +1,7 @@
 import type { Preview } from "@storybook/react-vite";
 import { type PropsWithChildren, useEffect } from "react";
 import "@developer-overheid-nl/proprietary/fonts";
-import "@rijkshuisstijl-community/design-tokens/dist/groen/root.css";
+import "@developer-overheid-nl/proprietary/theme";
 import "@utrecht/component-library-css/dist/index.css";
 import "@utrecht/component-library-css/dist/html.css";
 import "@rijkshuisstijl-community/components-css/dist/index.css";

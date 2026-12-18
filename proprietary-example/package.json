@@ -13,12 +13,14 @@
   "exports": {
     ".": "./index.ts",
     "./fonts": "./fonts/index.css",
+    "./theme": "./theme/theme.css",
     "./icons": "./icons/index.ts"
   },
   "files": [
     "index.ts",
     "/logos",
     "/fonts",
+    "/theme",
     "/icons",
     "CHANGELOG.md",
     "LICENSE.md"
@@ -32,6 +34,7 @@
   "license": "See LICENSE.md",
   "dependencies": {
     "@fontsource/fira-sans": "5.2.7",
+    "@rijkshuisstijl-community/design-tokens": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:"
   },
