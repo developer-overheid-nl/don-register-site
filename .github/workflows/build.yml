@@ -72,6 +72,7 @@ jobs:
         uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           install: false
+          browser: chrome
           start: pnpm --filter @developer-overheid-nl/api-register preview:prod --host 127.0.0.1 --port 4321
           wait-on: "http://localhost:4321"
           wait-on-timeout: 120
@@ -88,6 +89,7 @@ jobs:
         uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           install: false
+          browser: chrome
           start: pnpm --filter @developer-overheid-nl/oss-register preview:prod --host 127.0.0.1 --port 4321
           wait-on: "http://localhost:4321"
           wait-on-timeout: 120
