@@ -1,0 +1,5 @@
+/*
+ * Neutral example theme: the unmodified "groen" theme of the Rijkshuisstijl Community design tokens.
+ * Replace this with your own theme (same export name: `@developer-overheid-nl/proprietary/theme`).
+ */
+@import '@rijkshuisstijl-community/design-tokens/dist/groen/root.css';

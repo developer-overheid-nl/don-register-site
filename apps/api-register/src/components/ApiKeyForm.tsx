@@ -98,7 +98,7 @@ const ApiKeyForm = ({ labels }: ApiKeyFormProps) => {
             <Button
               type="submit"
               appearance="primary-action-button"
-              disabled={pending}
+              htmlDisabled={pending}
             >
               {pending
                 ? labels.form.submittingLabel

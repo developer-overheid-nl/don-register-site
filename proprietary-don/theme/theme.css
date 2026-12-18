@@ -1,0 +1,149 @@
+/*
+ * DON theme: "lintblauw" base with green primary actions.
+ *
+ * Why: until design-tokens 18.0 the "groen" theme used lintblauw for core/accent colors (borders,
+ * accordions, links, …) and green for primary (buttons, cards, badges). From 18.1 "groen" points
+ * every component at --basis-color-accent-1-*, which is then green everywhere. This theme starts
+ * from "lintblauw" (accent-1 = blue) and puts the green primary palette and the components that
+ * were green back, so the sites keep their look.
+ *
+ * Re-generate the token list after a design-tokens upgrade: see MAINTENANCE.md ("Major upgrades").
+ */
+@import '@rijkshuisstijl-community/design-tokens/dist/lintblauw/root.css';
+
+:root {
+  /* Green primary palette (as in design-tokens 18.0 "groen") */
+  --rhc-color-primary-100: var(--rhc-color-groen-100);
+  --rhc-color-primary-200: var(--rhc-color-groen-200);
+  --rhc-color-primary-300: var(--rhc-color-groen-300);
+  --rhc-color-primary-400: var(--rhc-color-groen-400);
+  --rhc-color-primary-50: var(--rhc-color-groen-50);
+  --rhc-color-primary-500: var(--rhc-color-groen-500);
+  --rhc-color-primary-active: #275012;
+  --rhc-color-primary-hover: #2c5d12;
+
+  /* Components that were green (primary) and now follow accent-1 (blue) */
+  --nl-button-primary-active-background-color: var(--rhc-color-primary-active);
+  --nl-button-primary-background-color: var(--rhc-color-primary-500);
+  --nl-button-primary-disabled-background-color: var(--rhc-color-primary-100);
+  --nl-button-primary-disabled-color: var(--rhc-color-primary-400);
+  --nl-button-primary-hover-background-color: var(--rhc-color-primary-hover);
+  --nl-button-primary-pressed-active-background-color: var(
+    --rhc-color-primary-50
+  );
+  --nl-button-primary-pressed-active-border-color: var(
+    --rhc-color-primary-active
+  );
+  --nl-button-primary-pressed-active-color: var(--rhc-color-primary-active);
+  --nl-button-primary-pressed-border-color: var(--rhc-color-primary-500);
+  --nl-button-primary-pressed-color: var(--rhc-color-primary-500);
+  --nl-button-primary-pressed-hover-background-color: var(
+    --rhc-color-primary-100
+  );
+  --nl-button-primary-pressed-hover-border-color: var(
+    --rhc-color-primary-hover
+  );
+  --nl-button-primary-pressed-hover-color: var(--rhc-color-primary-hover);
+  --nl-button-secondary-active-background-color: var(--rhc-color-primary-100);
+  --nl-button-secondary-active-border-color: var(--rhc-color-primary-active);
+  --nl-button-secondary-active-color: var(--rhc-color-primary-active);
+  --nl-button-secondary-border-color: var(--rhc-color-primary-500);
+  --nl-button-secondary-color: var(--rhc-color-primary-500);
+  --nl-button-secondary-disabled-border-color: var(--rhc-color-primary-200);
+  --nl-button-secondary-disabled-color: var(--rhc-color-primary-300);
+  --nl-button-secondary-hover-background-color: var(--rhc-color-primary-50);
+  --nl-button-secondary-hover-border-color: var(--rhc-color-primary-hover);
+  --nl-button-secondary-hover-color: var(--rhc-color-primary-hover);
+  --nl-button-secondary-pressed-active-background-color: var(
+    --rhc-color-primary-active
+  );
+  --nl-button-secondary-pressed-active-border-color: var(
+    --rhc-color-primary-active
+  );
+  --nl-button-secondary-pressed-background-color: var(--rhc-color-primary-500);
+  --nl-button-secondary-pressed-hover-background-color: var(
+    --rhc-color-primary-hover
+  );
+  --nl-button-subtle-active-background-color: var(--rhc-color-primary-100);
+  --nl-button-subtle-active-color: var(--rhc-color-primary-active);
+  --nl-button-subtle-color: var(--rhc-color-primary-500);
+  --nl-button-subtle-disabled-color: var(--rhc-color-primary-100);
+  --nl-button-subtle-hover-background-color: var(--rhc-color-primary-50);
+  --nl-button-subtle-hover-color: var(--rhc-color-primary-hover);
+  --nl-button-subtle-pressed-active-background-color: var(
+    --rhc-color-primary-active
+  );
+  --nl-button-subtle-pressed-background-color: var(--rhc-color-primary-500);
+  --nl-button-subtle-pressed-hover-background-color: var(
+    --rhc-color-primary-hover
+  );
+  --utrecht-button-primary-action-active-background-color: var(
+    --rhc-color-primary-active
+  );
+  --utrecht-button-primary-action-background-color: var(
+    --rhc-color-primary-500
+  );
+  --utrecht-button-primary-action-disabled-background-color: var(
+    --rhc-color-primary-100
+  );
+  --utrecht-button-primary-action-disabled-color: var(--rhc-color-primary-400);
+  --utrecht-button-primary-action-focus-background-color: var(
+    --rhc-color-primary-hover
+  );
+  --utrecht-button-primary-action-hover-background-color: var(
+    --rhc-color-primary-hover
+  );
+  --utrecht-button-primary-action-pressed-background-color: var(
+    --rhc-color-primary-active
+  );
+  --utrecht-button-secondary-action-active-background-color: var(
+    --rhc-color-primary-100
+  );
+  --utrecht-button-secondary-action-active-border-color: var(
+    --rhc-color-primary-active
+  );
+  --utrecht-button-secondary-action-active-color: var(
+    --rhc-color-primary-active
+  );
+  --utrecht-button-secondary-action-border-color: var(--rhc-color-primary-500);
+  --utrecht-button-secondary-action-color: var(--rhc-color-primary-500);
+  --utrecht-button-secondary-action-disabled-border-color: var(
+    --rhc-color-primary-200
+  );
+  --utrecht-button-secondary-action-disabled-color: var(
+    --rhc-color-primary-300
+  );
+  --utrecht-button-secondary-action-focus-background-color: var(
+    --rhc-color-primary-50
+  );
+  --utrecht-button-secondary-action-focus-color: var(--rhc-color-primary-hover);
+  --utrecht-button-secondary-action-hover-background-color: var(
+    --rhc-color-primary-50
+  );
+  --utrecht-button-secondary-action-hover-border-color: var(
+    --rhc-color-primary-hover
+  );
+  --utrecht-button-secondary-action-hover-color: var(--rhc-color-primary-hover);
+  --utrecht-button-secondary-action-pressed-background-color: var(
+    --rhc-color-primary-100
+  );
+  --utrecht-button-secondary-action-pressed-border-color: var(
+    --rhc-color-primary-active
+  );
+  --utrecht-button-secondary-action-pressed-color: var(
+    --rhc-color-primary-active
+  );
+  --utrecht-button-subtle-active-background-color: var(--rhc-color-primary-100);
+  --utrecht-button-subtle-active-color: var(--rhc-color-primary-active);
+  --utrecht-button-subtle-color: var(--rhc-color-primary-500);
+  --utrecht-button-subtle-disabled-color: var(--rhc-color-primary-100);
+  --utrecht-button-subtle-focus-background-color: var(--rhc-color-primary-50);
+  --utrecht-button-subtle-focus-color: var(--rhc-color-primary-hover);
+  --utrecht-button-subtle-hover-background-color: var(--rhc-color-primary-50);
+  --utrecht-button-subtle-hover-color: var(--rhc-color-primary-hover);
+  --utrecht-button-subtle-pressed-background-color: var(
+    --rhc-color-primary-100
+  );
+  --utrecht-button-subtle-pressed-color: var(--rhc-color-primary-active);
+  --utrecht-data-badge-background-color: var(--rhc-color-primary-50);
+}

@@ -1,7 +1,10 @@
 import type { IconProps } from "@rijkshuisstijl-community/icon-react/no-side-effects";
 import {
   NavBar,
-  type NavBarItemProps,
+  NavBarEnd,
+  NavBarLink,
+  NavBarStart,
+  NavBarItem as RHCNavBarItem,
 } from "@rijkshuisstijl-community/navigation-bar-react/no-side-effects";
 import type { ReactElement } from "react";
 import Icon from "../iconsSprite/Icon";
@@ -14,6 +17,11 @@ export interface NavBarItem {
   current?: boolean;
   icon?: string | ReactElement<IconProps>;
 }
+
+/** A {@link NavBarItem} with its `icon` key converted to an icon element. */
+export type ProcessedNavBarItem = Omit<NavBarItem, "icon"> & {
+  icon?: ReactElement<IconProps>;
+};
 
 export interface TopNavigationProps {
   items: Array<NavBarItem>;
@@ -39,29 +47,36 @@ const processIcon = (
 
 export const processNavBarItems = (
   items: Array<NavBarItem>,
-): NavBarItemProps[] => {
-  return items.map((item) => {
-    const { current, ...rest } = item;
-
-    return {
-      ...rest,
-      bold: current,
-      icon: processIcon(item.icon),
-    };
-  });
+): ProcessedNavBarItem[] => {
+  return items.map((item) => ({ ...item, icon: processIcon(item.icon) }));
 };
 
-export default function TopNavigation({ items, endItems }: TopNavigationProps) {
-  const processedItems = processNavBarItems(items);
-  const processedEndItems = endItems && processNavBarItems(endItems);
+const renderItems = (items: Array<NavBarItem>) =>
+  processNavBarItems(items).map(({ id, label, href, current, icon }, index) => {
+    // The external link icon follows the label, other icons come before it
+    const isExternal = items[index]?.icon === "_external";
 
+    return (
+      <RHCNavBarItem key={id}>
+        <NavBarLink
+          href={href}
+          current={current}
+          icon={isExternal ? undefined : icon}
+          iconEnd={isExternal ? icon : undefined}
+        >
+          {label}
+        </NavBarLink>
+      </RHCNavBarItem>
+    );
+  });
+
+export default function TopNavigation({ items, endItems }: TopNavigationProps) {
   return (
     <div className={styles.container}>
-      <NavBar
-        items={processedItems}
-        endItems={processedEndItems}
-        className={styles.navbar}
-      />
+      <NavBar className={styles.navbar}>
+        <NavBarStart>{renderItems(items)}</NavBarStart>
+        {endItems && <NavBarEnd>{renderItems(endItems)}</NavBarEnd>}
+      </NavBar>
     </div>
   );
 }
