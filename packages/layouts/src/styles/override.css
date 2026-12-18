@@ -30,6 +30,8 @@
   --rhc-text-font-size-min-xl: 1.5rem;
   --rhc-text-font-size-min-2xl: 2rem;
   --rhc-text-font-size-min-3xl: 2.5rem;
+  /* design-tokens 18.1: --basis-text-font-family-default is the root, --rhc-text-font-family-default derives from it. Set both. */
+  --basis-text-font-family-default: var(--rhc-font-family-primary);
   --rhc-text-font-family-default: var(--rhc-font-family-primary);
 
   --rhc-font-size-heading-level-5: 1.25rem;
