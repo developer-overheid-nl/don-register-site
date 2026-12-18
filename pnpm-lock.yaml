@@ -585,9 +585,6 @@ importers:
       '@rijkshuisstijl-community/data-summary-react':
         specifier: 'catalog:'
         version: 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@rijkshuisstijl-community/design-tokens':
-        specifier: 'catalog:'
-        version: 18.1.1
       '@rijkshuisstijl-community/fieldset-react':
         specifier: 'catalog:'
         version: 1.0.2(@babel/runtime@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -682,9 +679,6 @@ importers:
       '@rijkshuisstijl-community/components-css':
         specifier: 'catalog:'
         version: 19.0.0(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1)
-      '@rijkshuisstijl-community/design-tokens':
-        specifier: 'catalog:'
-        version: 18.1.1
       '@rijkshuisstijl-community/footer-css':
         specifier: 'catalog:'
         version: 1.0.1

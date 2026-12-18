@@ -14,3 +14,4 @@ Rijkshuisstijl Community en Utrecht bijgewerkt (`components-react` 18, `componen
 - De tokens `--rhc-nav-bar-*` heten nu `--rhc-navigation-bar-*` (`-link-padding-*` is `-item-padding-*`). `Container`, `Footer` en `override.css` gebruiken de nieuwe namen; eigen CSS die de oude namen overschrijft moet worden hernoemd. `override.css` zet ook `--basis-text-font-family-default` (het lettertype van de site) en de regelhoogte van de Utrecht-knoppen terug.
 - Iconen in knoppen uitgelijnd: de filterknoppen gebruiken `iconEnd` in plaats van een `slot="icon"`-kind, de sorteerknop in tabelkoppen (RHC `TableHeaderCell`) is een flex-rij en de Utrecht-knoppen (`ButtonAction`) houden hun regelhoogte van 1,875rem.
 - De voettekst houdt de dunne bovenrand (1px) van de vorige versie.
+- De directe dependency op `@rijkshuisstijl-community/design-tokens` is uit `components` en `layouts` gehaald; de tokens komen nu via `@developer-overheid-nl/proprietary/theme`.
