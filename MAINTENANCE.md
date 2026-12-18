@@ -87,7 +87,7 @@ Do each one on its own branch, never inside the monthly update.
 
 - **Astro:** bump `astro` and all `@astrojs/*` in `catalog:` together. Read the upgrade guide; check `astro.config.mjs` in all three apps and the root.
 - **RHC** (`@rijkshuisstijl-community/*`, `@utrecht/*`): bump the catalog entries, then check Chromatic for visual changes. A visual breaking change means a major changeset for `packages/components` / `packages/layouts`.
-  - After a `design-tokens` bump, check `proprietary-don/theme/theme.css`: it starts from the `lintblauw` theme and pins the green primary palette and the (button) tokens that were green. Compare the resolved values of the old and new `groen`/`lintblauw` `root.css` (resolve the `var()` chains) with the theme applied; tokens that moved need a new pin or can be dropped.
+  - After a `design-tokens` bump, check `proprietary-don/theme/theme.css`: it starts from the `lintblauw` theme and pins the green primary palette and the (button) tokens that were green. Compare the resolved values of the old and new `groen`/`lintblauw` `root.css` (resolve the `var()` chains) with the theme applied; tokens that moved need a new pin or can be dropped. Component-level compatibility pins (font family, navigation bar colour/height, button line-height, footer border) live in `packages/layouts/src/styles/override.css`; check those too, and check Chromatic for TopNavigation, Footer, Table and Button.
 - **Storybook:** bump all `storybook` / `@storybook/*` versions in the root `package.json` together; run `pnpm test:storybook`.
 - **Biome:** bump `@biomejs/biome`, run `pnpm biome:migrate`, then `pnpm biome:check`.
 - **React:** keep `catalog:` and `catalogs.react19` consistent with `overrides.react` / `overrides.react-dom`.
