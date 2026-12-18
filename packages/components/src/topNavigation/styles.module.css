@@ -1,5 +1,8 @@
 .container {
   margin-block-end: 1rem;
+  /* NavigationBar 2.0 draws no bottom line of its own; keep the one the old nav bar had */
+  border-block-end: var(--rhc-border-width-sm) solid
+    var(--rhc-navigation-bar-border-color);
 }
 
 .navbar {
