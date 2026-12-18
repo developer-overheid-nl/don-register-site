@@ -300,6 +300,12 @@ html {
 
   --rhc-size-icon-md: 24px;
 
+  /* design-tokens 18.1 changed the Utrecht button line-height from 1.875rem to 150%, which made
+     ButtonLink (ButtonAction) shorter than before. */
+  --utrecht-button-primary-action-line-height: 1.875rem;
+  --utrecht-button-secondary-action-line-height: 1.875rem;
+  --utrecht-button-subtle-line-height: 1.875rem;
+
   --rhc-nav-bar-max-inline-size: 1280px;
   --rhc-sub-nav-bar-content-max-inline-size: 1280px;
   --utrecht-textbox-read-only-border-color: var(--rhc-color-transparent);
@@ -370,4 +376,20 @@ html {
   --utrecht-page-footer-padding-block-start: var(--rhc-space-5xl);
   --utrecht-page-footer-padding-inline-end: 80px;
   --utrecht-page-footer-padding-inline-start: 80px;
+}
+
+/*
+ * The sort button in a table header (RHC TableHeaderCell) is an nl-button whose children are plain
+ * text plus an icon span, so nl-button falls back to display: inline-block and the 24px icon sits on
+ * the text baseline. Lay it out as a flex row and drop the button padding so the label lines up
+ * with the cell text again.
+ */
+.nl-button.utrecht-table__header-cell-button {
+  display: inline-flex;
+  column-gap: var(--nl-button-column-gap);
+  align-items: center;
+  justify-content: var(--_utrecht-table-cell-text-align, start);
+  min-block-size: 0;
+  padding-block: 0;
+  padding-inline: 0;
 }

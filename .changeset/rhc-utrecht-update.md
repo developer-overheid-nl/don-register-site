@@ -11,3 +11,5 @@ Rijkshuisstijl Community en Utrecht bijgewerkt (`components-react` 18, `componen
 
 - `Button` gebruikt nu `nl-button` met `--nl-button-*` tokens. `disabled` zet `aria-disabled` en blokkeert klikken niet meer; gebruik `htmlDisabled` voor het echte `disabled`-attribuut. De verzendknoppen van de filters en het sleutelformulier gebruiken `htmlDisabled` tijdens het verzenden.
 - `TopNavigation` is opnieuw opgebouwd op de nieuwe, samenstelbare `NavBar` met een menuknop op smalle schermen. `processNavBarItems` geeft nu `ProcessedNavBarItem[]` terug (met `current` in plaats van `bold`).
+
+- Iconen in knoppen uitgelijnd: de filterknoppen gebruiken `iconEnd` in plaats van een `slot="icon"`-kind, de sorteerknop in tabelkoppen (RHC `TableHeaderCell`) is een flex-rij en de Utrecht-knoppen (`ButtonAction`) houden hun regelhoogte van 1,875rem.

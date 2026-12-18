@@ -159,10 +159,12 @@ const FacetFiltersForm = ({
           className={clsx(styles.filterButton, touched && styles.touched)}
           htmlDisabled={pending}
           title="Enter ↵"
+          iconEnd={
+            <Icon name="trechter" width="1.5rem" height="1.5rem" aria-hidden />
+          }
           onClick={handleSubmit}
         >
           {labels.filterButtonLabel}
-          <Icon name="trechter" slot="icon" width="1.5rem" height="1.5rem" />
         </Button>
       </form>
     </div>
