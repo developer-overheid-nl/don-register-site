@@ -300,6 +300,15 @@ html {
 
   --rhc-size-icon-md: 24px;
 
+  /* design-tokens 18.1 turned the "groen" theme's core colors green (via accent-1).
+     Textboxes, accordions, blockquotes, logo, … read core, so keep them lintblauw. */
+  --rhc-color-core-50: var(--rhc-color-lintblauw-50);
+  --rhc-color-core-100: var(--rhc-color-lintblauw-100);
+  --rhc-color-core-300: var(--rhc-color-lintblauw-300);
+  --rhc-color-core-500: var(--rhc-color-lintblauw-500);
+  --rhc-color-core-hover: var(--rhc-color-lintblauw-600);
+  --rhc-color-core-active: var(--rhc-color-lintblauw-700);
+
   --rhc-nav-bar-max-inline-size: 1280px;
   --rhc-sub-nav-bar-content-max-inline-size: 1280px;
   --utrecht-textbox-read-only-border-color: var(--rhc-color-transparent);

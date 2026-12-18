@@ -11,9 +11,8 @@
   --rhc-page-footer-outlined-border-color: var(
     --rhc-navigation-bar-border-color
   );
-  --rhc-page-footer-border-block-start-width: var(
-    --rhc-navigation-bar-border-block-end-width
-  );
+  /* The old nav bar border was 1px (--rhc-border-width-sm); the new navigation-bar token is 4px. */
+  --rhc-page-footer-border-block-start-width: var(--rhc-border-width-sm);
   /* components-css 18 also ships the new footer design, whose `.rhc-page-footer` rule
      reads these tokens; point them at the outlined variant of the old footer. */
   --rhc-page-footer-color: var(--rhc-page-footer-outlined-color);
