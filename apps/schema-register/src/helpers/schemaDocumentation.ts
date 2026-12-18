@@ -1,10 +1,5 @@
 type JsonSchemaValue =
-  | string
-  | number
-  | boolean
-  | null
-  | JsonSchemaObject
-  | JsonSchemaValue[];
+  string | number | boolean | null | JsonSchemaObject | JsonSchemaValue[];
 
 type JsonSchemaObject = {
   [key: string]: JsonSchemaValue | undefined;

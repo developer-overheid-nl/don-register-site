@@ -97,8 +97,9 @@ export const WithActiveSortAndFilters: Story = {
     await expect(canvas.getByRole("heading", { name: "Sorteren" })).toHaveClass(
       "sr-only",
     );
-    await expect(getComputedStyle(form as HTMLFormElement).justifyContent).toBe(
-      "flex-end",
+    // Newer Chromium versions serialize the computed `flex-end` as `flow-end`
+    await expect(["flex-end", "flow-end"]).toContain(
+      getComputedStyle(form as HTMLFormElement).justifyContent,
     );
     await expect(
       Number.parseFloat(getComputedStyle(sortSelect).paddingInlineEnd),
