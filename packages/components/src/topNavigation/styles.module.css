@@ -6,6 +6,9 @@
 }
 
 .navbar {
+  /* The old nav bar was about 58px high; NavigationBar 2.0 defaults to 3rem. */
+  --rhc-navigation-bar-block-size: 3.625rem;
+
   :global(.rhc-nav-bar__link) {
     align-items: center;
   }

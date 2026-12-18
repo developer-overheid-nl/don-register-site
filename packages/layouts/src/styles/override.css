@@ -124,6 +124,8 @@
   --utrecht-blockquote-margin-block-start: 1rem;
 
   --rhc-navigation-bar-color: #0f172a;
+  --rhc-navigation-bar-link-color: var(--rhc-navigation-bar-color);
+  --rhc-navigation-bar-link-focus-color: var(--rhc-navigation-bar-color);
   --rhc-navigation-bar-border-color: #01689b;
 
   --rhc-checkbox-group-row-gap: 0.25rem;
