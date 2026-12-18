@@ -93,7 +93,7 @@
     "@vitest/browser-playwright": "catalog:",
     "@vitest/coverage-v8": "catalog:",
     "chromatic": "19.0.1",
-    "cypress": "15.18.1",
+    "cypress": "16.6.0",
     "lefthook": "2.3.3",
     "openapi-typescript": "catalog:",
     "playwright": "1.66.0",
