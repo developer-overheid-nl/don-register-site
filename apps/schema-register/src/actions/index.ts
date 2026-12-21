@@ -7,13 +7,13 @@ import {
 } from "astro:env/server";
 import type { FilterData } from "@developer-overheid-nl/don-register-components";
 import i18n from "@developer-overheid-nl/don-register-components/i18n";
+import { createClient } from "@developer-overheid-nl/don-register-layouts/client";
 import {
   getErrorMessage,
   parseHeaders,
   searchParamsToObject,
 } from "@developer-overheid-nl/don-register-layouts/helpers";
 import { z } from "astro/zod";
-import createClient from "openapi-fetch";
 import { ApiPaths, type components, type paths } from "../types/api-schema";
 
 const SCHEMAS_RESOURCE = ApiPaths.listSchemas;

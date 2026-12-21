@@ -9,6 +9,8 @@ catalog:
   "@astrojs/node": 11.1.15
   "@astrojs/react": 7.1.9
   "@csstools/postcss-global-data": 4.0.0
+  # Pinned exactly: 0.x, breaking changes between minors. Needs TypeScript <= 6 (not 7).
+  "@hey-api/openapi-ts": 0.99.0
   "@piwikpro/react-piwik-pro": 3.0.0
   # RHC umbrella packages: components-css holds styles that have no separate package
   # (form-field, form-field-select, table, …); components-react holds FormField* and Table*.
@@ -52,8 +54,6 @@ catalog:
   clsx: 2.1.1
   dotenv-cli: 11.1.0
   i18next: 26.5.12
-  openapi-fetch: 0.17.0
-  openapi-typescript: 7.13.0
   postcss-custom-media: 12.0.1
   react: 19.3.1
   react-dom: 19.3.1

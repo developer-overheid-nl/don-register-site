@@ -100,9 +100,9 @@ In de codebase wordt er dus altijd verwezen naar `@developer-overheid-nl/proprie
 
 Typescript declarations.
 
-### redocly.yaml
+### scripts/generate-oas-types.mjs
 
-Het bestand `redocly.yaml` bevat de OpenAPI-specificaties (productie en test) van de API's achter de apps. Met `pnpm generate:oas:types` worden daar TypeScript-types van gemaakt voor [openapi-fetch](https://openapi-ts.dev/openapi-fetch/).
+Het script `scripts/generate-oas-types.mjs` bevat de URL's van de OpenAPI-specificaties (productie en test) van de API's achter de apps. Met `pnpm generate:oas:types` worden daar TypeScript-types van gemaakt met [Hey API](https://heyapi.dev/openapi/typescript/get-started) (`@hey-api/openapi-ts`). De apps gebruiken die types met de kleine, getypeerde fetch-client uit `@developer-overheid-nl/don-register-layouts/client`.
 Hoe je wisselt tussen de productie- en test-API staat in [MAINTENANCE.md](MAINTENANCE.md#3-generated-files-never-edit-by-hand).
 
 ## Structuur
@@ -122,8 +122,7 @@ graph LR
     Astro ----> A & L
     React ---> C & A
     i18n(i18next) -.-> I
-    oasts(openapi-ts) -..-> don-register-site
-    oasfetch(openapi-fetch) -....-> A
+    oasts(hey-api/openapi-ts) -..-> don-register-site
 ```
 
 ## (Dev)Dependencies

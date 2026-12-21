@@ -9,6 +9,7 @@ import {
 } from "astro:env/server";
 import type { FilterData } from "@developer-overheid-nl/don-register-components";
 import i18n from "@developer-overheid-nl/don-register-components/i18n";
+import { createClient } from "@developer-overheid-nl/don-register-layouts/client";
 import {
   getErrorMessage,
   parseHeaders,
@@ -17,7 +18,6 @@ import {
 import { verifySolution } from "altcha-lib";
 import { deriveKey } from "altcha-lib/algorithms/pbkdf2";
 import { z } from "astro/zod";
-import createClient from "openapi-fetch";
 import {
   ApiPaths,
   type paths as apiPaths,
