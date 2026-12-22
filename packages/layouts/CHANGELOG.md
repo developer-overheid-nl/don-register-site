@@ -1,5 +1,30 @@
 # @developer-overheid-nl/don-register-layouts
 
+## 2.4.0
+
+### Minor Changes
+
+- 8a89411: Add a `@developer-overheid-nl/don-register-layouts/helpers` subpath export with the pure TypeScript helpers (`getPagination`, `parseHeaders`, `getRouting`, `getSearchParams`, `parseLinkHeader`). Unlike the package root, it doesn't import Astro components, so it can be used in client-side React islands.
+- e6443ae: De `Base` layout laadt een klein extern script (geen inline script, dus bruikbaar met een strikte Content-Security-Policy) dat de klasse `js` aan `<html>` toevoegt. Nieuwe helper `normalizeSortParam` in de `helpers` subpath export zet `sort=veld:volgorde` van een sorteerformulier zonder JavaScript om naar `sortBy` en `sortOrder`.
+- c2a7bf3: De `helpers` subpath export heeft nieuwe, client-veilige helpers voor het overzicht: `pushLocation`, `pushFilters` en `getLocationUrl` (query-parameters van de browserlocatie wijzigen zonder paginaverversing), `getFilterQuery`, `selectedFiltersToEntries`, `applyExplicitFalseFilters`, `withSortFields` en `getErrorMessage`.
+
+### Patch Changes
+
+- fe88df9: Een lege zoekterm (`q=`) telt als geen zoekterm: `FilterBadges` toont geen lege badge meer en `getFilterQuery` neemt geen lege `q` over.
+- fe88df9: Een filteroptie of geselecteerd filter zonder resultaten wordt doorgestreept: het label van `AmountLabel` (filteropties en switches, het aantal "(0)" blijft zichtbaar) en de badge in `FilterBadges`. De `ToggleFilter` geeft een onbekend aantal niet meer door als 0. Een badge heeft voor schermlezers de tekst "(geen resultaten)". `getSelectedFiltersMap` geeft met labels het aantal (`count`) van de geselecteerde waarde mee als derde element van `[waarde, label, count]` (type `SelectedValue`).
+- 582195a: De terugknop (en vooruitknop) laadt de pagina opnieuw voor de locatie waar je terugkeert. Voorheen veranderde alleen de URL en bleven de filters, facetten en resultaten staan op de laatste keuze, omdat `pushLocation` de locatie zonder paginaverversing aanpast. De luisteraar wordt bij het laden van de pagina geregistreerd, zodat ook twee keer terug goed gaat: na de eerste verversing beschouwt de browser de eerder toegevoegde geschiedenisitems nog als dezelfde pagina.
+- Updated dependencies [8a89411]
+- Updated dependencies [fe88df9]
+- Updated dependencies [fe88df9]
+- Updated dependencies [e6443ae]
+- Updated dependencies [e6443ae]
+- Updated dependencies [c2a7bf3]
+- Updated dependencies [8a89411]
+- Updated dependencies [8a89411]
+- Updated dependencies [0a1f426]
+  - @developer-overheid-nl/don-register-components@1.9.0
+  - @developer-overheid-nl/don-register-locales@1.4.1
+
 ## 2.3.1
 
 ### Patch Changes
