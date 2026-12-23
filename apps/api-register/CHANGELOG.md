@@ -1,5 +1,17 @@
 # @developer-overheid-nl/api-register
 
+## 2.2.2
+
+### Patch Changes
+
+- 8a80ec0: altcha bijgewerkt naar 3.9.0: betere toegankelijkheid van de codevraag (contrast, focus in de modal, schermlezer-meldingen). De ondersteunde browsers zijn nu Chrome/Edge 107+, Firefox 104+ en Safari 15.4+.
+- c5cc2e4: Astro bijgewerkt naar 7.5.2, met `@astrojs/node` 11.2.1 (beveiligingsfix voor percent-gecodeerde padsegmenten), `@astrojs/mdx` 8.2.0, `@astrojs/react` 7.1.10 en `@astrojs/markdown-satteri` 0.5.0.
+- Updated dependencies [eff8df6]
+- Updated dependencies [b69356b]
+- Updated dependencies [6f98dc0]
+  - @developer-overheid-nl/don-register-components@2.0.0
+  - @developer-overheid-nl/don-register-layouts@3.0.0
+
 ## 2.2.1
 
 ### Patch Changes
