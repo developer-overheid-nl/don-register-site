@@ -47,10 +47,24 @@ export const Subtle: Story = {
   },
 };
 
+/**
+ * `disabled` zet `aria-disabled="true"`: de button blijft focusbaar, maar een
+ * klik blokkeert niet. Gebruik `htmlDisabled` voor het echte
+ * `disabled`-attribuut, bijvoorbeeld om dubbel verzenden te voorkomen.
+ */
 export const Disabled: Story = {
   args: {
     appearance: "primary-action-button",
-    children: "Bezig met laden",
+    children: "Niet beschikbaar",
     disabled: true,
+  },
+};
+
+export const HtmlDisabled: Story = {
+  name: "Disabled (HTML-attribuut)",
+  args: {
+    appearance: "primary-action-button",
+    children: "Bezig met laden",
+    htmlDisabled: true,
   },
 };

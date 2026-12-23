@@ -19,7 +19,7 @@ They share three publishable packages:
 - `packages/layouts` — Astro layouts and SSR helper functions (`@developer-overheid-nl/don-register-layouts`), under `src/don/` (room for other orgs' layouts later)
 - `packages/locales` — i18next translation strings, currently only `nl/translation.json`
 
-`proprietary-don` / `proprietary-example` hold copyrighted/example assets (logos, fonts, icons). Apps depend on the generic `@developer-overheid-nl/proprietary` name, which is aliased in each app's `package.json` to one of these two workspace packages — the codebase always imports `@developer-overheid-nl/proprietary`, never the concrete package directly. All apps + packages also get consumed as a starting point by the external [register-site-template](https://github.com/developer-overheid-nl/register-site-template) repo, so avoid baking app-specific assumptions into `packages/*`.
+`proprietary-don` / `proprietary-example` hold copyrighted/example assets (logos, fonts, icons) and the design-token theme (`theme/theme.css`, exported as `@developer-overheid-nl/proprietary/theme`; DON uses `lintblauw` with the green primary palette pinned back, the example uses the stock `groen` theme). Apps depend on the generic `@developer-overheid-nl/proprietary` name, which is aliased in each app's `package.json` to one of these two workspace packages — the codebase always imports `@developer-overheid-nl/proprietary`, never the concrete package directly. All apps + packages also get consumed as a starting point by the external [register-site-template](https://github.com/developer-overheid-nl/register-site-template) repo, so avoid baking app-specific assumptions into `packages/*`.
 
 ## Commands
 

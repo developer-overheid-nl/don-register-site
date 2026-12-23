@@ -83,11 +83,13 @@ const FacetFiltersForm = (props: FacetFiltersFormProps) => {
           appearance="primary-action-button"
           type="submit"
           className={clsx(styles.filterButton, touched && styles.touched)}
-          disabled={pending}
+          htmlDisabled={pending}
           title="Enter ↵"
+          iconEnd={
+            <Icon name="trechter" width="1.5rem" height="1.5rem" aria-hidden />
+          }
         >
           {labels?.filterButtonLabel}
-          <Icon name="trechter" slot="icon" width="1.5rem" height="1.5rem" />
         </Button>
       </form>
     </div>

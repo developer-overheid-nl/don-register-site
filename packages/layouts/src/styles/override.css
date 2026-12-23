@@ -30,6 +30,8 @@
   --rhc-text-font-size-min-xl: 1.5rem;
   --rhc-text-font-size-min-2xl: 2rem;
   --rhc-text-font-size-min-3xl: 2.5rem;
+  /* design-tokens 18.1: --basis-text-font-family-default is the root, --rhc-text-font-family-default derives from it. Set both. */
+  --basis-text-font-family-default: var(--rhc-font-family-primary);
   --rhc-text-font-family-default: var(--rhc-font-family-primary);
 
   --rhc-font-size-heading-level-5: 1.25rem;
@@ -121,9 +123,10 @@
   --utrecht-blockquote-margin-block-end: 0.5rem;
   --utrecht-blockquote-margin-block-start: 1rem;
 
-  --rhc-nav-bar-color: #0f172a;
-  --rhc-nav-bar-border-color: #01689b;
-  --rhc-nav-bar-link-font-size: var(--utrecht-document-font-size, inherit);
+  --rhc-navigation-bar-color: #0f172a;
+  --rhc-navigation-bar-link-color: var(--rhc-navigation-bar-color);
+  --rhc-navigation-bar-link-focus-color: var(--rhc-navigation-bar-color);
+  --rhc-navigation-bar-border-color: #01689b;
 
   --rhc-checkbox-group-row-gap: 0.25rem;
   --rhc-checkbox-group-padding-block-start: 0;
@@ -170,12 +173,12 @@
   --utrecht-pagination-page-link-hover-border-color: var(
     --utrecht-button-secondary-action-border-color
   );
-  --utrecht-pagination-page-link-hover-color: var(--rhc-nav-bar-color);
+  --utrecht-pagination-page-link-hover-color: var(--rhc-navigation-bar-color);
   /* --utrecht-pagination-relative-link-background-color: <color>; */
   --utrecht-pagination-relative-link-border-color: transparent;
   --utrecht-pagination-relative-link-border-radius: 4px;
   --utrecht-pagination-relative-link-border-width: 1px;
-  --utrecht-pagination-relative-link-color: var(--rhc-nav-bar-color);
+  --utrecht-pagination-relative-link-color: var(--rhc-navigation-bar-color);
   /* --utrecht-pagination-relative-link-font-weight: <number>; */
   --utrecht-pagination-relative-link-padding-inline-end: 1rem;
   --utrecht-pagination-relative-link-padding-inline-start: 1rem;
@@ -299,6 +302,12 @@ html {
 
   --rhc-size-icon-md: 24px;
 
+  /* design-tokens 18.1 changed the Utrecht button line-height from 1.875rem to 150%, which made
+     ButtonLink (ButtonAction) shorter than before. */
+  --utrecht-button-primary-action-line-height: 1.875rem;
+  --utrecht-button-secondary-action-line-height: 1.875rem;
+  --utrecht-button-subtle-line-height: 1.875rem;
+
   --rhc-nav-bar-max-inline-size: 1280px;
   --rhc-sub-nav-bar-content-max-inline-size: 1280px;
   --utrecht-textbox-read-only-border-color: var(--rhc-color-transparent);
@@ -369,4 +378,20 @@ html {
   --utrecht-page-footer-padding-block-start: var(--rhc-space-5xl);
   --utrecht-page-footer-padding-inline-end: 80px;
   --utrecht-page-footer-padding-inline-start: 80px;
+}
+
+/*
+ * The sort button in a table header (RHC TableHeaderCell) is an nl-button whose children are plain
+ * text plus an icon span, so nl-button falls back to display: inline-block and the 24px icon sits on
+ * the text baseline. Lay it out as a flex row and drop the button padding so the label lines up
+ * with the cell text again.
+ */
+.nl-button.utrecht-table__header-cell-button {
+  display: inline-flex;
+  column-gap: var(--nl-button-column-gap);
+  align-items: center;
+  justify-content: var(--_utrecht-table-cell-text-align, start);
+  min-block-size: 0;
+  padding-block: 0;
+  padding-inline: 0;
 }

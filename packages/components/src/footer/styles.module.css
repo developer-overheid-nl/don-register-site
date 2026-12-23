@@ -2,16 +2,17 @@
   --utrecht-page-footer-padding-block-end: 2rem;
   --utrecht-page-footer-padding-block-start: 1rem;
   --utrecht-page-footer-padding-inline-end: var(
-    --rhc-nav-bar-link-padding-inline-end
+    --rhc-navigation-bar-item-padding-inline-end
   );
   --utrecht-page-footer-padding-inline-start: var(
-    --rhc-nav-bar-link-padding-inline-start
+    --rhc-navigation-bar-item-padding-inline-start
   );
   --rhc-page-footer-outlined-color: #154273;
-  --rhc-page-footer-outlined-border-color: var(--rhc-nav-bar-border-color);
-  --rhc-page-footer-border-block-start-width: var(
-    --rhc-nav-bar-border-block-end-width
+  --rhc-page-footer-outlined-border-color: var(
+    --rhc-navigation-bar-border-color
   );
+  /* The old nav bar border was 1px (--rhc-border-width-sm); the new navigation-bar token is 4px. */
+  --rhc-page-footer-border-block-start-width: var(--rhc-border-width-sm);
   /* components-css 18 also ships the new footer design, whose `.rhc-page-footer` rule
      reads these tokens; point them at the outlined variant of the old footer. */
   --rhc-page-footer-color: var(--rhc-page-footer-outlined-color);
@@ -109,6 +110,6 @@
   margin-block-start: 2rem;
 
   &:before {
-    background-color: var(--rhc-nav-bar-border-color);
+    background-color: var(--rhc-navigation-bar-border-color);
   }
 }

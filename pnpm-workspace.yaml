@@ -12,15 +12,15 @@ catalog:
   "@piwikpro/react-piwik-pro": 3.0.0
   # RHC umbrella packages: components-css holds styles that have no separate package
   # (form-field, form-field-select, table, …); components-react holds FormField* and Table*.
-  "@rijkshuisstijl-community/components-css": 18.0.2
-  "@rijkshuisstijl-community/components-react": 17.0.1
-  "@rijkshuisstijl-community/design-tokens": 18.0.1
+  "@rijkshuisstijl-community/components-css": 19.0.0
+  "@rijkshuisstijl-community/components-react": 18.0.0
+  "@rijkshuisstijl-community/design-tokens": 18.1.1
   # RHC per-component packages: keep versions in sync with what components-react pins,
   # so pnpm installs a single copy of each.
   "@rijkshuisstijl-community/accordion-react": 3.1.3
   "@rijkshuisstijl-community/alert-react": 3.1.4
   "@rijkshuisstijl-community/article-react": 2.1.3
-  "@rijkshuisstijl-community/button-react": 1.1.4
+  "@rijkshuisstijl-community/button-react": 2.0.0
   "@rijkshuisstijl-community/card-as-link-react": 1.1.3
   "@rijkshuisstijl-community/data-badge-button-react": 1.0.3
   "@rijkshuisstijl-community/data-summary-item-react": 1.0.3
@@ -35,14 +35,14 @@ catalog:
   "@rijkshuisstijl-community/link-button-react": 1.0.3
   "@rijkshuisstijl-community/link-list-react": 1.1.1
   "@rijkshuisstijl-community/link-react": 1.1.3
-  "@rijkshuisstijl-community/navigation-bar-react": 1.0.4
+  "@rijkshuisstijl-community/navigation-bar-react": 2.0.0
   "@rijkshuisstijl-community/paragraph-react": 2.1.3
   "@rijkshuisstijl-community/radio-react": 1.0.3
   "@rijkshuisstijl-community/text-input-react": 1.0.3
   "@types/react": 19.3.4
   "@types/react-dom": 19.3.0
-  "@utrecht/component-library-css": 9.0.12
-  "@utrecht/component-library-react": 15.0.2
+  "@utrecht/component-library-css": 9.0.17
+  "@utrecht/component-library-react": 15.0.4
   "@utrecht/data-badge-react": 1.0.9
   "@vitest/browser-playwright": 5.1.2
   "@vitest/coverage-v8": 5.1.2
@@ -89,7 +89,7 @@ overrides:
   # whose /no-side-effects entry imports separator-react's CSS, crashing Astro SSR ("Unknown file extension .css").
   "@rijkshuisstijl-community/components-react>@rijkshuisstijl-community/footer-react": 1.0.3
   "@ungap/structured-clone": 1.3.1 # Fixes a security vulnerability in versions <1.3.1
-  "@utrecht/button-group-css": 2.0.1
+  "@utrecht/button-group-css": 3.0.1
   "@vitest/browser@>=4.0.0 <4.1.10": ">=4.1.10"
   "@vitest/mocker@>=2.1.0 <4.1.11": ">=4.1.11"
   "@vitest/mocker@>=2.1.0-beta.7 <4.1.12": ">=4.1.12"
