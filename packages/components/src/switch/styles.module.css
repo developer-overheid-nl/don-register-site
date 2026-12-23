@@ -7,8 +7,8 @@
 
   &.explicit {
     :global(
-        &.utrecht-form-toggle--html-checkbox .utrecht-form-toggle__track
-      ):not([for^='negate']) {
+      &.utrecht-form-toggle--html-checkbox .utrecht-form-toggle__track
+    ):not([for^='negate']) {
       position: absolute;
       z-index: 2;
       display: flex;
@@ -31,8 +31,8 @@
 
     /* The "off" track is only on top while "on" is checked, so with nothing checked the first click selects "on" */
     :global(
-        &.utrecht-form-toggle--html-checkbox .utrecht-form-toggle__track
-      )[for^='negate'] {
+      &.utrecht-form-toggle--html-checkbox .utrecht-form-toggle__track
+    )[for^='negate'] {
       position: absolute;
       z-index: 1;
       display: flex;

@@ -69,9 +69,10 @@ jobs:
         run: pnpm build
 
       - name: Run API Cypress tests
-        uses: cypress-io/github-action@4ce68f262a3888d22cf3175d62010a145ba737ee # v7.4.8
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           install: false
+          browser: chrome
           start: pnpm --filter @developer-overheid-nl/api-register preview:prod --host 127.0.0.1 --port 4321
           wait-on: "http://localhost:4321"
           wait-on-timeout: 120
@@ -85,9 +86,10 @@ jobs:
         run: lsof -ti tcp:4321 | xargs -r kill
 
       - name: Run OSS Cypress tests
-        uses: cypress-io/github-action@4ce68f262a3888d22cf3175d62010a145ba737ee # v7.4.8
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           install: false
+          browser: chrome
           start: pnpm --filter @developer-overheid-nl/oss-register preview:prod --host 127.0.0.1 --port 4321
           wait-on: "http://localhost:4321"
           wait-on-timeout: 120
