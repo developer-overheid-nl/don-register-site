@@ -50,7 +50,7 @@ pnpm storybook:dev            # storybook dev server on :6006
 pnpm storybook:build          # build Storybook to ./storybook-static
 pnpm chromatic                # visual tests of Storybook (needs CHROMATIC_PROJECT_TOKEN)
 
-pnpm generate:oas:types      # regenerate OpenAPI-derived TS types from redocly.yaml (openapi-typescript)
+pnpm generate:oas:types      # regenerate OpenAPI-derived TS types from the OAS URLs in scripts/generate-oas-types.mjs (Hey API); optional app names as arguments
 
 pnpm changeset               # add a changeset (see MAINTENANCE.md §5)
 pnpm changesets:status       # show pending changesets
@@ -63,11 +63,11 @@ A pre-commit hook (lefthook) runs `biome check` on staged files automatically.
 
 ### Data flow: Astro SSR + generated OpenAPI types
 
-Each app is `output: "server"` (Node adapter, standalone). Pages fetch data server-side in the Astro frontmatter using [openapi-fetch](https://openapi-ts.dev/openapi-fetch/), typed against generated schemas:
+Each app is `output: "server"` (Node adapter, standalone). Pages fetch data server-side in the Astro frontmatter using a small typed fetch client (`createClient` from `@developer-overheid-nl/don-register-layouts/client`, same call shape as the former `openapi-fetch`), typed against generated schemas:
 
-- `redocly.yaml` at the repo root defines every backend API (prod + test variant) and where `pnpm generate:oas:types` writes the generated types (`src/types/api-schema.prod.ts`, `.test.ts`, plus `tools-schema.*.ts` for api-register).
-- Each app's `src/types/api-schema.ts` is a thin switcher: it re-exports either `./api-schema.prod` (default, must be what's committed) or `./api-schema.test`. See "Hard rules" below and MAINTENANCE.md §3.
-- `createClient<paths>({ baseUrl })` from `openapi-fetch` gives fully-typed `GET`/`POST` calls; route paths are referenced via generated `*Paths` enums (e.g. `ApiPaths.listApis`) rather than string literals.
+- `scripts/generate-oas-types.mjs` lists every backend API (prod + test URL). `pnpm generate:oas:types` runs [Hey API](https://heyapi.dev/openapi/typescript/get-started) (`@hey-api/openapi-ts`, needs TypeScript <= 6) and writes `src/types/generated/<api|tools>/<prod|test>/` per app: Hey API's `types.gen.ts` plus `paths.gen.ts` (`paths`, `operations`, `components`, `ApiPaths`).
+- Each app's `src/types/api-schema.ts` is a thin switcher: it re-exports either `./generated/api/prod/paths.gen` (default, must be what's committed) or `./generated/api/test/paths.gen`. See "Hard rules" below and MAINTENANCE.md §3.
+- `createClient<paths>({ baseUrl })` gives fully-typed `GET`/`POST` calls; route paths are referenced via generated `*Paths` enums (e.g. `ApiPaths.listApis`) rather than string literals.
 - Server-only secrets/config (API URLs, keys, Piwik Pro IDs, Altcha HMAC key) are declared in each app's `astro.config.mjs` under `env.schema` (Astro's typed env) and consumed via `astro:env/server`.
 - Mutations / form submissions go through Astro Actions (`astro:actions`, `defineAction`) in `src/actions/index.ts`, not API routes.
 
@@ -117,8 +117,8 @@ After you push, check the latest Chromatic build for this branch.
 
 Details for each rule are in [MAINTENANCE.md](MAINTENANCE.md).
 
-1. On `main`, every schema switcher (`api-schema.ts`, `tools-schema.ts`) exports from `.prod`. Point it at `.test` only on a branch while developing or deploying to test (§3, §6).
+1. On `main`, every schema switcher (`api-schema.ts`, `tools-schema.ts`) exports from `generated/*/prod`. Point it at `generated/*/test` only on a branch while developing or deploying to test (§3, §6).
 2. Add a changeset (`pnpm changeset`) for every change in `packages/*` or `proprietary-*` (§5). Exception: updating a devDependency that is only used in `package.json` scripts (for example `rimraf`).
-3. Never hand-edit generated files: `*-schema.prod.ts`, `*-schema.test.ts`, `*/CHANGELOG.md` (§3).
+3. Never hand-edit generated files: `apps/*/src/types/generated/`, `*/CHANGELOG.md` (§3).
 4. Keep `packages/*` free of app-specific assumptions; the external register-site-template consumes them (§2).
 5. When a change makes a doc wrong, fix the owning doc in the same change (§7).

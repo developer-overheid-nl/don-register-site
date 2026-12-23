@@ -25,7 +25,6 @@
     "@rijkshuisstijl-community/accordion-react": "catalog:",
     "astro": "catalog:",
     "i18next": "catalog:",
-    "openapi-fetch": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:"
   },

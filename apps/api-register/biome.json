@@ -4,11 +4,6 @@
   "extends": "//",
   "plugins": ["../../noTestSchemas.grit"],
   "files": {
-    "includes": [
-      "src",
-      "!src/types/*.prod.ts",
-      "!src/types/*.test.ts",
-      "!public/sponsors"
-    ]
+    "includes": ["src", "!src/types/generated", "!public/sponsors"]
   }
 }

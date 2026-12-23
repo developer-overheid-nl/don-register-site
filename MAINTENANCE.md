@@ -47,7 +47,7 @@ Other developer docs:
 | Logos, fonts, icons with copyright           | `proprietary-don/`                                              | Add a royalty-free equivalent to `proprietary-example/` with the same export names                                |
 | Static files for one app                     | `apps/<app>/public/`                                            | —                                                                                                                 |
 | An end-to-end test                           | `cypress/e2e/<app>/*.cy.ts`                                     | —                                                                                                                 |
-| An OpenAPI backend                           | `redocly.yaml`                                                  | Run `pnpm generate:oas:types`                                                                                     |
+| An OpenAPI backend                           | `APIS` in `scripts/generate-oas-types.mjs`                      | Run `pnpm generate:oas:types`                                                                                     |
 
 **Rule:** code in `packages/*` must not assume a specific app. The [register-site-template](https://github.com/developer-overheid-nl/register-site-template) consumes these packages as-is.
 
@@ -55,18 +55,20 @@ Other developer docs:
 
 ## 3. Generated files: never edit by hand
 
-| File(s)                                                 | Regenerate with                                        |
-| :------------------------------------------------------ | :----------------------------------------------------- |
-| `apps/*/src/types/*-schema.prod.ts`, `*-schema.test.ts` | `pnpm generate:oas:types`                              |
-| `*/CHANGELOG.md` (not the root index)                   | Changesets (`publish.yml` / `pnpm changesets:version`) |
-| `.astro/`, `dist/`, `storybook-static/`                 | Build output, git-ignored                              |
+| File(s)                                 | Regenerate with                                        |
+| :-------------------------------------- | :----------------------------------------------------- |
+| `apps/*/src/types/generated/`           | `pnpm generate:oas:types`                              |
+| `*/CHANGELOG.md` (not the root index)   | Changesets (`publish.yml` / `pnpm changesets:version`) |
+| `.astro/`, `dist/`, `storybook-static/` | Build output, git-ignored                              |
 
 Hand-written files next to the generated types:
 
-- `api-schema.ts` (all apps) and `tools-schema.ts` (api-register): switchers between `.prod` and `.test`. On `main`, every switcher must export from `.prod`.
+- `api-schema.ts` (all apps) and `tools-schema.ts` (api-register): switchers between `generated/*/prod` and `generated/*/test`. On `main`, every switcher must export from `prod`.
 - `unknown-schema.ts` (api-register): a fallback type for when no OAS is configured.
 
-`noTestSchemas.grit` warns when a switcher points at `.test`, and CI fails pull requests on that warning.
+The types come from [Hey API](https://heyapi.dev/openapi/typescript/get-started) (`@hey-api/openapi-ts`, pinned exactly in the `pnpm-workspace.yaml` catalog because it is 0.x). It needs TypeScript 6 or older, so don't bump `typescript` to 7 until Hey API supports it. `scripts/generate-oas-types.mjs` wraps it: it fetches each OAS once, normalises it, and also writes `paths.gen.ts` (`paths`, `operations`, `components`, `ApiPaths`) next to Hey API's `types.gen.ts`. Check the diff of regenerated files after every Hey API bump.
+
+`noTestSchemas.grit` warns when a switcher points at `generated/*/test`, and CI fails pull requests on that warning.
 
 ## 4. Update procedures
 
@@ -103,7 +105,7 @@ Update these together:
 
 1. Run `pnpm generate:oas:types`.
 2. Run `pnpm test:ts` and fix the type errors.
-3. To develop against the test backend, point the switcher (`api-schema.ts`) at `.test` temporarily. Point it back at `.prod` before merging.
+3. To develop against the test backend, point the switcher (`api-schema.ts`) at `generated/api/test/paths.gen` temporarily. Point it back at `prod` before merging.
 
 ### Adding a new app
 
@@ -120,7 +122,7 @@ Every place that lists the apps by name:
 
 **When the app gets a backend:**
 
-1. `redocly.yaml` (prod + test), `pnpm generate:oas:types`, the `src/types/api-schema.ts` switcher, `API_*` vars in `env.schema`, and `noTestSchemas.grit` in the app's `biome.json` `plugins`
+1. An entry in `APIS` in `scripts/generate-oas-types.mjs` (prod + test URL), `pnpm generate:oas:types`, the `src/types/api-schema.ts` switcher, `API_*` vars in `env.schema`, and `noTestSchemas.grit` in the app's `biome.json` `plugins`
 
 **When the app goes to test/production:**
 

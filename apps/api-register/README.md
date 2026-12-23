@@ -38,7 +38,7 @@ Zie ook [Markdown/MDX Pages](https://docs.astro.build/en/basics/astro-pages/#mar
 
 De map `src/partials` is bedoelt om makkelijk stukken tekst in Markdown te kunnen schrijven die in een pagina ingevoegd worden, zoals bijvoorbeeld een introtekst.
 
-In de map `src/types` worden de api-schema's weggeschreven, zie [redocly.yaml](../../README.md#redoclyyaml).
+In de map `src/types` worden de api-schema's weggeschreven, zie [generate-oas-types.mjs](../../README.md#scriptsgenerate-oas-typesmjs).
 
 De configuratiebestanden `astro.config.mjs` en `app.config.ts` bevatten de configuraties. Zie [Configuration overview](https://docs.astro.build/en/guides/configuring-astro/) voor de eerste. De laatste is een specifieke voor deze site. Hierin staat onder andere de topnavigatie en footer-menu gedefinieerd. Ook kunnen localisations worden aangepast, bijv in deze site zijn de `items` "API's".
 
@@ -48,7 +48,7 @@ Het bestand `.env.mode.example` kan gekopieerd worden naar bijv. `env.developeme
 ## Dependencies
 
 - `astro` en `@astrojs/react`: [Astro](https://astro.build)
-- `openapi-fetch` en `i18next`: typed api fetch en localisation
+- `i18next`: localisation. De getypeerde api-fetch komt uit `don-register-layouts/client`
 - `vite` voor de build
 - `developer-overheid-nl/don-register-components` en `developer-overheid-nl/don-register-layouts` de generieke componenten en layouts
 

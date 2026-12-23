@@ -6,8 +6,7 @@
   "files": {
     "includes": [
       "src",
-      "!src/types/*.prod.ts",
-      "!src/types/*.test.ts",
+      "!src/types/generated",
       "!public/logos",
       "!public/sponsors"
     ]
