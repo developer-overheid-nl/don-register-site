@@ -3,7 +3,7 @@
   "author": "developer.overheid.nl",
   "description": "The site for the Skills-register",
   "type": "module",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "scripts": {
     "dev": "astro dev",

@@ -1,5 +1,16 @@
 # @developer-overheid-nl/don-register-components
 
+## 2.0.0
+
+### Major Changes
+
+- b69356b: De peer dependencies zijn bijgewerkt naar React 19.3: `react` en `react-dom` 19.3.1, `@types/react` en `@types/react-dom` `>=19.3 <19.4`. Projecten die deze packages gebruiken moeten ook naar React 19.3 (voorheen 19.2.3).
+
+### Patch Changes
+
+- eff8df6: Biome 2.6.11 opmaak toegepast op `DataBadge`, `SelectedValue` en enkele CSS-modules. Geen functionele wijziging.
+- 6f98dc0: De `SortForm`-story accepteert `flow-end` naast `flex-end` voor `justify-content`, omdat nieuwere Chromium-versies de berekende waarde zo weergeven. Geen functionele wijziging.
+
 ## 1.9.0
 
 ### Minor Changes
