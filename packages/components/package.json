@@ -9,7 +9,7 @@
   },
   "private": false,
   "type": "module",
-  "version": "1.8.1",
+  "version": "1.9.0",
   "scripts": {
     "prebuild": "npm run clean",
     "clean": "rimraf dist/",
@@ -66,7 +66,7 @@
     "remark-behead": "^3.1.0"
   },
   "devDependencies": {
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "typescript": "catalog:",
     "vite": "catalog:"
   },
