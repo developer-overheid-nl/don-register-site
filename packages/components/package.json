@@ -67,7 +67,7 @@
     "remark-behead": "^3.1.0"
   },
   "devDependencies": {
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "typescript": "catalog:",
     "vite": "catalog:"
   },
